@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:44:57+00:00",
+  "generated_at": "2026-12-01T00:07:31+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -69,7 +69,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -108,9 +108,9 @@
       "dividend_reference": "2026-11-16",
       "last_payment": "2026-11-16",
       "last_com_date": "2026-10-30",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
+      "next_payment": "2026-12-14",
+      "next_ex_date": "2026-11-30",
+      "next_dividend": 1.17,
       "dividend_source_type": "Base de proventos brapi",
       "upcoming_com_date": null,
       "upcoming_ex_date": null,
@@ -118,14 +118,14 @@
       "upcoming_per_share": null,
       "upcoming_source": null,
       "upcoming_source_type": null,
-      "latest_com_date": "2026-10-30",
+      "latest_com_date": "2026-11-30",
       "com_date_history": [
+        "2026-11-30",
         "2026-10-30",
         "2026-09-30",
         "2026-08-31",
         "2026-07-31",
-        "2026-06-30",
-        "2026-05-29"
+        "2026-06-30"
       ],
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
@@ -155,7 +155,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -193,9 +193,9 @@
       "dividend_reference": "2026-11-16",
       "last_payment": "2026-11-16",
       "last_com_date": "2026-10-30",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
+      "next_payment": "2026-12-14",
+      "next_ex_date": "2026-11-30",
+      "next_dividend": 0.095,
       "dividend_source_type": "Base de proventos brapi",
       "upcoming_com_date": null,
       "upcoming_ex_date": null,
@@ -203,17 +203,23 @@
       "upcoming_per_share": null,
       "upcoming_source": null,
       "upcoming_source_type": null,
-      "latest_com_date": "2026-10-30",
+      "latest_com_date": "2026-11-30",
       "com_date_history": [
+        "2026-11-30",
         "2026-10-30",
         "2026-09-30",
         "2026-08-31",
         "2026-07-31",
-        "2026-06-30",
-        "2026-05-29"
+        "2026-06-30"
       ],
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
+        {
+          "title": "FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data",
+          "url": "https://www.infomoney.com.br/onde-investir/fii-mxrf11-confirma-novo-pagamento-de-dividendo-para-dezembro-confira-valor-e-data/",
+          "source": "InfoMoney",
+          "date": "2026-11-30"
+        },
         {
           "title": "IFIX sobe 2,38% na sexta e acumula 5,14% na semana",
           "url": "https://www.suno.com.br/noticias/ifix-fecha-semana-com-alta-de-5/",
@@ -225,12 +231,6 @@
           "url": "https://www.suno.com.br/noticias/mxrf11-rentabilidade-desde-estreia-2012/",
           "source": "Suno Notícias",
           "date": "2026-11-26"
-        },
-        {
-          "title": "MXRF11: por que o fundo imobiliário não tem pressa para investir?",
-          "url": "https://www.infomoney.com.br/onde-investir/mxrf11-fundo-imobiliario-estrategia-investimentos/",
-          "source": "InfoMoney",
-          "date": "2026-11-24"
         }
       ],
       "news_topics": [],
@@ -239,7 +239,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -316,7 +316,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -377,12 +377,6 @@
           "url": "https://www.moneytimes.com.br/demanda-alta-e-vacancia-baixa-6-fiis-de-galpoes-para-ter-na-carteira-segundo-o-itau-bba-igdl/",
           "source": "Money Times",
           "date": "2026-10-22"
-        },
-        {
-          "title": "Dezenas de FIIs pagam dividendos hoje; veja valores de MXRF11, TRXF11 e XPLG11",
-          "url": "https://www.infomoney.com.br/onde-investir/dezenas-de-fiis-pagam-dividendos-hoje-veja-valores-de-mxrf11-trxf11-e-xplg11/",
-          "source": "InfoMoney",
-          "date": "2026-10-15"
         }
       ],
       "news_topics": [
@@ -394,7 +388,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -474,7 +468,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -540,7 +534,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -596,6 +590,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Pingou mais cedo: XPML11 recebe R$ 170,5 milhões antes do previsto após vender fatia de shopping de luxo",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/pingou-mais-cedo-xpml11-recebe-r-170-milhoes-antes-do-previsto-apos-vender-fatia-de-shopping-de-luxo-igdl/",
+          "source": "Seu Dinheiro",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Fundo imobiliário JCSC11 antecipa parcelas e reduz custo de shopping",
           "url": "https://www.suno.com.br/noticias/fundo-imobiliario-jcsc11-reduz-custo-compra-shopping/",
           "source": "Suno Notícias",
@@ -606,12 +606,6 @@
           "url": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-snel11-e-xpml11-pagam-dividendos-hoje-veja-valores-e-yields/",
           "source": "InfoMoney",
           "date": "2026-11-25"
-        },
-        {
-          "title": "Fim do ‘dividendo turbinado’: FII reduz pagamento após 29 meses; veja novo valor e o que levou ao corte",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/fim-do-dividendo-turbinado-fii-reduz-pagamento-apos-29-meses-veja-novo-valor-e-o-que-levou-ao-corte-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-11-23"
         }
       ],
       "news_topics": [],
@@ -621,7 +615,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -700,7 +694,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -780,7 +774,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -860,7 +854,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -937,7 +931,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 150 dias"
+        "Informe antigo: 153 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -953,28 +947,28 @@
   ],
   "headlines": [
     {
-      "title": "Mercado financeiro reage com pessimismo após reeleição de Lula",
-      "url": "https://www.gazetadopovo.com.br/economia/mercado-financeiro-reage-com-pessimismo-apos-reeleicao-de-lula/",
+      "title": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Empresas devem quitar segunda parcela do 13º salário até dezembro",
+      "url": "https://www.gazetadopovo.com.br/economia/empresas-devem-quitar-segunda-parcela-do-13o-salario-ate-dezembro/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-11-28"
+      "date": "2026-11-30"
     },
     {
-      "title": "Peso de grupo que inclui arroz e feijão nos gastos com alimentação cai quase pela metade em duas décadas",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/ibge-gastos-com-alimentacao.ghtml",
-      "source": "G1 Economia • Brasil",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Fachin libera R$ 316 milhões do Master ao BRB, mas mantém bloqueio de outros valores",
-      "url": "https://www.gazetadopovo.com.br/economia/fachin-libera-r-316-milhoes-do-master-ao-brb/",
+      "title": "Gigante dos resorts pede mais segurança jurídica para continuar investimentos no Brasil",
+      "url": "https://www.gazetadopovo.com.br/economia/gigante-dos-resorts-pede-mais-seguranca-juridica-para-continuar-investimentos-no-brasil/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-11-28"
+      "date": "2026-11-30"
     },
     {
-      "title": "Mercado vê 100% de chance de alta dos juros nos EUA. Por que isso seria péssimo - InvestNews",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Fcm03dzRIR0lZRHhiQlFTTGxMUExrYTdyeXY0OTN2TWdrTEFPWF9MdEVXNXczUE1VemFsVXJKZDNHTXdkdkZxd0RyZVpJRlNEODRMd0JpekFFYkNEd3Y3d29FYXZnVURtaHFwMTRvZ2tNZldaUE41V2hVdmLSAYIBQVVfeXFMUHBHRURQWmY5NTNIZHJFY25naUdmaWZVWGJOZzNLVHNaZ0FHOENFbWotLVhkVDNZN3FsS0MwRzR6WFpYLTk4aHJFTmFfYUFjdnBhUzNZNGRqbFJxY1IzdThldHVvOHRwa0lTc1JkYzNZc1Jpd09YM1VuNHpaTWlGVUt0dw?oc=5",
-      "source": "InvestNews • Exterior",
-      "date": "2026-11-22"
+      "title": "Fed sinaliza alta de juros em dezembro e pressiona o real - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEplUmoybWFCalpxXzk5cllnXzYzY2otZ1g3eFBIdjAxMW4wN0ZKVl9LUWk1UDZDQnNMWFJTUU05OVlkSTUtTU56VTBpdlZVOF9WUmNka2tXZFpxOEdIOERzY1VaNEd0dTN1SFpHbEJWR0pIT3ltcm9GRDBhdWJmUU5MYkJJVklHcEh0dm1LODRkY2lBQkZYVXV3S3p3cnV0UFlwWi15QnhDSFFVLXc?oc=5",
+      "source": "TV Sim Brasil • Exterior",
+      "date": "2026-11-28"
     },
     {
       "title": "A inflação americana e os efeitos da alta de juros nos Estados Unidos - VEJA",
@@ -983,28 +977,28 @@
       "date": "2026-11-25"
     },
     {
-      "title": "MP aciona Justiça contra regras de reintegração de ex-agentes no Rio",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mp-aciona-justica-contra-regras-de-reintegracao-de-ex-agentes-no-rio/",
+      "title": "Alcolumbre deseja êxito a Alckmin e fala em cooperação pela segurança",
+      "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-deseja-exito-a-alckmin-e-fala-em-cooperacao-pela-seguranca/",
       "source": "CNN Brasil",
-      "date": "2026-11-28"
+      "date": "2026-11-30"
     },
     {
-      "title": "Ações de IA em alta: aproveite o desconto de 60% da Black Friday",
-      "url": "https://br.investing.com/news/stock-market-news/acoes-de-ia-em-alta-aproveite-o-desconto-de-60-da-black-friday-2139507",
-      "source": "Investing.com Brasil",
-      "date": "2026-11-28"
+      "title": "Administradora judicial pede falência da Fictor 4 dias após grupo ser alvo de operação do MP de SP",
+      "url": "https://www.estadao.com.br/economia/administradora-judicial-pede-falencia-da-fictor-4-dias-apos-grupo-ser-alvo-de-operacao-do-mp-de-sp-npr/",
+      "source": "Estadão",
+      "date": "2026-11-30"
     },
     {
-      "title": "As economias insanas estão acabando! InvestingPro por menos de US$ 7,50/mês",
-      "url": "https://br.investing.com/news/stock-market-news/as-economias-insanas-estao-acabando-investingpro-por-menos-de-us-750mes-2139504",
-      "source": "Investing.com Brasil",
-      "date": "2026-11-28"
+      "title": "Lula bate o martelo e Alckmin será ministro da Segurança Pública",
+      "url": "https://www.seudinheiro.com/2026/politica/lula-bate-o-martelo-e-alckmin-sera-ministro-da-seguranca-publica-ccgg/",
+      "source": "Seu Dinheiro",
+      "date": "2026-11-30"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
