@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:07:31+00:00",
+  "generated_at": "2026-12-02T09:04:25+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -42,6 +42,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
+          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-01"
+        },
+        {
           "title": "FII BTLG11 quer investir R$ 798 milhões em galpões com Mercado Livre entre os inquilinos; cotistas decidem",
           "url": "https://www.moneytimes.com.br/fii-btlg11-quer-investir-r-798-milhoes-em-galpoes-com-mercado-livre-entre-os-inquilinos-cotistas-decidem-igdl/",
           "source": "Money Times",
@@ -52,24 +58,16 @@
           "url": "https://www.suno.com.br/noticias/btlg11-aquisicao-galpoes-yield-13-05/",
           "source": "Suno Notícias",
           "date": "2026-11-26"
-        },
-        {
-          "title": "BTLG11 capta R$ 807 mi em 17ª emissão de cotas na B3",
-          "url": "https://www.suno.com.br/noticias/btlg11-capta-807-milhoes-emissao-cotas/",
-          "source": "Suno Notícias",
-          "date": "2026-11-19"
         }
       ],
-      "news_topics": [
-        "emissão de cotas"
-      ],
+      "news_topics": [],
       "score": 90,
       "missing": [],
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -80,7 +78,6 @@
       "cautions": [
         "17ª emissão de cotas e aquisições em discussão; acompanhar diluição, caixa e novos contratos.",
         "Informe de patrimônio/rendimentos com mais de 90 dias",
-        "Notícia sobre emissão: avaliar diluição e uso do capital",
         "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
       ],
       "evidence_count": 6,
@@ -130,6 +127,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
+          "url": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
+          "source": "InfoMoney",
+          "date": "2026-12-01"
+        },
+        {
           "title": "Fundo imobiliário amplia participação em complexo logístico em SP; IFIX emenda terceira alta",
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-complexo-logistico-em-sp-ifix-emenda-terceira-alta-igdl/",
           "source": "Money Times",
@@ -138,12 +141,6 @@
         {
           "title": "HGLG11 conclui compra de fatia restante do galpão G400",
           "url": "https://www.suno.com.br/noticias/hglg11-compra-galpao-itupeva-sp/",
-          "source": "Suno Notícias",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "GGRC11 ou HGLG11: diferenças entre os FIIs de logística",
-          "url": "https://www.suno.com.br/noticias/ggrc11-ou-hglg11-indicadores-fiis-logistica/",
           "source": "Suno Notícias",
           "date": "2026-11-26"
         }
@@ -155,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -215,6 +212,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Dividendos do MXRF11 saíram: confira o valor por cota",
+          "url": "https://www.suno.com.br/noticias/mxrf11-dividendos-novembro-pagamento-dezembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-01"
+        },
+        {
           "title": "FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data",
           "url": "https://www.infomoney.com.br/onde-investir/fii-mxrf11-confirma-novo-pagamento-de-dividendo-para-dezembro-confira-valor-e-data/",
           "source": "InfoMoney",
@@ -225,12 +228,6 @@
           "url": "https://www.suno.com.br/noticias/ifix-fecha-semana-com-alta-de-5/",
           "source": "Suno Notícias",
           "date": "2026-11-27"
-        },
-        {
-          "title": "MXRF11: Quanto rendeu o fundo imobiliário desde o início?",
-          "url": "https://www.suno.com.br/noticias/mxrf11-rentabilidade-desde-estreia-2012/",
-          "source": "Suno Notícias",
-          "date": "2026-11-26"
         }
       ],
       "news_topics": [],
@@ -239,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -292,6 +289,12 @@
       "payment_source": "https://www.fundsexplorer.com.br/noticias/kncr11-dividendos-outubro",
       "news": [
         {
+          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
+          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-01"
+        },
+        {
           "title": "Dividendos do KNCR11 ficam atrás do CDI em 12 meses",
           "url": "https://www.suno.com.br/noticias/kncr11-dividendos-versus-cdi-12-meses/",
           "source": "Suno Notícias",
@@ -302,12 +305,6 @@
           "url": "https://www.suno.com.br/noticias/kncr11-dividendos-resultado-outubro-2026/",
           "source": "Suno Notícias",
           "date": "2026-11-12"
-        },
-        {
-          "title": "KNCR11, BTLG11 e mais: estes são os FIIs mais recomendados pelos analistas para novembro",
-          "url": "https://www.moneytimes.com.br/kncr11-btlg11-e-mais-estes-sao-os-fiis-mais-recomendados-pelos-analistas-para-novembro-igdl/",
-          "source": "Money Times",
-          "date": "2026-11-09"
         }
       ],
       "news_topics": [],
@@ -316,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -367,6 +364,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Quanto o XPLG11 vai pagar? Fundo revela novos dividendos",
+          "url": "https://www.suno.com.br/noticias/xplg11-dividendos-novembro-yield-mercado-livre/",
+          "source": "Suno Notícias",
+          "date": "2026-12-01"
+        },
+        {
           "title": "ALZR11 e XPLG11: qual fundo imobiliário rende mais?",
           "url": "https://www.suno.com.br/noticias/alzr11-e-xplg11-indicadores-fiis-comparados/",
           "source": "Suno Notícias",
@@ -388,7 +391,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -468,7 +471,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -521,6 +524,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
+          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-01"
+        },
+        {
           "title": "FIIs de escritórios seguem descontados na bolsa, aponta BTG; veja os favoritos do banco",
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-12-btg-recomenda-6-fundos-imobiliarios-fiis-de-escritorios-igdl/",
           "source": "Money Times",
@@ -534,7 +543,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -615,7 +624,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -694,7 +703,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -774,7 +783,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -854,7 +863,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -931,7 +940,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 153 dias"
+        "Informe antigo: 154 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -947,22 +956,28 @@
   ],
   "headlines": [
     {
-      "title": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-11-30"
+      "title": "Juros altos prejudicam indústria e devem levar PIB à 1ª contração em 5 anos",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/02/pib-3t26-divulgacao-hoje.ghtm",
+      "source": "UOL Economia • Brasil",
+      "date": "2026-12-02"
     },
     {
-      "title": "Empresas devem quitar segunda parcela do 13º salário até dezembro",
-      "url": "https://www.gazetadopovo.com.br/economia/empresas-devem-quitar-segunda-parcela-do-13o-salario-ate-dezembro/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-11-30"
+      "title": "Atividade econômica perde fôlego e aumenta risco de estagnação do PIB em 2027",
+      "url": "https://www.estadao.com.br/economia/atividade-economica-perde-folego-e-aumenta-risco-de-estagnacao-do-pib-em-2027/",
+      "source": "Estadão • Brasil",
+      "date": "2026-12-02"
     },
     {
-      "title": "Gigante dos resorts pede mais segurança jurídica para continuar investimentos no Brasil",
-      "url": "https://www.gazetadopovo.com.br/economia/gigante-dos-resorts-pede-mais-seguranca-juridica-para-continuar-investimentos-no-brasil/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-11-30"
+      "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+      "url": "https://www.moneytimes.com.br/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11-fets/",
+      "source": "Money Times • Brasil",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Mercado vê 100% de chance de alta dos juros nos EUA. Por que isso seria péssimo - InvestNews",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Fcm03dzRIR0lZRHhiQlFTTGxMUExrYTdyeXY0OTN2TWdrTEFPWF9MdEVXNXczUE1VemFsVXJKZDNHTXdkdkZxd0RyZVpJRlNEODRMd0JpekFFYkNEd3Y3d29FYXZnVURtaHFwMTRvZ2tNZldaUE41V2hVdmLSAYIBQVVfeXFMUHBHRURQWmY5NTNIZHJFY25naUdmaWZVWGJOZzNLVHNaZ0FHOENFbWotLVhkVDNZN3FsS0MwRzR6WFpYLTk4aHJFTmFfYUFjdnBhUzNZNGRqbFJxY1IzdThldHVvOHRwa0lTc1JkYzNZc1Jpd09YM1VuNHpaTWlGVUt0dw?oc=5",
+      "source": "InvestNews • Exterior",
+      "date": "2026-11-22"
     },
     {
       "title": "Fed sinaliza alta de juros em dezembro e pressiona o real - TV Sim Brasil",
@@ -971,28 +986,22 @@
       "date": "2026-11-28"
     },
     {
-      "title": "A inflação americana e os efeitos da alta de juros nos Estados Unidos - VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUlWQmFTcTRsRVFCWTBWdGNRMFU0cEpfS3MwTUFCNVNZTHFHcS1TQ0pNMk5PUXhreE91ZHJ0d0tvWGNyWVoyLU83ZGdiMjhORElJNDhGX3c5ZzZaMl9kazZxRWRCMmJhV0pqSXo5TG4wMmhSbU95dEk3Vm9ZbWo4WmhJUDBmVl9nRkxERFdrVm9wZEhvemN2STJMUEtVdFJvRWJiZzZ1Ql8?oc=5",
-      "source": "VEJA • Exterior",
-      "date": "2026-11-25"
+      "title": "Brasil faz 1º leilão de baterias; entenda o que está em jogo",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/02/leilao-baterias-hoje.htm",
+      "source": "UOL Economia",
+      "date": "2026-12-02"
     },
     {
-      "title": "Alcolumbre deseja êxito a Alckmin e fala em cooperação pela segurança",
-      "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-deseja-exito-a-alckmin-e-fala-em-cooperacao-pela-seguranca/",
-      "source": "CNN Brasil",
-      "date": "2026-11-30"
+      "title": "Futuros de NY oscilam após depoimento do CEO da Nvidia",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-apos-depoimento-do-ceo-da-nvidia/",
+      "source": "InfoMoney",
+      "date": "2026-12-02"
     },
     {
-      "title": "Administradora judicial pede falência da Fictor 4 dias após grupo ser alvo de operação do MP de SP",
-      "url": "https://www.estadao.com.br/economia/administradora-judicial-pede-falencia-da-fictor-4-dias-apos-grupo-ser-alvo-de-operacao-do-mp-de-sp-npr/",
-      "source": "Estadão",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Lula bate o martelo e Alckmin será ministro da Segurança Pública",
-      "url": "https://www.seudinheiro.com/2026/politica/lula-bate-o-martelo-e-alckmin-sera-ministro-da-seguranca-publica-ccgg/",
-      "source": "Seu Dinheiro",
-      "date": "2026-11-30"
+      "title": "Visão de futuro, grandes sucessos e raros fracassos de Buffett construíram seu legado",
+      "url": "https://www.infomoney.com.br/mercados/visao-de-futuro-grandes-sucessos-e-raros-fracassos-de-buffett-construiram-seu-legado/",
+      "source": "InfoMoney",
+      "date": "2026-12-02"
     }
   ],
   "macro": {
