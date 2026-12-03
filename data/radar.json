@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:04:25+00:00",
+  "generated_at": "2026-12-03T13:31:25+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -127,6 +127,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Cotistas do HGLG11 já sabem quanto vão receber; veja",
+          "url": "https://www.suno.com.br/noticias/hglg11-dividendo-novembro-pagamento-dezembro-2026/",
+          "source": "Suno Notícias",
+          "date": "2026-12-02"
+        },
+        {
           "title": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
           "url": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
           "source": "InfoMoney",
@@ -137,12 +143,6 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-complexo-logistico-em-sp-ifix-emenda-terceira-alta-igdl/",
           "source": "Money Times",
           "date": "2026-11-27"
-        },
-        {
-          "title": "HGLG11 conclui compra de fatia restante do galpão G400",
-          "url": "https://www.suno.com.br/noticias/hglg11-compra-galpao-itupeva-sp/",
-          "source": "Suno Notícias",
-          "date": "2026-11-26"
         }
       ],
       "news_topics": [],
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -212,6 +212,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP",
+          "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Dividendos do MXRF11 saíram: confira o valor por cota",
           "url": "https://www.suno.com.br/noticias/mxrf11-dividendos-novembro-pagamento-dezembro/",
           "source": "Suno Notícias",
@@ -222,12 +228,6 @@
           "url": "https://www.infomoney.com.br/onde-investir/fii-mxrf11-confirma-novo-pagamento-de-dividendo-para-dezembro-confira-valor-e-data/",
           "source": "InfoMoney",
           "date": "2026-11-30"
-        },
-        {
-          "title": "IFIX sobe 2,38% na sexta e acumula 5,14% na semana",
-          "url": "https://www.suno.com.br/noticias/ifix-fecha-semana-com-alta-de-5/",
-          "source": "Suno Notícias",
-          "date": "2026-11-27"
         }
       ],
       "news_topics": [],
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -391,7 +391,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -471,7 +471,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -543,7 +543,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -599,6 +599,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP",
+          "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Pingou mais cedo: XPML11 recebe R$ 170,5 milhões antes do previsto após vender fatia de shopping de luxo",
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/pingou-mais-cedo-xpml11-recebe-r-170-milhoes-antes-do-previsto-apos-vender-fatia-de-shopping-de-luxo-igdl/",
           "source": "Seu Dinheiro",
@@ -609,12 +615,6 @@
           "url": "https://www.suno.com.br/noticias/fundo-imobiliario-jcsc11-reduz-custo-compra-shopping/",
           "source": "Suno Notícias",
           "date": "2026-11-27"
-        },
-        {
-          "title": "FIIs ALZR11, SNEL11 e XPML11 pagam dividendos hoje; veja valores e yields",
-          "url": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-snel11-e-xpml11-pagam-dividendos-hoje-veja-valores-e-yields/",
-          "source": "InfoMoney",
-          "date": "2026-11-25"
         }
       ],
       "news_topics": [],
@@ -624,7 +624,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -677,6 +677,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "VISC11 revela rendimento do mês: confira o valor por cota",
+          "url": "https://www.suno.com.br/noticias/visc11-paga-dividendos-novembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-02"
+        },
+        {
           "title": "VISC11 ou HGBS11: indicadores dos FIIs de shopping centers em debate",
           "url": "https://www.suno.com.br/noticias/visc11-ou-hgbs11-indicadores-fundos-shopping/",
           "source": "Suno Notícias",
@@ -687,12 +693,6 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-vende-fatias-de-shoppings-por-r-160-milhoes-ganho-pode-chegar-a-r-166-por-cota-igdl/",
           "source": "Money Times",
           "date": "2026-11-05"
-        },
-        {
-          "title": "VISC11 revela acordo para vender participações em shopping; confira",
-          "url": "https://www.suno.com.br/noticias/visc11-ganho-capital-48-mi/",
-          "source": "Suno Notícias",
-          "date": "2026-11-04"
         }
       ],
       "news_topics": [],
@@ -703,7 +703,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -783,7 +783,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -863,7 +863,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -940,7 +940,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 154 dias"
+        "Informe antigo: 155 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -956,22 +956,22 @@
   ],
   "headlines": [
     {
-      "title": "Juros altos prejudicam indústria e devem levar PIB à 1ª contração em 5 anos",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/02/pib-3t26-divulgacao-hoje.ghtm",
+      "title": "Indústria cai 2,8% em outubro e volta a ficar abaixo do nível pré-pandemia",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/03/producao-industrial-outubro-2026.ghtm",
       "source": "UOL Economia • Brasil",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "Atividade econômica perde fôlego e aumenta risco de estagnação do PIB em 2027",
-      "url": "https://www.estadao.com.br/economia/atividade-economica-perde-folego-e-aumenta-risco-de-estagnacao-do-pib-em-2027/",
-      "source": "Estadão • Brasil",
-      "date": "2026-12-02"
+      "title": "Entenda novo programa de incentivo à indústria química sustentável",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-03"
     },
     {
-      "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
-      "url": "https://www.moneytimes.com.br/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11-fets/",
-      "source": "Money Times • Brasil",
-      "date": "2026-12-02"
+      "title": "Tesouro Direto hoje: prefixados sobem e IPCA+ recua; veja as taxas",
+      "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-03122026/",
+      "source": "InvestNews • Brasil",
+      "date": "2026-12-03"
     },
     {
       "title": "Mercado vê 100% de chance de alta dos juros nos EUA. Por que isso seria péssimo - InvestNews",
@@ -980,28 +980,28 @@
       "date": "2026-11-22"
     },
     {
-      "title": "Fed sinaliza alta de juros em dezembro e pressiona o real - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEplUmoybWFCalpxXzk5cllnXzYzY2otZ1g3eFBIdjAxMW4wN0ZKVl9LUWk1UDZDQnNMWFJTUU05OVlkSTUtTU56VTBpdlZVOF9WUmNka2tXZFpxOEdIOERzY1VaNEd0dTN1SFpHbEJWR0pIT3ltcm9GRDBhdWJmUU5MYkJJVklHcEh0dm1LODRkY2lBQkZYVXV3S3p3cnV0UFlwWi15QnhDSFFVLXc?oc=5",
-      "source": "TV Sim Brasil • Exterior",
-      "date": "2026-11-28"
+      "title": "Juros nos Estados Unidos devem subir novamente em dezembro, e economistas já preveem novos aumentos em 2027 - Gazeta Brazilian News",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWktDbFlCZk9oZnh1R0JRWWZqZVhBbm1LVjhFMkExbVVoeTFnTTl2TzZJYmVHcUVibVphQTZVRnkxTHNUNml0UzVZQ1YtWVlGWElQejFGS3I5MGlHdmRtdWdPdmRyVTh1c0o1TkQ2VWRSVXpNaEVrWnEzY1JZdmcxRkZIUXBmdGVJMjVaeEg5dkRUR0QwTjRRYm5WOHBrMnJDdHJWaU44LUNPaVAtSVZUNC1QWXBEc3RMdk02UTcxXzREcWxTNV9nQ3l6c0NWVHV4d0Y4MTF1QUJEb2VsSld2Qk5Vc2hLZ2p0LWM5QnN6UzBwM2lvaWh5cTVqY3RGcV96?oc=5",
+      "source": "Gazeta Brazilian News • Exterior",
+      "date": "2026-12-02"
     },
     {
-      "title": "Brasil faz 1º leilão de baterias; entenda o que está em jogo",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/02/leilao-baterias-hoje.htm",
+      "title": "GPA conquista decisão judicial favorável em disputa contra o Grupo Casino",
+      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/03/justica-da-vitoria-ao-gpa-em-disputa-com-o-grupo-casino.htm",
       "source": "UOL Economia",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "Futuros de NY oscilam após depoimento do CEO da Nvidia",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-apos-depoimento-do-ceo-da-nvidia/",
+      "title": "Warren Buffett e os seguros: como proteger o dinheiro que você investe?",
+      "url": "https://www.infomoney.com.br/minhas-financas/warren-buffett-e-os-seguros-como-proteger-o-dinheiro-que-voce-investe/",
       "source": "InfoMoney",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "Visão de futuro, grandes sucessos e raros fracassos de Buffett construíram seu legado",
-      "url": "https://www.infomoney.com.br/mercados/visao-de-futuro-grandes-sucessos-e-raros-fracassos-de-buffett-construiram-seu-legado/",
-      "source": "InfoMoney",
-      "date": "2026-12-02"
+      "title": "Ex-primeiro-ministro de Israel enfrenta rebelião após veto a Eisenkot",
+      "url": "https://www.cnnbrasil.com.br/internacional/ex-primeiro-ministro-de-israel-enfrenta-rebeliao-apos-veto-a-eisenkot/",
+      "source": "CNN Brasil",
+      "date": "2026-12-03"
     }
   ],
   "macro": {
