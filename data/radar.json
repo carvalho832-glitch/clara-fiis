@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:31:25+00:00",
+  "generated_at": "2026-12-04T11:33:16+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -289,6 +289,12 @@
       "payment_source": "https://www.fundsexplorer.com.br/noticias/kncr11-dividendos-outubro",
       "news": [
         {
+          "title": "KNCR11 reduz dividendos pela quarta vez seguida; veja",
+          "url": "https://www.suno.com.br/noticias/kncr11-distribui-dividendos-menor-valor-9-meses/",
+          "source": "Suno Notícias",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
           "source": "Money Times",
@@ -299,12 +305,6 @@
           "url": "https://www.suno.com.br/noticias/kncr11-dividendos-versus-cdi-12-meses/",
           "source": "Suno Notícias",
           "date": "2026-11-16"
-        },
-        {
-          "title": "Como ficou a carteira e o dividendo do KNCR11 em outubro?",
-          "url": "https://www.suno.com.br/noticias/kncr11-dividendos-resultado-outubro-2026/",
-          "source": "Suno Notícias",
-          "date": "2026-11-12"
         }
       ],
       "news_topics": [],
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -391,7 +391,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -471,7 +471,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -543,7 +543,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -624,7 +624,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -703,7 +703,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -783,7 +783,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -863,7 +863,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -940,7 +940,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 155 dias"
+        "Informe antigo: 156 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -956,52 +956,52 @@
   ],
   "headlines": [
     {
-      "title": "Indústria cai 2,8% em outubro e volta a ficar abaixo do nível pré-pandemia",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/03/producao-industrial-outubro-2026.ghtm",
+      "title": "OCDE prevê desaceleração do PIB do Brasil e alerta sobre desafio fiscal",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/ocde-preve-desaceleracao-do-pib-do-brasil-e-alerta-sobre-questao-fiscal.ghtm",
       "source": "UOL Economia • Brasil",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
-      "title": "Entenda novo programa de incentivo à indústria química sustentável",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+      "title": "OCDE reduz previsão de crescimento do Brasil e vê desaceleração da economia em 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml",
+      "source": "G1 Economia • Brasil",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
       "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1BHOWtrdnVDOXROODFCdW4yeFQ4eXpvY3ozRTc5Y1pLdWEyNmFzb0s2X3RTS1lUZEdUVnZQd1VUZE9mMkxLQi1QS1pGMUR3Vk8yb0NVRExabkZ0b3VPNWtscFJpdVIxM0ZxS1BqWFFNa2Q0elAxWlhpN001VGFBSGVEYzFhOEVBVUxOX1ZJUW5KTUpjdG50YzY1di1vQTRkMk1BM0lUNGppQQ?oc=5",
+      "source": "Money Times • Exterior",
       "date": "2026-12-03"
     },
     {
-      "title": "Tesouro Direto hoje: prefixados sobem e IPCA+ recua; veja as taxas",
-      "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-03122026/",
-      "source": "InvestNews • Brasil",
-      "date": "2026-12-03"
+      "title": "Fed decide juros em dezembro, e mercado vê alta apesar de Trump - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjhrTWJlSHd2djFrMFhuOThyUHFPd2NDNnE2NGJRY3Bubklpc3AwZGduSk1mdlFlUVRTeHFPVHNUaWVYX1gwRGZwb1N2MFZHeks3UlV5VkM3OWRILXBidFhkOEh3OE43aTZSQlcxWWJsVWd1ajhnbGJUQVBMNEFIakEwb0tiQ29wQW5EVy12Z1pJNnF0LUhGOUo1WHAxb215NzlCalBFNFBhT2hDbnIxY0tEQQ?oc=5",
+      "source": "TV Sim Brasil • Exterior",
+      "date": "2026-12-04"
     },
     {
-      "title": "Mercado vê 100% de chance de alta dos juros nos EUA. Por que isso seria péssimo - InvestNews",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Fcm03dzRIR0lZRHhiQlFTTGxMUExrYTdyeXY0OTN2TWdrTEFPWF9MdEVXNXczUE1VemFsVXJKZDNHTXdkdkZxd0RyZVpJRlNEODRMd0JpekFFYkNEd3Y3d29FYXZnVURtaHFwMTRvZ2tNZldaUE41V2hVdmLSAYIBQVVfeXFMUHBHRURQWmY5NTNIZHJFY25naUdmaWZVWGJOZzNLVHNaZ0FHOENFbWotLVhkVDNZN3FsS0MwRzR6WFpYLTk4aHJFTmFfYUFjdnBhUzNZNGRqbFJxY1IzdThldHVvOHRwa0lTc1JkYzNZc1Jpd09YM1VuNHpaTWlGVUt0dw?oc=5",
-      "source": "InvestNews • Exterior",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "Juros nos Estados Unidos devem subir novamente em dezembro, e economistas já preveem novos aumentos em 2027 - Gazeta Brazilian News",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWktDbFlCZk9oZnh1R0JRWWZqZVhBbm1LVjhFMkExbVVoeTFnTTl2TzZJYmVHcUVibVphQTZVRnkxTHNUNml0UzVZQ1YtWVlGWElQejFGS3I5MGlHdmRtdWdPdmRyVTh1c0o1TkQ2VWRSVXpNaEVrWnEzY1JZdmcxRkZIUXBmdGVJMjVaeEg5dkRUR0QwTjRRYm5WOHBrMnJDdHJWaU44LUNPaVAtSVZUNC1QWXBEc3RMdk02UTcxXzREcWxTNV9nQ3l6c0NWVHV4d0Y4MTF1QUJEb2VsSld2Qk5Vc2hLZ2p0LWM5QnN6UzBwM2lvaWh5cTVqY3RGcV96?oc=5",
-      "source": "Gazeta Brazilian News • Exterior",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "GPA conquista decisão judicial favorável em disputa contra o Grupo Casino",
-      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/03/justica-da-vitoria-ao-gpa-em-disputa-com-o-grupo-casino.htm",
+      "title": "Estagnação no 4º trimestre desafia abertura de capital da OpenAI, diz WSJ",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/openai-estagna-receita-em-us-50-bi-e-eleva-pressao-por-ipo.ghtm",
       "source": "UOL Economia",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
-      "title": "Warren Buffett e os seguros: como proteger o dinheiro que você investe?",
-      "url": "https://www.infomoney.com.br/minhas-financas/warren-buffett-e-os-seguros-como-proteger-o-dinheiro-que-voce-investe/",
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "source": "InfoMoney",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
-      "title": "Ex-primeiro-ministro de Israel enfrenta rebelião após veto a Eisenkot",
-      "url": "https://www.cnnbrasil.com.br/internacional/ex-primeiro-ministro-de-israel-enfrenta-rebeliao-apos-veto-a-eisenkot/",
-      "source": "CNN Brasil",
-      "date": "2026-12-03"
+      "title": "Após hiato de dois anos, Primavera Sound volta a São Paulo com aposta de longo prazo: como será a edição 2026?",
+      "url": "https://www.seudinheiro.com/2026/lifestyle/apos-hiato-de-dois-anos-primavera-sound-volta-a-sao-paulo-com-aposta-de-longo-prazo-como-sera-a-edicao-2026/",
+      "source": "Seu Dinheiro",
+      "date": "2026-12-04"
     }
   ],
   "macro": {
