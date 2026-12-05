@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:33:16+00:00",
+  "generated_at": "2026-12-05T04:24:44+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -42,6 +42,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Quase R$ 800 milhões na mesa: o negócio que pode mudar a carteira do BTLG11",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/quase-r-800-milhoes-na-mesa-o-negocio-que-pode-mudar-a-carteira-do-btlg11-igdl/",
+          "source": "Seu Dinheiro",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
           "source": "Money Times",
@@ -52,12 +58,6 @@
           "url": "https://www.moneytimes.com.br/fii-btlg11-quer-investir-r-798-milhoes-em-galpoes-com-mercado-livre-entre-os-inquilinos-cotistas-decidem-igdl/",
           "source": "Money Times",
           "date": "2026-11-27"
-        },
-        {
-          "title": "BTLG11 convoca cotistas para aprovar compra de R$ 798,5 milhões",
-          "url": "https://www.suno.com.br/noticias/btlg11-aquisicao-galpoes-yield-13-05/",
-          "source": "Suno Notícias",
-          "date": "2026-11-26"
         }
       ],
       "news_topics": [],
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -391,7 +391,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -471,7 +471,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -543,7 +543,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -624,7 +624,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -703,7 +703,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -755,6 +755,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "HGRU11 divulga novos dividendos; veja quanto",
+          "url": "https://www.suno.com.br/noticias/dividendos-do-hgru11-valor-e-quem-recebe/",
+          "source": "Suno Notícias",
+          "date": "2026-12-04"
+        },
+        {
           "title": "TRXF11 ou HGRU11: o que mostram os indicadores dos FIIs",
           "url": "https://www.suno.com.br/noticias/trxf11-ou-hgru11-dividendos-indicadores-fiis/",
           "source": "Suno Notícias",
@@ -765,12 +771,6 @@
           "url": "https://www.suno.com.br/noticias/hgru11-vacancia-baixa-dividendos-outubro/",
           "source": "Suno Notícias",
           "date": "2026-11-23"
-        },
-        {
-          "title": "Fundo imobiliário espera embolsar R$ 21,5 milhões com venda de lojas da Pernambucanas; veja quanto isso rende por cota",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/fundo-imobiliario-espera-embolsar-r-215-milhoes-com-venda-de-lojas-da-pernambucanas-veja-quanto-isso-rende-por-cota-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-11-09"
         }
       ],
       "news_topics": [
@@ -783,7 +783,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -863,7 +863,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -940,7 +940,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 156 dias"
+        "Informe antigo: 157 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -956,21 +956,27 @@
   ],
   "headlines": [
     {
-      "title": "OCDE prevê desaceleração do PIB do Brasil e alerta sobre desafio fiscal",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/ocde-preve-desaceleracao-do-pib-do-brasil-e-alerta-sobre-questao-fiscal.ghtm",
-      "source": "UOL Economia • Brasil",
+      "title": "Viver mais muda muita coisa e exige novas formas de pensar o futuro",
+      "url": "https://www.estadao.com.br/economia/celso-ming/viver-mais-muda-muita-coisa-e-exige-novas-formas-de-pensar-o-futuro/",
+      "source": "Estadão • Brasil",
       "date": "2026-12-04"
     },
     {
-      "title": "OCDE reduz previsão de crescimento do Brasil e vê desaceleração da economia em 2027",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml",
-      "source": "G1 Economia • Brasil",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
       "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk4tNFlXNGVvdEdNcUliMXdKTlNZV01sWnFkb1oyZlhmX0ZPTmRtMmhoZHNsbV8ySjZvQmtoQ3FjdGxlaVQ0RDV5YS1zeTgxSkdfRGxveFZ6T3NzRTZfeDVZaFg0TXdFWEI3SWpjWEU2SHFvcDdDNzZ2MW4xOEFxWdIBhgFBVV95cUxQZlhCeHdScnJ2NmFGbG5OOHZsZ09VTGhlazgxSElLMDdkLUhidTlYZ3pRX1BTNjVjMW1JandQV0FFX0lEZzc4MVB0Q0xYR2FnTmtZT2lydUhvQllFVV80Zm5uM0xoVTVMa2ZrOUZSNkliZVZteElnQnViUVhOek0wUXRJdmVuUQ?oc=5",
+      "source": "InfoMoney • Exterior",
       "date": "2026-12-04"
     },
     {
@@ -980,28 +986,22 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Fed decide juros em dezembro, e mercado vê alta apesar de Trump - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjhrTWJlSHd2djFrMFhuOThyUHFPd2NDNnE2NGJRY3Bubklpc3AwZGduSk1mdlFlUVRTeHFPVHNUaWVYX1gwRGZwb1N2MFZHeks3UlV5VkM3OWRILXBidFhkOEh3OE43aTZSQlcxWWJsVWd1ajhnbGJUQVBMNEFIakEwb0tiQ29wQW5EVy12Z1pJNnF0LUhGOUo1WHAxb215NzlCalBFNFBhT2hDbnIxY0tEQQ?oc=5",
-      "source": "TV Sim Brasil • Exterior",
-      "date": "2026-12-04"
+      "title": "Sandy e Junior anunciam mais seis shows extras em São Paulo",
+      "url": "https://www.cnnbrasil.com.br/pop/musica/sandy-e-junior-anunciam-mais-seis-shows-extras-em-sao-paulo/",
+      "source": "CNN Brasil",
+      "date": "2026-12-05"
     },
     {
-      "title": "Estagnação no 4º trimestre desafia abertura de capital da OpenAI, diz WSJ",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/openai-estagna-receita-em-us-50-bi-e-eleva-pressao-por-ipo.ghtm",
-      "source": "UOL Economia",
-      "date": "2026-12-04"
+      "title": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-libera-segunda-dose-da-vacina-contra-mpox-apos-segunda-morte/",
+      "source": "CNN Brasil",
+      "date": "2026-12-05"
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
-      "source": "InfoMoney",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Após hiato de dois anos, Primavera Sound volta a São Paulo com aposta de longo prazo: como será a edição 2026?",
-      "url": "https://www.seudinheiro.com/2026/lifestyle/apos-hiato-de-dois-anos-primavera-sound-volta-a-sao-paulo-com-aposta-de-longo-prazo-como-sera-a-edicao-2026/",
-      "source": "Seu Dinheiro",
-      "date": "2026-12-04"
+      "title": "Lula vai a jantar do Prerrogativas em meio a articulações ministeriais",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-vai-a-jantar-do-prerrogativas-em-meio-a-articulacoes-ministeriais/",
+      "source": "CNN Brasil",
+      "date": "2026-12-05"
     }
   ],
   "macro": {
