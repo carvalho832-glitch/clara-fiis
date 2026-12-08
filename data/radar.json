@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:32:47+00:00",
+  "generated_at": "2026-12-08T22:26:13+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -42,6 +42,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
+          "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
+          "source": "Suno Notícias",
+          "date": "2026-12-08"
+        },
+        {
           "title": "Quase R$ 800 milhões na mesa: o negócio que pode mudar a carteira do BTLG11",
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/quase-r-800-milhoes-na-mesa-o-negocio-que-pode-mudar-a-carteira-do-btlg11-igdl/",
           "source": "Seu Dinheiro",
@@ -52,12 +58,6 @@
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
           "source": "Money Times",
           "date": "2026-12-01"
-        },
-        {
-          "title": "FII BTLG11 quer investir R$ 798 milhões em galpões com Mercado Livre entre os inquilinos; cotistas decidem",
-          "url": "https://www.moneytimes.com.br/fii-btlg11-quer-investir-r-798-milhoes-em-galpoes-com-mercado-livre-entre-os-inquilinos-cotistas-decidem-igdl/",
-          "source": "Money Times",
-          "date": "2026-11-27"
         }
       ],
       "news_topics": [],
@@ -212,6 +212,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
+          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
+          "source": "Suno Notícias",
+          "date": "2026-12-08"
+        },
+        {
           "title": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP",
           "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
           "source": "Money Times",
@@ -222,12 +228,6 @@
           "url": "https://www.suno.com.br/noticias/mxrf11-dividendos-novembro-pagamento-dezembro/",
           "source": "Suno Notícias",
           "date": "2026-12-01"
-        },
-        {
-          "title": "FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data",
-          "url": "https://www.infomoney.com.br/onde-investir/fii-mxrf11-confirma-novo-pagamento-de-dividendo-para-dezembro-confira-valor-e-data/",
-          "source": "InfoMoney",
-          "date": "2026-11-30"
         }
       ],
       "news_topics": [],
@@ -289,22 +289,22 @@
       "payment_source": "https://www.fundsexplorer.com.br/noticias/kncr11-dividendos-outubro",
       "news": [
         {
+          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
+          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
+          "source": "Suno Notícias",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Juros nas alturas fazem fundo imobiliário disparar como favorito dos analistas; veja os FIIs mais indicados para este mês",
+          "url": "https://www.moneytimes.com.br/juros-nas-alturas-fazem-kncr11-disparar-entre-os-favoritos-dos-analistas-veja-os-fiis-mais-indicados-para-este-mes-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-08"
+        },
+        {
           "title": "KNCR11 reduz dividendos pela quarta vez seguida; veja",
           "url": "https://www.suno.com.br/noticias/kncr11-distribui-dividendos-menor-valor-9-meses/",
           "source": "Suno Notícias",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
-          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Dividendos do KNCR11 ficam atrás do CDI em 12 meses",
-          "url": "https://www.suno.com.br/noticias/kncr11-dividendos-versus-cdi-12-meses/",
-          "source": "Suno Notícias",
-          "date": "2026-11-16"
         }
       ],
       "news_topics": [],
@@ -940,51 +940,51 @@
   ],
   "headlines": [
     {
-      "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Lula amplia crédito barato a grupos privilegiados e penaliza o restante com juros altos",
-      "url": "https://www.gazetadopovo.com.br/economia/lula-amplia-credito-barato-grupos-privilegiados-penaliza-juros-altos/",
+      "title": "Nasdaq sobe 0,84%, e Wall Street fecha em alta com recuperação das big techs",
+      "url": "https://www.gazetadopovo.com.br/economia/nasdaq-sobe-084-e-wall-street-fecha-em-alta-com-recuperacao-das-big-techs/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "BC anuncia rolagem de swaps cambiais de fevereiro",
-      "url": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/",
-      "source": "InfoMoney • Brasil",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Trump volta a disparar contra o Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUG82QU5ZNC11TVhTaGFEVHB2cDgzVlF4LWs0bVV4c29DdF9EVUw1RnFWNnJNTG81cXRsVms0MkhYLWsxNEcyMG5oWXQxa04zeWlnbFJyXzVJdEtuTGp4SVVRcVRZOUZrT3luZlN6cEh0UVY5NGJ3UlJFMDJJTEl5akJIVGFUSUdmZ0VIVjFJaFFSc3hPRkxwOGxuRVVIMkwxTGx2R3ZRMnY1Rkg5QjV1WWt5S2hyZE52YUtMYTlMTjJJcWFUWlltQzlfTdIB0AFBVV95cUxNTW5aejlScTdhRmxpNGxFdFZWRUhkdnZfV1dsSl93b3F5cUw3UVFuVlVBZ3dJQkpSNS11LUdrLTU3YzBVRmNVODdQaV96UjFXS0VueUFnQmVjR240XzN1RXlVZ3drNExJSXVWSVhLZnI1RmkzOWNPLUJXbHQ5bnZzMFNfWTFXUG5pbENwNEtldnNJRnlUbnNEWmZsNjVBeWpaeGhYRmdzbFhTY1hkdFRycWFYZ01pNVZTYlhmcFgteFM0UzluU29KUWo3U21qY3lx?oc=5",
-      "source": "Estadão • Exterior",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Trump pede corte de juros ao Fed às vésperas da decisão de dezembro - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbUR6R214NTNNZ1EtZmRKUUJpTUNaVXdfSDBEaG8wTnI1a3ViZjV2MXJQdy1PWXhKLV9nd29VZlZtbzRsWk9HWnV6VERuaDV3NVpKYnNLQlVqQ3h3a09WeUJfaGF0bGY1WU9DQ1BWdEl4dW1seGZWcktISHo?oc=5",
-      "source": "ISTOÉ DINHEIRO • Exterior",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
-      "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
-      "source": "InfoMoney",
       "date": "2026-12-08"
     },
     {
-      "title": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
-      "source": "InfoMoney",
+      "title": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
+      "source": "Agência Brasil · Economia • Brasil",
       "date": "2026-12-08"
     },
     {
-      "title": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
-      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/",
-      "source": "InfoMoney",
+      "title": "Neutro em ações e focado em IPCA+: veja onde investir em 2027, segundo a XP Investimentos",
+      "url": "https://www.seudinheiro.com/2026/bolsa-dolar/neutro-em-acoes-e-focado-em-ipca-veja-onde-investir-em-2027-segundo-a-xp-mlim/",
+      "source": "Seu Dinheiro • Brasil",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Tempo real: Ibovespa fecha em queda de 0,68% com pacote fiscal; dólar avançou 0,58%, acima dos R$ 5,70 - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BYVA0Zk9pMXhkbHRQMlNCSG95ZThrSXg1TEhuWWNfUkFoS1YzX0lMTDd5Mm9TTkhvQXZfOGkta3hFVUljdHVHSFM5MDRGM1FGUHUyd1owdFJHTkh4NUYwb29CS05HS0U2QkFLeFFtUk1MWnUwbnZ3?oc=5",
+      "source": "Money Times • Exterior",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Wall Street opera sem viés firme em semana de decisão de juros nos EUA - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmRJbEVJT0tDdkpVOWkycHhsV2l1UEk5RmxkZTJHVWg5SkJsWXVnR3RiQmZDNk1QZmsybVNLTWhXWXRsejc1OWdSQzBnMzVVSUZPcC1tZnNNN0NPYnhwYTJUc2k0RkVJYm4xTjdZdnhhbWtERTBRY3I2V3RPbUl6cm1lemxkci1hcTBtNXRxMTFpTDFKWEpuck9WVWpaY3NZTUdadEJYeExpOVE?oc=5",
+      "source": "UOL Economia • Exterior",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Cade aprova venda da CSN Cimentos para chinesa Huaxin sem restrições",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cade-aprova-venda-da-csn-cimentos-para-chinesa-huaxin-sem-restricoes.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Vale cria nova vice-presidência com Kennedy Alencar no comando",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/vale-cria-nova-vice-presidencia-com-kennedy-alencar-no-comando.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Recompra de cotas: Fiagro Exes Araguaia aprova programa",
+      "url": "https://www.suno.com.br/noticias/recompra-de-cotas-fiagro-exes-araguaia/",
+      "source": "Suno Notícias",
       "date": "2026-12-08"
     }
   ],
