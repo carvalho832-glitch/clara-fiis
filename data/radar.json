@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:24:44+00:00",
+  "generated_at": "2026-12-08T00:32:47+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -127,6 +127,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "FII da XP vende HGLG11 e compra cotas de 6 fundos imobiliários",
+          "url": "https://www.suno.com.br/noticias/xpsf11-vende-hglg11-eleva-yield/",
+          "source": "Suno Notícias",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Cotistas do HGLG11 já sabem quanto vão receber; veja",
           "url": "https://www.suno.com.br/noticias/hglg11-dividendo-novembro-pagamento-dezembro-2026/",
           "source": "Suno Notícias",
@@ -137,12 +143,6 @@
           "url": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
           "source": "InfoMoney",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Fundo imobiliário amplia participação em complexo logístico em SP; IFIX emenda terceira alta",
-          "url": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-complexo-logistico-em-sp-ifix-emenda-terceira-alta-igdl/",
-          "source": "Money Times",
-          "date": "2026-11-27"
         }
       ],
       "news_topics": [],
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -374,24 +374,16 @@
           "url": "https://www.suno.com.br/noticias/alzr11-e-xplg11-indicadores-fiis-comparados/",
           "source": "Suno Notícias",
           "date": "2026-11-23"
-        },
-        {
-          "title": "Demanda aquecida e vacância baixa: 6 FIIs de galpões para ter na carteira, segundo o Itaú BBA",
-          "url": "https://www.moneytimes.com.br/demanda-alta-e-vacancia-baixa-6-fiis-de-galpoes-para-ter-na-carteira-segundo-o-itau-bba-igdl/",
-          "source": "Money Times",
-          "date": "2026-10-22"
         }
       ],
-      "news_topics": [
-        "vacância"
-      ],
+      "news_topics": [],
       "score": 90,
       "missing": [],
       "notes": [
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -444,6 +436,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "KNRI11 fecha novas locações e mantém dividendo; veja valores",
+          "url": "https://www.suno.com.br/noticias/knri11-lucro-novembro-novas-locacoes/",
+          "source": "Suno Notícias",
+          "date": "2026-12-06"
+        },
+        {
           "title": "Dividendos e vacância: o que separa KNRI11 de HGRE11",
           "url": "https://www.suno.com.br/noticias/diferencas-dividendos-knri11-hgre11/",
           "source": "Suno Notícias",
@@ -454,12 +452,6 @@
           "url": "https://www.suno.com.br/noticias/knri11-imoveis-inquilinos-dividendos-fundo/",
           "source": "Suno Notícias",
           "date": "2026-11-09"
-        },
-        {
-          "title": "Calendário de dividendos em novembro: veja quanto pagam MXRF11, KNRI11 e outros FIIs",
-          "url": "https://www.infomoney.com.br/onde-investir/calendario-de-dividendos-em-novembro-veja-quanto-pagam-mxrf11-knri11-e-outros-fiis/",
-          "source": "InfoMoney",
-          "date": "2026-11-03"
         }
       ],
       "news_topics": [
@@ -471,7 +463,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -543,7 +535,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -599,6 +591,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Renda de R$ 1.000 com XPML11: como conseguir?",
+          "url": "https://www.suno.com.br/noticias/xpml11-cotas-necessarias-renda-mensal/",
+          "source": "Suno Notícias",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP",
           "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
           "source": "Money Times",
@@ -609,12 +607,6 @@
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/pingou-mais-cedo-xpml11-recebe-r-170-milhoes-antes-do-previsto-apos-vender-fatia-de-shopping-de-luxo-igdl/",
           "source": "Seu Dinheiro",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Fundo imobiliário JCSC11 antecipa parcelas e reduz custo de shopping",
-          "url": "https://www.suno.com.br/noticias/fundo-imobiliario-jcsc11-reduz-custo-compra-shopping/",
-          "source": "Suno Notícias",
-          "date": "2026-11-27"
         }
       ],
       "news_topics": [],
@@ -624,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -703,7 +695,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -783,7 +775,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -845,17 +837,9 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-de-logistica-estende-projecao-de-dividendos-ate-fevereiro-de-2027-veja-o-valor-igdl/",
           "source": "Money Times",
           "date": "2026-11-26"
-        },
-        {
-          "title": "Demanda aquecida e vacância baixa: 6 FIIs de galpões para ter na carteira, segundo o Itaú BBA",
-          "url": "https://www.moneytimes.com.br/demanda-alta-e-vacancia-baixa-6-fiis-de-galpoes-para-ter-na-carteira-segundo-o-itau-bba-igdl/",
-          "source": "Money Times",
-          "date": "2026-10-22"
         }
       ],
-      "news_topics": [
-        "vacância"
-      ],
+      "news_topics": [],
       "score": 70,
       "missing": [
         "vacância física"
@@ -863,7 +847,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -940,7 +924,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 157 dias"
+        "Informe antigo: 160 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -956,52 +940,52 @@
   ],
   "headlines": [
     {
-      "title": "Viver mais muda muita coisa e exige novas formas de pensar o futuro",
-      "url": "https://www.estadao.com.br/economia/celso-ming/viver-mais-muda-muita-coisa-e-exige-novas-formas-de-pensar-o-futuro/",
-      "source": "Estadão • Brasil",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+      "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
       "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
-      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-04"
+      "title": "Lula amplia crédito barato a grupos privilegiados e penaliza o restante com juros altos",
+      "url": "https://www.gazetadopovo.com.br/economia/lula-amplia-credito-barato-grupos-privilegiados-penaliza-juros-altos/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-07"
     },
     {
-      "title": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk4tNFlXNGVvdEdNcUliMXdKTlNZV01sWnFkb1oyZlhmX0ZPTmRtMmhoZHNsbV8ySjZvQmtoQ3FjdGxlaVQ0RDV5YS1zeTgxSkdfRGxveFZ6T3NzRTZfeDVZaFg0TXdFWEI3SWpjWEU2SHFvcDdDNzZ2MW4xOEFxWdIBhgFBVV95cUxQZlhCeHdScnJ2NmFGbG5OOHZsZ09VTGhlazgxSElLMDdkLUhidTlYZ3pRX1BTNjVjMW1JandQV0FFX0lEZzc4MVB0Q0xYR2FnTmtZT2lydUhvQllFVV80Zm5uM0xoVTVMa2ZrOUZSNkliZVZteElnQnViUVhOek0wUXRJdmVuUQ?oc=5",
-      "source": "InfoMoney • Exterior",
-      "date": "2026-12-04"
+      "title": "BC anuncia rolagem de swaps cambiais de fevereiro",
+      "url": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/",
+      "source": "InfoMoney • Brasil",
+      "date": "2026-12-07"
     },
     {
-      "title": "Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1BHOWtrdnVDOXROODFCdW4yeFQ4eXpvY3ozRTc5Y1pLdWEyNmFzb0s2X3RTS1lUZEdUVnZQd1VUZE9mMkxLQi1QS1pGMUR3Vk8yb0NVRExabkZ0b3VPNWtscFJpdVIxM0ZxS1BqWFFNa2Q0elAxWlhpN001VGFBSGVEYzFhOEVBVUxOX1ZJUW5KTUpjdG50YzY1di1vQTRkMk1BM0lUNGppQQ?oc=5",
-      "source": "Money Times • Exterior",
-      "date": "2026-12-03"
+      "title": "Trump volta a disparar contra o Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUG82QU5ZNC11TVhTaGFEVHB2cDgzVlF4LWs0bVV4c29DdF9EVUw1RnFWNnJNTG81cXRsVms0MkhYLWsxNEcyMG5oWXQxa04zeWlnbFJyXzVJdEtuTGp4SVVRcVRZOUZrT3luZlN6cEh0UVY5NGJ3UlJFMDJJTEl5akJIVGFUSUdmZ0VIVjFJaFFSc3hPRkxwOGxuRVVIMkwxTGx2R3ZRMnY1Rkg5QjV1WWt5S2hyZE52YUtMYTlMTjJJcWFUWlltQzlfTdIB0AFBVV95cUxNTW5aejlScTdhRmxpNGxFdFZWRUhkdnZfV1dsSl93b3F5cUw3UVFuVlVBZ3dJQkpSNS11LUdrLTU3YzBVRmNVODdQaV96UjFXS0VueUFnQmVjR240XzN1RXlVZ3drNExJSXVWSVhLZnI1RmkzOWNPLUJXbHQ5bnZzMFNfWTFXUG5pbENwNEtldnNJRnlUbnNEWmZsNjVBeWpaeGhYRmdzbFhTY1hkdFRycWFYZ01pNVZTYlhmcFgteFM0UzluU29KUWo3U21qY3lx?oc=5",
+      "source": "Estadão • Exterior",
+      "date": "2026-12-07"
     },
     {
-      "title": "Sandy e Junior anunciam mais seis shows extras em São Paulo",
-      "url": "https://www.cnnbrasil.com.br/pop/musica/sandy-e-junior-anunciam-mais-seis-shows-extras-em-sao-paulo/",
-      "source": "CNN Brasil",
-      "date": "2026-12-05"
+      "title": "Trump pede corte de juros ao Fed às vésperas da decisão de dezembro - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbUR6R214NTNNZ1EtZmRKUUJpTUNaVXdfSDBEaG8wTnI1a3ViZjV2MXJQdy1PWXhKLV9nd29VZlZtbzRsWk9HWnV6VERuaDV3NVpKYnNLQlVqQ3h3a09WeUJfaGF0bGY1WU9DQ1BWdEl4dW1seGZWcktISHo?oc=5",
+      "source": "ISTOÉ DINHEIRO • Exterior",
+      "date": "2026-12-07"
     },
     {
-      "title": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-libera-segunda-dose-da-vacina-contra-mpox-apos-segunda-morte/",
-      "source": "CNN Brasil",
-      "date": "2026-12-05"
+      "title": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
+      "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+      "source": "InfoMoney",
+      "date": "2026-12-08"
     },
     {
-      "title": "Lula vai a jantar do Prerrogativas em meio a articulações ministeriais",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-vai-a-jantar-do-prerrogativas-em-meio-a-articulacoes-ministeriais/",
-      "source": "CNN Brasil",
-      "date": "2026-12-05"
+      "title": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
+      "source": "InfoMoney",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
+      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/",
+      "source": "InfoMoney",
+      "date": "2026-12-08"
     }
   ],
   "macro": {
