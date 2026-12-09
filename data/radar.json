@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:26:13+00:00",
+  "generated_at": "2026-12-09T07:42:43+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -383,7 +383,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -463,7 +463,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -535,7 +535,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -775,7 +775,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -847,7 +847,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -924,7 +924,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 160 dias"
+        "Informe antigo: 161 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -940,28 +940,28 @@
   ],
   "headlines": [
     {
-      "title": "Nasdaq sobe 0,84%, e Wall Street fecha em alta com recuperação das big techs",
-      "url": "https://www.gazetadopovo.com.br/economia/nasdaq-sobe-084-e-wall-street-fecha-em-alta-com-recuperacao-das-big-techs/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-08"
+      "title": "Copom deve manter Selic em 13,75% nesta quarta-feira. Entenda como afeta seu bolso",
+      "url": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/12/09/copom-deve-manter-selic-em-1375percent-nesta-quarta-feira-entenda-como-afeta-seu-bolso.ghtml",
+      "source": "Valor Investe • Brasil",
+      "date": "2026-12-09"
     },
     {
-      "title": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-08"
+      "title": "BC e Fed decidem juros em meio a pressões fiscais e inflacionárias",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bc-e-fed-decidem-juros-em-meio-a-pressoes-fiscais-e-inflacionarias/",
+      "source": "CNN Brasil • Brasil",
+      "date": "2026-12-09"
     },
     {
-      "title": "Neutro em ações e focado em IPCA+: veja onde investir em 2027, segundo a XP Investimentos",
-      "url": "https://www.seudinheiro.com/2026/bolsa-dolar/neutro-em-acoes-e-focado-em-ipca-veja-onde-investir-em-2027-segundo-a-xp-mlim/",
-      "source": "Seu Dinheiro • Brasil",
-      "date": "2026-12-08"
+      "title": "Fed e Copom definem rumo da política monetária nos EUA e no Brasil nesta 'superquarta'",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fed-e-copom-definem-rumo-da-politica-monetaria-nos-eua-e-no-brasil-nesta-superquarta.shtml",
+      "source": "Folha · Mercado • Brasil",
+      "date": "2026-12-09"
     },
     {
-      "title": "Tempo real: Ibovespa fecha em queda de 0,68% com pacote fiscal; dólar avançou 0,58%, acima dos R$ 5,70 - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BYVA0Zk9pMXhkbHRQMlNCSG95ZThrSXg1TEhuWWNfUkFoS1YzX0lMTDd5Mm9TTkhvQXZfOGkta3hFVUljdHVHSFM5MDRGM1FGUHUyd1owdFJHTkh4NUYwb29CS05HS0U2QkFLeFFtUk1MWnUwbnZ3?oc=5",
-      "source": "Money Times • Exterior",
-      "date": "2026-12-08"
+      "title": "Trump pede corte de juros ao Fed às vésperas da decisão de dezembro - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbUR6R214NTNNZ1EtZmRKUUJpTUNaVXdfSDBEaG8wTnI1a3ViZjV2MXJQdy1PWXhKLV9nd29VZlZtbzRsWk9HWnV6VERuaDV3NVpKYnNLQlVqQ3h3a09WeUJfaGF0bGY1WU9DQ1BWdEl4dW1seGZWcktISHo?oc=5",
+      "source": "ISTOÉ DINHEIRO • Exterior",
+      "date": "2026-12-07"
     },
     {
       "title": "Wall Street opera sem viés firme em semana de decisão de juros nos EUA - UOL Economia",
@@ -970,22 +970,22 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Cade aprova venda da CSN Cimentos para chinesa Huaxin sem restrições",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cade-aprova-venda-da-csn-cimentos-para-chinesa-huaxin-sem-restricoes.shtml",
-      "source": "Folha · Mercado",
-      "date": "2026-12-08"
+      "title": "Casamento frustrado: por que Tesla e SpaceX queriam unir forças em IA",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/casamento-frustrado-por-que-tesla-e-spacex-queriam-unir-forcas-em-ia/",
+      "source": "CNN Brasil",
+      "date": "2026-12-09"
     },
     {
-      "title": "Vale cria nova vice-presidência com Kennedy Alencar no comando",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/vale-cria-nova-vice-presidencia-com-kennedy-alencar-no-comando.shtml",
-      "source": "Folha · Mercado",
-      "date": "2026-12-08"
+      "title": "Japão - Ações fecharam o pregão em queda e o Índice Nikkei 225 recuou 1,07%",
+      "url": "https://br.investing.com/news/stock-market-news/japao--acoes-fecharam-o-pregao-em-queda-e-o-indice-nikkei-225-recuou-107-2149067",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-09"
     },
     {
-      "title": "Recompra de cotas: Fiagro Exes Araguaia aprova programa",
-      "url": "https://www.suno.com.br/noticias/recompra-de-cotas-fiagro-exes-araguaia/",
-      "source": "Suno Notícias",
-      "date": "2026-12-08"
+      "title": "Tui prevê lucro maior em 2027 e propõe aumento de 80% no dividendo",
+      "url": "https://br.investing.com/news/stock-market-news/tui-preve-lucro-maior-em-2027-e-propoe-aumento-de-80-no-dividendo-2149064",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-09"
     }
   ],
   "macro": {
