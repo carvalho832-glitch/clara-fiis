@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:42:43+00:00",
+  "generated_at": "2026-12-10T01:32:01+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -383,7 +383,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -463,7 +463,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -535,7 +535,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -775,7 +775,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -827,6 +827,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "VILG11 confirma nova locação e aumenta valor do aluguel",
+          "url": "https://www.suno.com.br/noticias/vilg11-paga-dividendos-por-decimo-mes/",
+          "source": "Suno Notícias",
+          "date": "2026-12-09"
+        },
+        {
           "title": "FII estende projeção de dividendos após venda milionária e novos aluguéis no radar; saiba valor",
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/fii-estende-projecao-de-dividendos-apos-venda-milionaria-e-novos-alugueis-no-radar-saiba-valor-igdl/",
           "source": "Seu Dinheiro",
@@ -847,7 +853,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -899,6 +905,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Fundo imobiliário RBRR11 não divulgará dividendos nesta quarta",
+          "url": "https://www.suno.com.br/noticias/fundo-imobiliario-rbrr11-nao-divulga-dividendos/",
+          "source": "Suno Notícias",
+          "date": "2026-12-09"
+        },
+        {
           "title": "RBRR11: entenda o prazo para declarar custo médio e evitar mais IR",
           "url": "https://www.suno.com.br/noticias/rbrr11-custo-medio-imposto-de-renda-liquidacao/",
           "source": "Suno Notícias",
@@ -909,12 +921,6 @@
           "url": "https://www.suno.com.br/noticias/rbrr11-paga-dividendos-novembro/",
           "source": "Suno Notícias",
           "date": "2026-11-11"
-        },
-        {
-          "title": "Fundo imobiliário recebe aval para comprar ativos de RPRI11, RBRR11 e VCJR11; Ifix recua",
-          "url": "https://www.moneytimes.com.br/fundo-imobiliario-recebe-aval-para-comprar-ativos-de-rpri11-rbrr11-e-vcjr11-ifix-recua-jcav/",
-          "source": "Money Times",
-          "date": "2026-10-29"
         }
       ],
       "news_topics": [],
@@ -924,7 +930,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 161 dias"
+        "Informe antigo: 162 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -940,52 +946,52 @@
   ],
   "headlines": [
     {
-      "title": "Copom deve manter Selic em 13,75% nesta quarta-feira. Entenda como afeta seu bolso",
-      "url": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/12/09/copom-deve-manter-selic-em-1375percent-nesta-quarta-feira-entenda-como-afeta-seu-bolso.ghtml",
-      "source": "Valor Investe • Brasil",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "BC e Fed decidem juros em meio a pressões fiscais e inflacionárias",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bc-e-fed-decidem-juros-em-meio-a-pressoes-fiscais-e-inflacionarias/",
+      "title": "Decisão do Copom era esperada, mas inflação preocupa, diz Rafaela Vitoria",
+      "url": "https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/",
       "source": "CNN Brasil • Brasil",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Selic: Banco Central mantém taxa básica de juros em 13,75% ao ano na última reunião do Copom de 2026",
+      "url": "https://mais.uol.com.br/v/17432591",
+      "source": "UOL Economia • Brasil",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Federal Reserve eleva juro em 0,25 ponto percentual nos Estados Unidos - VEJA",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkNaWkxkTFVDYW1JX09XOG1WWGhXLUZMSmRSSTRXeEhqNzF5aE1vbzJtZjliYXp2UEpEOFgwNXJFMW4zZWFmM1V3R29QOVNZdDRVbWJsMHFtLU9WRmZwZXpZdlhHVFJOX0FlY3dkcWcwNTRHTjUzUWtacjVSV3VmRVVkaF8xX0xJRU4tNVFKYw?oc=5",
+      "source": "VEJA • Exterior",
       "date": "2026-12-09"
     },
     {
-      "title": "Fed e Copom definem rumo da política monetária nos EUA e no Brasil nesta 'superquarta'",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fed-e-copom-definem-rumo-da-politica-monetaria-nos-eua-e-no-brasil-nesta-superquarta.shtml",
-      "source": "Folha · Mercado • Brasil",
+      "title": "Fed sobe juros nos EUA, para faixa entre 4 e 4,25%. Entenda impacto no Brasil - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS0pNNEtlQThDVE5ZOFZuMGNHeURfbzZzZUh0QW5lRURLeUJEOU1SVlZEWGVENlNWRHFJaTNaWVg4bTN3bzJBUWJuR3NPLXBaWkpBa3JBczlhSEJkQmxLSGtzcGVCaEhMREJweEZZdXRuOTJCWVA4amdfT3NlTGkxbG1rZWp1a0NoSUlSX05vRkJiQnM1MGJzZ3JROW9wajRWYUVsNHNhRnlXQUsyX1Q4RmZxdGJvOXE0dnJSTnlLQzJTOEY0MDk3VmhIWDIwQjBJdzlqRUR4a3RVeXBLRk1LcEJ0TmRTc2F1YlBoYy1ScmLSAfABQVVfeXFMT0tKTTRLZUE4Q1ROWThWbjBjR3lEX282c2VIdEFuZUVES3lCRDlNUlZWRFhlRDZTVkRxSWkzWllYOG0zd28yQVFibkdzTy1wWlpKQWtyQXM5YUhCZEJsS0hrc3BlQmhITERCcHhGWXV0bjkyQllQOGpnX09zZUxpMWxta2VqdWtDaElJUl9Ob0ZCYkJzNTBic2dyUTlvcGo0VmFFbDRzYUZ5V0FLMl9UOEZmcXRibzlxNHZyUk55S0MyUzhGNDA5N1ZoSFgyMEIwSXc5akVEeGt0VXlwS0ZNS3BCdE5kU3NhdWJQaGMtUnJi?oc=5",
+      "source": "O GLOBO • Exterior",
       "date": "2026-12-09"
     },
     {
-      "title": "Trump pede corte de juros ao Fed às vésperas da decisão de dezembro - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbUR6R214NTNNZ1EtZmRKUUJpTUNaVXdfSDBEaG8wTnI1a3ViZjV2MXJQdy1PWXhKLV9nd29VZlZtbzRsWk9HWnV6VERuaDV3NVpKYnNLQlVqQ3h3a09WeUJfaGF0bGY1WU9DQ1BWdEl4dW1seGZWcktISHo?oc=5",
-      "source": "ISTOÉ DINHEIRO • Exterior",
-      "date": "2026-12-07"
+      "title": "Governo inclui 'jabuti' e propõe flexibilização de regras do fim da 6x1",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/governo-inclui-jabuti-e-propoe-flexibilizacao-de-regras-do-fim-da-6x1.ghtm",
+      "source": "UOL Economia",
+      "date": "2026-12-10"
     },
     {
-      "title": "Wall Street opera sem viés firme em semana de decisão de juros nos EUA - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmRJbEVJT0tDdkpVOWkycHhsV2l1UEk5RmxkZTJHVWg5SkJsWXVnR3RiQmZDNk1QZmsybVNLTWhXWXRsejc1OWdSQzBnMzVVSUZPcC1tZnNNN0NPYnhwYTJUc2k0RkVJYm4xTjdZdnhhbWtERTBRY3I2V3RPbUl6cm1lemxkci1hcTBtNXRxMTFpTDFKWEpuck9WVWpaY3NZTUdadEJYeExpOVE?oc=5",
-      "source": "UOL Economia • Exterior",
-      "date": "2026-12-07"
+      "title": "Câmara aprova texto-base de projeto de ajuste fiscal",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-aprova-texto-base-de-projeto-de-ajuste-fiscal.htm",
+      "source": "UOL Economia",
+      "date": "2026-12-10"
     },
     {
-      "title": "Casamento frustrado: por que Tesla e SpaceX queriam unir forças em IA",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/casamento-frustrado-por-que-tesla-e-spacex-queriam-unir-forcas-em-ia/",
-      "source": "CNN Brasil",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Japão - Ações fecharam o pregão em queda e o Índice Nikkei 225 recuou 1,07%",
-      "url": "https://br.investing.com/news/stock-market-news/japao--acoes-fecharam-o-pregao-em-queda-e-o-indice-nikkei-225-recuou-107-2149067",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Tui prevê lucro maior em 2027 e propõe aumento de 80% no dividendo",
-      "url": "https://br.investing.com/news/stock-market-news/tui-preve-lucro-maior-em-2027-e-propoe-aumento-de-80-no-dividendo-2149064",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-09"
+      "title": "Lula 4 e o Brasil rural: os rumos atuais não nos levarão à prosperidade ou à maior inclusão no campo",
+      "url": "https://www.estadao.com.br/economia/lula-4-e-o-brasil-rural-os-rumos-atuais-nao-nos-levarao-a-prosperidade-ou-a-maior-inclusao-no-campo/",
+      "source": "Estadão",
+      "date": "2026-12-10"
     }
   ],
   "macro": {
