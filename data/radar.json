@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:32:01+00:00",
+  "generated_at": "2026-12-11T04:27:01+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -42,6 +42,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
+          "source": "Seu Dinheiro",
+          "date": "2026-12-10"
+        },
+        {
           "title": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
           "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
           "source": "Suno Notícias",
@@ -52,12 +58,6 @@
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/quase-r-800-milhoes-na-mesa-o-negocio-que-pode-mudar-a-carteira-do-btlg11-igdl/",
           "source": "Seu Dinheiro",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
-          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-01"
         }
       ],
       "news_topics": [],
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -127,22 +127,22 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "HGLG11 fecha captação com R$ 189 milhões, aquém da meta",
+          "url": "https://www.suno.com.br/noticias/hglg11-levanta-189-milhoes-emissao-cotas/",
+          "source": "Suno Notícias",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "LVBI11 deixa de existir após fusão com HGLG11",
+          "url": "https://www.suno.com.br/noticias/lvbi11-incorporado-hglg11-fusao-cotas/",
+          "source": "Suno Notícias",
+          "date": "2026-12-10"
+        },
+        {
           "title": "FII da XP vende HGLG11 e compra cotas de 6 fundos imobiliários",
           "url": "https://www.suno.com.br/noticias/xpsf11-vende-hglg11-eleva-yield/",
           "source": "Suno Notícias",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Cotistas do HGLG11 já sabem quanto vão receber; veja",
-          "url": "https://www.suno.com.br/noticias/hglg11-dividendo-novembro-pagamento-dezembro-2026/",
-          "source": "Suno Notícias",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
-          "url": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
-          "source": "InfoMoney",
-          "date": "2026-12-01"
         }
       ],
       "news_topics": [],
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -212,6 +212,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "IFIX cai 0,83% na quinta; MXRF11 puxa negociações",
+          "url": "https://www.suno.com.br/noticias/ifix-fecha-baixa-mxrf11-lidera-volume/",
+          "source": "Suno Notícias",
+          "date": "2026-12-10"
+        },
+        {
           "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
           "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
           "source": "Suno Notícias",
@@ -222,12 +228,6 @@
           "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
           "source": "Money Times",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Dividendos do MXRF11 saíram: confira o valor por cota",
-          "url": "https://www.suno.com.br/noticias/mxrf11-dividendos-novembro-pagamento-dezembro/",
-          "source": "Suno Notícias",
-          "date": "2026-12-01"
         }
       ],
       "news_topics": [],
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -383,7 +383,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -463,7 +463,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -535,7 +535,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -775,7 +775,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -853,7 +853,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -930,7 +930,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 162 dias"
+        "Informe antigo: 163 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -946,22 +946,22 @@
   ],
   "headlines": [
     {
-      "title": "Decisão do Copom era esperada, mas inflação preocupa, diz Rafaela Vitoria",
-      "url": "https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/",
+      "title": "Veja como votou cada deputado no 1º turno da PEC que limita alta do gasto e corta 10% de emendas",
+      "url": "https://www.estadao.com.br/economia/veja-como-votou-cada-deputado-no-1-turno-pec-que-limita-alta-do-gasto-e-corta-10-de-emendas/",
+      "source": "Estadão • Brasil",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
+      "url": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Câmara aprova texto do ajuste fiscal que taxa big techs; texto vai à sanção",
+      "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
       "source": "CNN Brasil • Brasil",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Selic: Banco Central mantém taxa básica de juros em 13,75% ao ano na última reunião do Copom de 2026",
-      "url": "https://mais.uol.com.br/v/17432591",
-      "source": "UOL Economia • Brasil",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "title": "Federal Reserve eleva juro em 0,25 ponto percentual nos Estados Unidos - VEJA",
@@ -970,28 +970,28 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Fed sobe juros nos EUA, para faixa entre 4 e 4,25%. Entenda impacto no Brasil - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS0pNNEtlQThDVE5ZOFZuMGNHeURfbzZzZUh0QW5lRURLeUJEOU1SVlZEWGVENlNWRHFJaTNaWVg4bTN3bzJBUWJuR3NPLXBaWkpBa3JBczlhSEJkQmxLSGtzcGVCaEhMREJweEZZdXRuOTJCWVA4amdfT3NlTGkxbG1rZWp1a0NoSUlSX05vRkJiQnM1MGJzZ3JROW9wajRWYUVsNHNhRnlXQUsyX1Q4RmZxdGJvOXE0dnJSTnlLQzJTOEY0MDk3VmhIWDIwQjBJdzlqRUR4a3RVeXBLRk1LcEJ0TmRTc2F1YlBoYy1ScmLSAfABQVVfeXFMT0tKTTRLZUE4Q1ROWThWbjBjR3lEX282c2VIdEFuZUVES3lCRDlNUlZWRFhlRDZTVkRxSWkzWllYOG0zd28yQVFibkdzTy1wWlpKQWtyQXM5YUhCZEJsS0hrc3BlQmhITERCcHhGWXV0bjkyQllQOGpnX09zZUxpMWxta2VqdWtDaElJUl9Ob0ZCYkJzNTBic2dyUTlvcGo0VmFFbDRzYUZ5V0FLMl9UOEZmcXRibzlxNHZyUk55S0MyUzhGNDA5N1ZoSFgyMEIwSXc5akVEeGt0VXlwS0ZNS3BCdE5kU3NhdWJQaGMtUnJi?oc=5",
-      "source": "O GLOBO • Exterior",
+      "title": "Donald Trump acusa Federal Reserve de tentar sufocar economia dos Estados Unidos com alta de juros - Jornal Metropolitan",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVcF9SRzQyZDV6Q0RWT0FZT0hNbFNFVGlsTnZ5SUxHMDY2MnctSktkZWhCbjVmY0pmbEUzdGtaU3VQZFFpbVpjZDVOYVdzLTQzQnFUUTJLeWprODZWSEM1dVdWTWR3Y2h5OTlqdnZwVVZtYTY0cHFIcg?oc=5",
+      "source": "Jornal Metropolitan • Exterior",
       "date": "2026-12-09"
     },
     {
-      "title": "Governo inclui 'jabuti' e propõe flexibilização de regras do fim da 6x1",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/governo-inclui-jabuti-e-propoe-flexibilizacao-de-regras-do-fim-da-6x1.ghtm",
-      "source": "UOL Economia",
-      "date": "2026-12-10"
+      "title": "Veja como votou cada deputado no texto-base da PEC de ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-11"
     },
     {
-      "title": "Câmara aprova texto-base de projeto de ajuste fiscal",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-aprova-texto-base-de-projeto-de-ajuste-fiscal.htm",
-      "source": "UOL Economia",
-      "date": "2026-12-10"
+      "title": "Crime impacta economia legal e saúde da população, diz Videira ao CNN Talks",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/crime-impacta-economia-legal-e-saude-da-populacao-diz-videira-ao-cnn-talks/",
+      "source": "CNN Brasil",
+      "date": "2026-12-11"
     },
     {
-      "title": "Lula 4 e o Brasil rural: os rumos atuais não nos levarão à prosperidade ou à maior inclusão no campo",
-      "url": "https://www.estadao.com.br/economia/lula-4-e-o-brasil-rural-os-rumos-atuais-nao-nos-levarao-a-prosperidade-ou-a-maior-inclusao-no-campo/",
-      "source": "Estadão",
-      "date": "2026-12-10"
+      "title": "Ações da Wesfarmers caem após incidente cibernético na Bunnings",
+      "url": "https://br.investing.com/news/stock-market-news/acoes-da-wesfarmers-caem-apos-incidente-cibernetico-na-bunnings-2151599",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-11"
     }
   ],
   "macro": {
