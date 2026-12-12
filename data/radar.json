@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:27:01+00:00",
+  "generated_at": "2026-12-12T04:14:58+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -127,6 +127,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Lucro do HGLG11 salta 22,3%; confira valor e dividendos",
+          "url": "https://www.suno.com.br/noticias/hglg11-lucro-outubro-2026-fusao-lvbi11/",
+          "source": "Suno Notícias",
+          "date": "2026-12-11"
+        },
+        {
           "title": "HGLG11 fecha captação com R$ 189 milhões, aquém da meta",
           "url": "https://www.suno.com.br/noticias/hglg11-levanta-189-milhoes-emissao-cotas/",
           "source": "Suno Notícias",
@@ -137,12 +143,6 @@
           "url": "https://www.suno.com.br/noticias/lvbi11-incorporado-hglg11-fusao-cotas/",
           "source": "Suno Notícias",
           "date": "2026-12-10"
-        },
-        {
-          "title": "FII da XP vende HGLG11 e compra cotas de 6 fundos imobiliários",
-          "url": "https://www.suno.com.br/noticias/xpsf11-vende-hglg11-eleva-yield/",
-          "source": "Suno Notícias",
-          "date": "2026-12-07"
         }
       ],
       "news_topics": [],
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -383,7 +383,7 @@
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -463,7 +463,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -535,7 +535,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -747,6 +747,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "HGRU11 fecha compra de campus universitário por R$ 83,5 milhões",
+          "url": "https://www.suno.com.br/noticias/hgru11-adquire-campus-universitario-sao-paulo/",
+          "source": "Suno Notícias",
+          "date": "2026-12-11"
+        },
+        {
           "title": "HGRU11 divulga novos dividendos; veja quanto",
           "url": "https://www.suno.com.br/noticias/dividendos-do-hgru11-valor-e-quem-recebe/",
           "source": "Suno Notícias",
@@ -757,17 +763,9 @@
           "url": "https://www.suno.com.br/noticias/trxf11-ou-hgru11-dividendos-indicadores-fiis/",
           "source": "Suno Notícias",
           "date": "2026-11-24"
-        },
-        {
-          "title": "HGRU11 anuncia venda de ativos em SP e vacância de apenas 0,8%",
-          "url": "https://www.suno.com.br/noticias/hgru11-vacancia-baixa-dividendos-outubro/",
-          "source": "Suno Notícias",
-          "date": "2026-11-23"
         }
       ],
-      "news_topics": [
-        "vacância"
-      ],
+      "news_topics": [],
       "score": 70,
       "missing": [
         "vacância física"
@@ -775,7 +773,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -853,7 +851,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -930,7 +928,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 163 dias"
+        "Informe antigo: 164 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -946,22 +944,28 @@
   ],
   "headlines": [
     {
-      "title": "Veja como votou cada deputado no 1º turno da PEC que limita alta do gasto e corta 10% de emendas",
-      "url": "https://www.estadao.com.br/economia/veja-como-votou-cada-deputado-no-1-turno-pec-que-limita-alta-do-gasto-e-corta-10-de-emendas/",
-      "source": "Estadão • Brasil",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
-      "url": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+      "title": "Gestoras de patrimônio orientam famílias a tirar metade dos ativos do Brasil",
+      "url": "https://www.gazetadopovo.com.br/economia/gestoras-de-patrimonio-orientam-familias-a-tirar-metade-dos-ativos-do-brasil/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
-      "title": "Câmara aprova texto do ajuste fiscal que taxa big techs; texto vai à sanção",
-      "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
-      "source": "CNN Brasil • Brasil",
-      "date": "2026-12-11"
+      "title": "Congresso promulga PEC do ajuste fiscal do governo Lula",
+      "url": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Governo Lula cria novo imposto sobre serviços digitais e deve elevar preços",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-lula-cria-novo-imposto-sobre-servicos-digitais-e-deve-elevar-precos/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Fed sobe juros nos EUA, para faixa entre 4 e 4,25%. Entenda impacto no Brasil - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS0pNNEtlQThDVE5ZOFZuMGNHeURfbzZzZUh0QW5lRURLeUJEOU1SVlZEWGVENlNWRHFJaTNaWVg4bTN3bzJBUWJuR3NPLXBaWkpBa3JBczlhSEJkQmxLSGtzcGVCaEhMREJweEZZdXRuOTJCWVA4amdfT3NlTGkxbG1rZWp1a0NoSUlSX05vRkJiQnM1MGJzZ3JROW9wajRWYUVsNHNhRnlXQUsyX1Q4RmZxdGJvOXE0dnJSTnlLQzJTOEY0MDk3VmhIWDIwQjBJdzlqRUR4a3RVeXBLRk1LcEJ0TmRTc2F1YlBoYy1ScmLSAfABQVVfeXFMT0tKTTRLZUE4Q1ROWThWbjBjR3lEX282c2VIdEFuZUVES3lCRDlNUlZWRFhlRDZTVkRxSWkzWllYOG0zd28yQVFibkdzTy1wWlpKQWtyQXM5YUhCZEJsS0hrc3BlQmhITERCcHhGWXV0bjkyQllQOGpnX09zZUxpMWxta2VqdWtDaElJUl9Ob0ZCYkJzNTBic2dyUTlvcGo0VmFFbDRzYUZ5V0FLMl9UOEZmcXRibzlxNHZyUk55S0MyUzhGNDA5N1ZoSFgyMEIwSXc5akVEeGt0VXlwS0ZNS3BCdE5kU3NhdWJQaGMtUnJi?oc=5",
+      "source": "O GLOBO • Exterior",
+      "date": "2026-12-09"
     },
     {
       "title": "Federal Reserve eleva juro em 0,25 ponto percentual nos Estados Unidos - VEJA",
@@ -970,28 +974,22 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Donald Trump acusa Federal Reserve de tentar sufocar economia dos Estados Unidos com alta de juros - Jornal Metropolitan",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVcF9SRzQyZDV6Q0RWT0FZT0hNbFNFVGlsTnZ5SUxHMDY2MnctSktkZWhCbjVmY0pmbEUzdGtaU3VQZFFpbVpjZDVOYVdzLTQzQnFUUTJLeWprODZWSEM1dVdWTWR3Y2h5OTlqdnZwVVZtYTY0cHFIcg?oc=5",
-      "source": "Jornal Metropolitan • Exterior",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Veja como votou cada deputado no texto-base da PEC de ajuste fiscal",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
-      "source": "Folha · Mercado",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Crime impacta economia legal e saúde da população, diz Videira ao CNN Talks",
-      "url": "https://www.cnnbrasil.com.br/nacional/brasil/crime-impacta-economia-legal-e-saude-da-populacao-diz-videira-ao-cnn-talks/",
-      "source": "CNN Brasil",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Ações da Wesfarmers caem após incidente cibernético na Bunnings",
-      "url": "https://br.investing.com/news/stock-market-news/acoes-da-wesfarmers-caem-apos-incidente-cibernetico-na-bunnings-2151599",
+      "title": "Suposto ciberataque derruba planos de saúde em nove estados dos EUA",
+      "url": "https://br.investing.com/news/stock-market-news/suposto-ciberataque-derruba-planos-de-saude-em-nove-estados-dos-eua-2152546",
       "source": "Investing.com Brasil",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Ações para acompanhar na semana de 14 a 18 de dezembro de 2026",
+      "url": "https://br.investing.com/news/stock-market-news/acoes-para-acompanhar-na-semana-de-14-a-18-de-dezembro-de-2026-2152542",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Mega-Sena sorteia prêmio estimado em R$ 12 milhões no domingo; veja até que horas pode apostar",
+      "url": "https://valorinveste.globo.com/loterias/noticia/2026/12/12/mega-sena-3098-sorteio-domingo-veja-ate-que-horas-pode-apostar.ghtml",
+      "source": "Valor Investe",
+      "date": "2026-12-12"
     }
   ],
   "macro": {
