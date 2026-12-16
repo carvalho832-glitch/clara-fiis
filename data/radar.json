@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:42:32+00:00",
+  "generated_at": "2026-12-16T05:03:13+00:00",
   "quote_date": "2026-11-27",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -313,7 +313,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -364,6 +364,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "XPLG11 amplia alerta sobre inadimplência e dividendos",
+          "url": "https://www.suno.com.br/noticias/xplg11-dividendos-sob-risco-inadimplencia/",
+          "source": "Suno Notícias",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Quanto o XPLG11 vai pagar? Fundo revela novos dividendos",
           "url": "https://www.suno.com.br/noticias/xplg11-dividendos-novembro-yield-mercado-livre/",
           "source": "Suno Notícias",
@@ -376,14 +382,16 @@
           "date": "2026-11-23"
         }
       ],
-      "news_topics": [],
+      "news_topics": [
+        "inadimplência"
+      ],
       "score": 90,
       "missing": [],
       "notes": [
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -394,6 +402,7 @@
         "Conferir qualidade das locações, concentração de locatários e estrutura de passivos.",
         "Rendimento recente por cota ainda não verificado",
         "Informe de patrimônio/rendimentos com mais de 90 dias",
+        "Manchete sobre inadimplência: apurar fatos nos relatórios",
         "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
       ],
       "evidence_count": 5,
@@ -463,7 +472,7 @@
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -535,7 +544,7 @@
         "P/VP 0.66",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +625,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +704,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -773,7 +782,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -851,7 +860,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -928,7 +937,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 167 dias"
+        "Informe antigo: 168 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -944,22 +953,22 @@
   ],
   "headlines": [
     {
-      "title": "Natal mais caro: compra de Kevin em ‘Esqueceram de Mim’ sobe 229% desde 1990",
-      "url": "https://www.infomoney.com.br/business/global/compra-de-kevin-no-mercado-em-esqueceram-de-mim-subiu-31-acima-da-inflacao/",
-      "source": "InfoMoney • Brasil",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Para frente ou para trás?",
-      "url": "https://valorinveste.globo.com/blogs/marcelo-trindade/coluna/para-frente-ou-para-tras.ghtml",
-      "source": "Valor Investe • Brasil",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "China e EUA têm diálogo sobre IA sem avanços; Austrália investiga novos ciberataques",
-      "url": "https://www.gazetadopovo.com.br/economia/china-e-eua-tem-dialogo-sobre-ia-sem-avancos-australia-investiga-novos-ciberataques/",
+      "title": "Supremo valida redução da carga horária para trabalhadores brasileiros",
+      "url": "https://www.gazetadopovo.com.br/economia/supremo-valida-reducao-da-carga-horaria-para-trabalhadores-brasileiros/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Fórum Econômico Mundial projeta avanço da inteligência artificial no mercado",
+      "url": "https://www.gazetadopovo.com.br/economia/forum-economico-mundial-projeta-avanco-da-inteligencia-artificial-no-mercado/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Macron diz que não se deve “esperar uma catástrofe” para regular a IA e quer plataforma de diálogo em janeiro",
+      "url": "https://www.gazetadopovo.com.br/economia/macron-diz-que-nao-se-deve-esperar-uma-catastrofe-para-regular-a-ia-e-quer-plataforma-de-dialogo-em-janeiro/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-16"
     },
     {
       "title": "Trump acusa Federal Reserve de frear crescimento econômico dos EUA - CNN Brasil",
@@ -974,22 +983,22 @@
       "date": "2026-12-09"
     },
     {
-      "title": "FTSE 100 de Londres recua com dados salariais confusos e queda da libra",
-      "url": "https://br.investing.com/news/stock-market-news/ftse-100-de-londres-recua-com-dados-salariais-confusos-e-queda-da-libra-2153902",
+      "title": "Lutnick defende fiscalização de chips da Nvidia antes de audiência no Senado",
+      "url": "https://br.investing.com/news/stock-market-news/lutnick-defende-fiscalizacao-de-chips-da-nvidia-antes-de-audiencia-no-senado-2154899",
       "source": "Investing.com Brasil",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
-      "title": "Ações europeias caem com ventos contrários da IA após resultados da Oracle",
-      "url": "https://br.investing.com/news/stock-market-news/acoes-europeias-caem-com-ventos-contrarios-da-ia-apos-resultados-da-oracle-2153900",
+      "title": "Bolsas asiáticas caem com preocupações sobre IA e postura hawkish do Fed",
+      "url": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-caem-com-preocupacoes-sobre-ia-e-postura-hawkish-do-fed-2154884",
       "source": "Investing.com Brasil",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
-      "title": "Puma cai após rebaixamento do RBC com impacto da United Legwear",
-      "url": "https://br.investing.com/news/stock-market-news/puma-cai-apos-rebaixamento-do-rbc-com-impacto-da-united-legwear-2153905",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-15"
+      "title": "Escala 5x2: conheça as regras que passam a valer hoje",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
+      "source": "UOL Economia",
+      "date": "2026-12-16"
     }
   ],
   "macro": {
