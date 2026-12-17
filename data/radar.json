@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T20:18:53+00:00",
-  "quote_date": "2026-12-15",
+  "generated_at": "2026-12-17T03:17:49+00:00",
+  "quote_date": "2026-12-16",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 95.01,
-      "pvp": 0.889,
+      "price": 94.89,
+      "pvp": 0.888,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -67,7 +67,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -87,11 +87,11 @@
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 142.7,
-      "pvp": 0.857,
+      "price": 141.0,
+      "pvp": 0.847,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -149,10 +149,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.86",
+        "P/VP 0.85",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -172,11 +172,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.42,
-      "pvp": 0.909,
+      "price": 8.39,
+      "pvp": 0.906,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.91",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -255,11 +255,11 @@
       "ticker": "KNCR11",
       "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
       "sector": "Recebíveis",
-      "price": 100.19,
-      "pvp": 0.977,
+      "price": 99.98,
+      "pvp": 0.975,
       "yield_month_pct": 1.2197,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 10978689824.66,
       "investors": 578802.0,
       "source_url": "https://capitalagora.com.br/fiis/KNCR11",
@@ -312,9 +312,9 @@
       "score": 82,
       "missing": [],
       "notes": [
-        "P/VP 0.98",
+        "P/VP 0.97",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -329,95 +329,14 @@
       "data_quality": "Parcial"
     },
     {
-      "ticker": "XPLG11",
-      "name": "XP LOG FII RL",
-      "sector": "Logística",
-      "price": 86.3,
-      "pvp": 0.823,
-      "yield_month_pct": 0.7807,
-      "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
-      "equity": 5390513988.23,
-      "investors": 370912.0,
-      "source_url": "https://capitalagora.com.br/fiis/XPLG11",
-      "vacancy_pct": 3.8,
-      "vacancy_reference": "2026-09-30",
-      "vacancy_source": "https://www.clubefii.com.br/fiis/XPLG11?avaliar=true",
-      "vacancy_kind": "Física",
-      "report_risk_note": "Conferir qualidade das locações, concentração de locatários e estrutura de passivos.",
-      "report_url": "https://www.clubefii.com.br/fiis/XPLG11?avaliar=true",
-      "last_dividend": null,
-      "dividend_reference": null,
-      "last_payment": null,
-      "last_com_date": null,
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
-      "dividend_source_type": null,
-      "upcoming_com_date": null,
-      "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": null,
-      "com_date_history": [],
-      "payment_source": null,
-      "news": [
-        {
-          "title": "Fundos imobiliários: inadimplência pesa sobre XPLG11, que vê cotas caírem mais de 5%; como ficam os dividendos?",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/inadimplencia-pesa-sobre-o-xplg11-que-ve-cotas-cairem-mais-de-5-como-ficam-os-dividendos-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Fundo imobiliário XPLG11 tem seis inquilinos inadimplentes e alerta para risco nos dividendos; IFIX recua",
-          "url": "https://www.moneytimes.com.br/fundo-imobiliario-xplg11-tem-seis-inquilinos-inadimplentes-e-alerta-para-risco-nos-dividendos-ifix-recua-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "XPLG11 amplia alerta sobre inadimplência e dividendos",
-          "url": "https://www.suno.com.br/noticias/xplg11-dividendos-sob-risco-inadimplencia/",
-          "source": "Suno Notícias",
-          "date": "2026-12-15"
-        }
-      ],
-      "news_topics": [
-        "inadimplência"
-      ],
-      "score": 90,
-      "missing": [],
-      "notes": [
-        "P/VP 0.82",
-        "Rendimento mensal do informe: 0.78%",
-        "Vacância 3.8%",
-        "Informe antigo: 168 dias"
-      ],
-      "classification": "Monitorar",
-      "observations": [
-        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
-        "Vacância física informada: 3.8%"
-      ],
-      "cautions": [
-        "Conferir qualidade das locações, concentração de locatários e estrutura de passivos.",
-        "Rendimento recente por cota ainda não verificado",
-        "Informe de patrimônio/rendimentos com mais de 90 dias",
-        "Manchete sobre inadimplência: apurar fatos nos relatórios",
-        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
-      ],
-      "evidence_count": 5,
-      "data_quality": "Parcial"
-    },
-    {
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 146.06,
-      "pvp": 0.894,
+      "price": 147.39,
+      "pvp": 0.902,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -470,10 +389,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.89",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -490,14 +409,95 @@
       "data_quality": "Parcial"
     },
     {
+      "ticker": "XPLG11",
+      "name": "XP LOG FII RL",
+      "sector": "Logística",
+      "price": 81.4,
+      "pvp": 0.776,
+      "yield_month_pct": 0.7807,
+      "source_reference": "2026-07-01",
+      "quote_date": "2026-12-16",
+      "equity": 5390513988.23,
+      "investors": 370912.0,
+      "source_url": "https://capitalagora.com.br/fiis/XPLG11",
+      "vacancy_pct": 3.8,
+      "vacancy_reference": "2026-09-30",
+      "vacancy_source": "https://www.clubefii.com.br/fiis/XPLG11?avaliar=true",
+      "vacancy_kind": "Física",
+      "report_risk_note": "Conferir qualidade das locações, concentração de locatários e estrutura de passivos.",
+      "report_url": "https://www.clubefii.com.br/fiis/XPLG11?avaliar=true",
+      "last_dividend": null,
+      "dividend_reference": null,
+      "last_payment": null,
+      "last_com_date": null,
+      "next_payment": null,
+      "next_ex_date": null,
+      "next_dividend": null,
+      "dividend_source_type": null,
+      "upcoming_com_date": null,
+      "upcoming_ex_date": null,
+      "upcoming_payment_date": null,
+      "upcoming_per_share": null,
+      "upcoming_source": null,
+      "upcoming_source_type": null,
+      "latest_com_date": null,
+      "com_date_history": [],
+      "payment_source": null,
+      "news": [
+        {
+          "title": "Fundos imobiliários: inadimplência pesa sobre XPLG11, que vê cotas caírem mais de 5%; como ficam os dividendos?",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/inadimplencia-pesa-sobre-o-xplg11-que-ve-cotas-cairem-mais-de-5-como-ficam-os-dividendos-igdl/",
+          "source": "Seu Dinheiro",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Fundo imobiliário XPLG11 tem seis inquilinos inadimplentes e alerta para risco nos dividendos; IFIX recua",
+          "url": "https://www.moneytimes.com.br/fundo-imobiliario-xplg11-tem-seis-inquilinos-inadimplentes-e-alerta-para-risco-nos-dividendos-ifix-recua-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "XPLG11 amplia alerta sobre inadimplência e dividendos",
+          "url": "https://www.suno.com.br/noticias/xplg11-dividendos-sob-risco-inadimplencia/",
+          "source": "Suno Notícias",
+          "date": "2026-12-15"
+        }
+      ],
+      "news_topics": [
+        "inadimplência"
+      ],
+      "score": 73,
+      "missing": [],
+      "notes": [
+        "P/VP 0.78",
+        "Rendimento mensal do informe: 0.78%",
+        "Vacância 3.8%",
+        "Informe antigo: 169 dias"
+      ],
+      "classification": "Monitorar",
+      "observations": [
+        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
+        "Vacância física informada: 3.8%"
+      ],
+      "cautions": [
+        "Conferir qualidade das locações, concentração de locatários e estrutura de passivos.",
+        "Rendimento recente por cota ainda não verificado",
+        "Informe de patrimônio/rendimentos com mais de 90 dias",
+        "Manchete sobre inadimplência: apurar fatos nos relatórios",
+        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
+      ],
+      "evidence_count": 5,
+      "data_quality": "Parcial"
+    },
+    {
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 57.9,
-      "pvp": 0.554,
+      "price": 58.1,
+      "pvp": 0.556,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -542,10 +542,10 @@
       "score": 31,
       "missing": [],
       "notes": [
-        "P/VP 0.55",
+        "P/VP 0.56",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -566,11 +566,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 85.58,
+      "price": 85.95,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -601,6 +601,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "XPML11 confirma pagamento de dividendos em dezembro",
+          "url": "https://www.suno.com.br/noticias/xpml11-fundo-confirma-dividendos-dezembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Renda de R$ 1.000 com XPML11: como conseguir?",
           "url": "https://www.suno.com.br/noticias/xpml11-cotas-necessarias-renda-mensal/",
           "source": "Suno Notícias",
@@ -611,12 +617,6 @@
           "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
           "source": "Money Times",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Pingou mais cedo: XPML11 recebe R$ 170,5 milhões antes do previsto após vender fatia de shopping de luxo",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/pingou-mais-cedo-xpml11-recebe-r-170-milhoes-antes-do-previsto-apos-vender-fatia-de-shopping-de-luxo-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-11-30"
         }
       ],
       "news_topics": [],
@@ -626,7 +626,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -646,11 +646,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 97.14,
-      "pvp": 0.841,
+      "price": 97.86,
+      "pvp": 0.848,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -703,9 +703,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.84",
+        "P/VP 0.85",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -724,11 +724,11 @@
       "ticker": "HGRU11",
       "name": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Renda urbana",
-      "price": 112.65,
-      "pvp": 0.879,
+      "price": 113.63,
+      "pvp": 0.886,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -781,9 +781,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.88",
+        "P/VP 0.89",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -802,11 +802,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 89.22,
-      "pvp": 0.816,
+      "price": 88.8,
+      "pvp": 0.812,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -859,9 +859,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.82",
+        "P/VP 0.81",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -884,7 +884,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -938,7 +938,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 168 dias"
+        "Informe antigo: 169 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -954,21 +954,21 @@
   ],
   "headlines": [
     {
-      "title": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "title": "Supermercados reduzem horário de atendimento após mudança na escala de trabalho",
+      "url": "https://www.gazetadopovo.com.br/economia/supermercados-reduzem-horario-de-atendimento-apos-mudanca-na-escala-de-trabalho/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Câmara aprova projeto que pune bancos por recusar serviços a políticos e investigados",
+      "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-que-pune-bancos-por-recusar-servicos-a-politicos-e-investigados/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
       "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
-      "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
-      "source": "InfoMoney • Brasil",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Economia da Argentina entra em recessão técnica",
-      "url": "https://investnews.com.br/economia/economia-da-argentina-entra-em-recessao-tecnica/",
-      "source": "InvestNews • Brasil",
       "date": "2026-12-16"
     },
     {
@@ -984,28 +984,28 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz",
-      "url": "https://www.infomoney.com.br/mundo/parlamento-da-noruega-destitui-presidente-do-comite-do-premio-nobel-da-paz/",
-      "source": "InfoMoney",
-      "date": "2026-12-16"
+      "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
+      "source": "G1 Economia",
+      "date": "2026-12-17"
     },
     {
-      "title": "Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos",
-      "url": "https://www.infomoney.com.br/saude/brasil-registra-quase-3-mil-casos-de-mpox-em-2026-maior-numero-em-quatro-anos/",
-      "source": "InfoMoney",
-      "date": "2026-12-16"
+      "title": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+      "source": "G1 Economia",
+      "date": "2026-12-17"
     },
     {
-      "title": "Os mais lidos de 2026: Amazon revela os livros mais populares entre os brasileiros no Kindle este ano",
-      "url": "https://www.seudinheiro.com/2026/lifestyle/os-mais-lidos-de-2026-amazon-revela-os-livros-mais-populares-entre-os-brasileiros-no-kindle-este-ano-sama/",
-      "source": "Seu Dinheiro",
-      "date": "2026-12-16"
+      "title": "Lorival Luz assume comando da Raízen em nova etapa da recuperação extrajudicial",
+      "url": "https://www.infomoney.com.br/business/lorival-luz-assume-comando-da-raizen-em-nova-etapa-da-recuperacao-extrajudicial/",
+      "source": "InfoMoney",
+      "date": "2026-12-17"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
