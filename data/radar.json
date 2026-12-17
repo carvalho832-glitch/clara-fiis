@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:17:49+00:00",
+  "generated_at": "2026-12-17T17:13:52+00:00",
   "quote_date": "2026-12-16",
   "weekly_status": "Atualizado",
   "funds": [
@@ -42,6 +42,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "BTLG11 anuncia dividendos para dezembro; confira quanto",
+          "url": "https://www.suno.com.br/noticias/btlg11-dividendos-pagamento-dezembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-17"
+        },
+        {
           "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
           "source": "Seu Dinheiro",
@@ -52,12 +58,6 @@
           "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
           "source": "Suno Notícias",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Quase R$ 800 milhões na mesa: o negócio que pode mudar a carteira do BTLG11",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/quase-r-800-milhoes-na-mesa-o-negocio-que-pode-mudar-a-carteira-do-btlg11-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-12-04"
         }
       ],
       "news_topics": [],
@@ -954,22 +954,22 @@
   ],
   "headlines": [
     {
-      "title": "Supermercados reduzem horário de atendimento após mudança na escala de trabalho",
-      "url": "https://www.gazetadopovo.com.br/economia/supermercados-reduzem-horario-de-atendimento-apos-mudanca-na-escala-de-trabalho/",
+      "title": "Nvidia sobe 10% em Wall Street enquanto Lutnick depõe no Senado sobre chips enviados à China",
+      "url": "https://www.gazetadopovo.com.br/economia/nvidia-sobe-10-em-wall-street-enquanto-lutnick-depoe-no-senado-sobre-chips-enviados-a-china/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-17"
     },
     {
-      "title": "Câmara aprova projeto que pune bancos por recusar serviços a políticos e investigados",
-      "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-que-pune-bancos-por-recusar-servicos-a-politicos-e-investigados/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Fintech investigada por elo com PCC é liquidada pelo Banco Central; saiba o que fazer se você tem dinheiro na BK",
+      "url": "https://www.seudinheiro.com/2026/empresas/fintech-investigada-por-elo-com-pcc-e-liquidada-pelo-banco-central-saiba-o-que-fazer-se-voce-tem-dinheiro-na-bk/",
+      "source": "Seu Dinheiro • Brasil",
       "date": "2026-12-17"
     },
     {
-      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-16"
+      "title": "Banco Central reduziu pela metade a previsão de crescimento do PIB de 2027",
+      "url": "https://mais.uol.com.br/v/17433681",
+      "source": "UOL Economia • Brasil",
+      "date": "2026-12-17"
     },
     {
       "title": "Trump acusa Federal Reserve de frear crescimento econômico dos EUA - CNN Brasil",
@@ -984,21 +984,21 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-      "source": "G1 Economia",
+      "title": "Brasileiro quer internet grátis, mas cobra segurança contra anúncios falsos",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/brasileiro-quer-internet-gratis-mas-cobra-seguranca-contra-anuncios-falsos.htm",
+      "source": "UOL Economia",
       "date": "2026-12-17"
     },
     {
-      "title": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
-      "source": "G1 Economia",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Lorival Luz assume comando da Raízen em nova etapa da recuperação extrajudicial",
-      "url": "https://www.infomoney.com.br/business/lorival-luz-assume-comando-da-raizen-em-nova-etapa-da-recuperacao-extrajudicial/",
+      "title": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
+      "url": "https://www.infomoney.com.br/politica/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca/",
       "source": "InfoMoney",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Suécia - Ações fecharam o pregão em alta e o Índice OMX Stockholm 30 avançou 1,07%",
+      "url": "https://br.investing.com/news/stock-market-news/suecia--acoes-fecharam-o-pregao-em-alta-e-o-indice-omx-stockholm-30-avancou-107-2156846",
+      "source": "Investing.com Brasil",
       "date": "2026-12-17"
     }
   ],
