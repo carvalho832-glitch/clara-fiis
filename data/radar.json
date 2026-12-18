@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T17:13:52+00:00",
-  "quote_date": "2026-12-16",
+  "generated_at": "2026-12-18T02:23:24+00:00",
+  "quote_date": "2026-12-17",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 94.89,
-      "pvp": 0.888,
+      "price": 94.27,
+      "pvp": 0.882,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -64,10 +64,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.89",
+        "P/VP 0.88",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -87,11 +87,11 @@
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 141.0,
-      "pvp": 0.847,
+      "price": 141.96,
+      "pvp": 0.853,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -152,7 +152,7 @@
         "P/VP 0.85",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -172,11 +172,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.39,
-      "pvp": 0.906,
+      "price": 8.31,
+      "pvp": 0.897,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -234,9 +234,9 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.91",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -255,11 +255,11 @@
       "ticker": "KNCR11",
       "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
       "sector": "Recebíveis",
-      "price": 99.98,
-      "pvp": 0.975,
+      "price": 100.04,
+      "pvp": 0.976,
       "yield_month_pct": 1.2197,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 10978689824.66,
       "investors": 578802.0,
       "source_url": "https://capitalagora.com.br/fiis/KNCR11",
@@ -312,9 +312,9 @@
       "score": 82,
       "missing": [],
       "notes": [
-        "P/VP 0.97",
+        "P/VP 0.98",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -332,11 +332,11 @@
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 147.39,
-      "pvp": 0.902,
+      "price": 145.5,
+      "pvp": 0.891,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -389,10 +389,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.90",
+        "P/VP 0.89",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -412,11 +412,11 @@
       "ticker": "XPLG11",
       "name": "XP LOG FII RL",
       "sector": "Logística",
-      "price": 81.4,
-      "pvp": 0.776,
+      "price": 78.1,
+      "pvp": 0.745,
       "yield_month_pct": 0.7807,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 5390513988.23,
       "investors": 370912.0,
       "source_url": "https://capitalagora.com.br/fiis/XPLG11",
@@ -469,10 +469,10 @@
       "score": 73,
       "missing": [],
       "notes": [
-        "P/VP 0.78",
+        "P/VP 0.74",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -493,11 +493,11 @@
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 58.1,
-      "pvp": 0.556,
+      "price": 57.21,
+      "pvp": 0.547,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -542,10 +542,10 @@
       "score": 31,
       "missing": [],
       "notes": [
-        "P/VP 0.56",
+        "P/VP 0.55",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -566,11 +566,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 85.95,
+      "price": 84.0,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -626,7 +626,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -646,11 +646,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 97.86,
-      "pvp": 0.848,
+      "price": 97.26,
+      "pvp": 0.843,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -679,6 +679,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "VISC11 gira R$ 1,2 bi em shoppings e eleva ganho de capital",
+          "url": "https://www.suno.com.br/noticias/visc11-movimenta-shoppings-ganho-capital/",
+          "source": "Suno Notícias",
+          "date": "2026-12-17"
+        },
+        {
           "title": "VISC11 e mais 128 FIIs pagam dividendos hoje (14); veja os valores",
           "url": "https://www.suno.com.br/noticias/dividendos-dos-fiis-mxrf11-hglg11-hoje/",
           "source": "Suno Notícias",
@@ -689,12 +695,6 @@
           "url": "https://www.suno.com.br/noticias/visc11-paga-dividendos-novembro/",
           "source": "Suno Notícias",
           "date": "2026-12-02"
-        },
-        {
-          "title": "VISC11 ou HGBS11: indicadores dos FIIs de shopping centers em debate",
-          "url": "https://www.suno.com.br/noticias/visc11-ou-hgbs11-indicadores-fundos-shopping/",
-          "source": "Suno Notícias",
-          "date": "2026-11-11"
         }
       ],
       "news_topics": [],
@@ -703,9 +703,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.85",
+        "P/VP 0.84",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -724,11 +724,11 @@
       "ticker": "HGRU11",
       "name": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Renda urbana",
-      "price": 113.63,
-      "pvp": 0.886,
+      "price": 111.15,
+      "pvp": 0.867,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -781,9 +781,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.89",
+        "P/VP 0.87",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -802,11 +802,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 88.8,
-      "pvp": 0.812,
+      "price": 89.18,
+      "pvp": 0.816,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -859,9 +859,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.81",
+        "P/VP 0.82",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -884,7 +884,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-17",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -938,7 +938,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 169 dias"
+        "Informe antigo: 170 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -954,21 +954,27 @@
   ],
   "headlines": [
     {
-      "title": "Nvidia sobe 10% em Wall Street enquanto Lutnick depõe no Senado sobre chips enviados à China",
-      "url": "https://www.gazetadopovo.com.br/economia/nvidia-sobe-10-em-wall-street-enquanto-lutnick-depoe-no-senado-sobre-chips-enviados-a-china/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-17"
+      "title": "Falta de dados oculta perfil do profissional LGBTQIA+ e prejudica inclusão no mercado",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/falta-de-dados-oculta-perfil-do-profissional-lgbtqia-e-prejudica-inclusao-no-mercado.shtml",
+      "source": "Folha · Mercado • Brasil",
+      "date": "2026-12-18"
     },
     {
-      "title": "Fintech investigada por elo com PCC é liquidada pelo Banco Central; saiba o que fazer se você tem dinheiro na BK",
-      "url": "https://www.seudinheiro.com/2026/empresas/fintech-investigada-por-elo-com-pcc-e-liquidada-pelo-banco-central-saiba-o-que-fazer-se-voce-tem-dinheiro-na-bk/",
-      "source": "Seu Dinheiro • Brasil",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Banco Central reduziu pela metade a previsão de crescimento do PIB de 2027",
-      "url": "https://mais.uol.com.br/v/17433681",
+      "title": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm",
       "source": "UOL Economia • Brasil",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Dois anos após acidente, Voepass está sem voos, em crise financeira e com 12 réus",
+      "url": "https://www.gazetadopovo.com.br/economia/voepass-acidente-o-que-aconteceu/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Trump diz estar decepcionado com Warsh e quer juros mais baixos no Fed - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3FSSGNIZzVqeEpRbTk0V1JnUXYtMDNwNnNUZ25fdFhBcHdGdEdzek5kbXlVeGdDSmdZa1k1WEk4bkZqZkE1Q1VaQkQ2dWJINGU4Rnh2ZXhnNFNKV1hCSVFwQmtSZUg5S3MwWllrRjktZHBQa2NUUXZrSXd2NkdESl8wbzZ1TURjZzVWb0piWTRWODMzSklWbnRwbkgtQUZiRVdoRkE0WThyZFZN?oc=5",
+      "source": "TV Sim Brasil • Exterior",
       "date": "2026-12-17"
     },
     {
@@ -978,34 +984,28 @@
       "date": "2026-12-14"
     },
     {
-      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
-      "source": "G1 • Exterior",
-      "date": "2026-12-09"
+      "title": "Datafolha: Para 58% dos trabalhadores, ser homem aumenta chances de sucesso nas empresas",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-para-58-dos-trabalhadores-ser-homem-aumenta-chances-de-sucesso-nas-empresas.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-18"
     },
     {
-      "title": "Brasileiro quer internet grátis, mas cobra segurança contra anúncios falsos",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/brasileiro-quer-internet-gratis-mas-cobra-seguranca-contra-anuncios-falsos.htm",
-      "source": "UOL Economia",
-      "date": "2026-12-17"
+      "title": "Folha e FGV lançam pesquisa Diversidade nas Empresas 2026",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/folha-e-fgv-lancam-pesquisa-diversidade-nas-empresas-2026.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-18"
     },
     {
-      "title": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
-      "url": "https://www.infomoney.com.br/politica/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca/",
-      "source": "InfoMoney",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Suécia - Ações fecharam o pregão em alta e o Índice OMX Stockholm 30 avançou 1,07%",
-      "url": "https://br.investing.com/news/stock-market-news/suecia--acoes-fecharam-o-pregao-em-alta-e-o-indice-omx-stockholm-30-avancou-107-2156846",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-17"
+      "title": "Presença feminina cresce em cargos de chefia, mas metade das empresas segue sem mulheres no topo",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/presenca-feminina-cresce-em-cargos-de-chefia-mas-metade-das-empresas-segue-sem-mulheres-no-topo.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-18"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
