@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T16:47:56+00:00",
-  "quote_date": "2026-12-17",
+  "generated_at": "2026-12-19T02:15:34+00:00",
+  "quote_date": "2026-12-18",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 94.27,
-      "pvp": 0.882,
+      "price": 94.5,
+      "pvp": 0.884,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -67,7 +67,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -87,11 +87,11 @@
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 141.96,
-      "pvp": 0.853,
+      "price": 143.75,
+      "pvp": 0.864,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -127,6 +127,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11",
+          "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
+          "source": "Suno Notícias",
+          "date": "2026-12-18"
+        },
+        {
           "title": "LVBI11: extinção do fundo se confirma com fusão ao HGLG11",
           "url": "https://www.suno.com.br/noticias/lvbi11-fundo-extinto-fusao-hglg11/",
           "source": "Suno Notícias",
@@ -137,22 +143,16 @@
           "url": "https://www.suno.com.br/noticias/hglg11-incorporacao-lvbi11-entenda-mudancas/",
           "source": "Suno Notícias",
           "date": "2026-12-14"
-        },
-        {
-          "title": "VISC11 e mais 128 FIIs pagam dividendos hoje (14); veja os valores",
-          "url": "https://www.suno.com.br/noticias/dividendos-dos-fiis-mxrf11-hglg11-hoje/",
-          "source": "Suno Notícias",
-          "date": "2026-12-14"
         }
       ],
       "news_topics": [],
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.85",
+        "P/VP 0.86",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -172,11 +172,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.31,
-      "pvp": 0.897,
+      "price": 8.44,
+      "pvp": 0.911,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -234,9 +234,9 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.90",
+        "P/VP 0.91",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -252,91 +252,14 @@
       "data_quality": "Parcial"
     },
     {
-      "ticker": "KNCR11",
-      "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
-      "sector": "Recebíveis",
-      "price": 100.04,
-      "pvp": 0.976,
-      "yield_month_pct": 1.2197,
-      "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
-      "equity": 10978689824.66,
-      "investors": 578802.0,
-      "source_url": "https://capitalagora.com.br/fiis/KNCR11",
-      "vacancy_pct": null,
-      "vacancy_reference": null,
-      "vacancy_source": null,
-      "vacancy_kind": null,
-      "report_risk_note": null,
-      "report_url": null,
-      "last_dividend": 1.13,
-      "dividend_reference": "2026-10-14",
-      "last_payment": "2026-10-14",
-      "last_com_date": "2026-09-30",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
-      "dividend_source_type": "Anúncio revisado manualmente",
-      "upcoming_com_date": null,
-      "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": "2026-09-30",
-      "com_date_history": [
-        "2026-09-30"
-      ],
-      "payment_source": "https://www.fundsexplorer.com.br/noticias/kncr11-dividendos-outubro",
-      "news": [
-        {
-          "title": "KNCR11 tem terceiro corte seguido de dividendos em novembro",
-          "url": "https://www.suno.com.br/noticias/kncr11-corta-dividendo-terceiro-mes-seguido/",
-          "source": "Suno Notícias",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
-          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
-          "source": "Suno Notícias",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Juros nas alturas fazem fundo imobiliário disparar como favorito dos analistas; veja os FIIs mais indicados para este mês",
-          "url": "https://www.moneytimes.com.br/juros-nas-alturas-fazem-kncr11-disparar-entre-os-favoritos-dos-analistas-veja-os-fiis-mais-indicados-para-este-mes-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-08"
-        }
-      ],
-      "news_topics": [],
-      "score": 82,
-      "missing": [],
-      "notes": [
-        "P/VP 0.98",
-        "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 170 dias"
-      ],
-      "classification": "Monitorar",
-      "observations": [
-        "Valor por cota divulgado: R$ 1,13"
-      ],
-      "cautions": [
-        "Conferir inadimplência, garantias e concentração dos CRIs",
-        "Informe de patrimônio/rendimentos com mais de 90 dias",
-        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
-      ],
-      "evidence_count": 6,
-      "data_quality": "Parcial"
-    },
-    {
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 145.5,
-      "pvp": 0.891,
+      "price": 146.1,
+      "pvp": 0.894,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -392,7 +315,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -409,14 +332,88 @@
       "data_quality": "Parcial"
     },
     {
+      "ticker": "KNCR11",
+      "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
+      "sector": "Recebíveis",
+      "price": 101.65,
+      "pvp": 0.992,
+      "yield_month_pct": 1.2197,
+      "source_reference": "2026-07-01",
+      "quote_date": "2026-12-18",
+      "equity": 10978689824.66,
+      "investors": 578802.0,
+      "source_url": "https://capitalagora.com.br/fiis/KNCR11",
+      "vacancy_pct": null,
+      "vacancy_reference": null,
+      "vacancy_source": null,
+      "vacancy_kind": null,
+      "report_risk_note": null,
+      "report_url": null,
+      "last_dividend": null,
+      "dividend_reference": null,
+      "last_payment": null,
+      "last_com_date": null,
+      "next_payment": null,
+      "next_ex_date": null,
+      "next_dividend": null,
+      "dividend_source_type": null,
+      "upcoming_com_date": null,
+      "upcoming_ex_date": null,
+      "upcoming_payment_date": null,
+      "upcoming_per_share": null,
+      "upcoming_source": null,
+      "upcoming_source_type": null,
+      "latest_com_date": null,
+      "com_date_history": [],
+      "payment_source": null,
+      "news": [
+        {
+          "title": "KNCR11 tem terceiro corte seguido de dividendos em novembro",
+          "url": "https://www.suno.com.br/noticias/kncr11-corta-dividendo-terceiro-mes-seguido/",
+          "source": "Suno Notícias",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
+          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
+          "source": "Suno Notícias",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Juros nas alturas fazem fundo imobiliário disparar como favorito dos analistas; veja os FIIs mais indicados para este mês",
+          "url": "https://www.moneytimes.com.br/juros-nas-alturas-fazem-kncr11-disparar-entre-os-favoritos-dos-analistas-veja-os-fiis-mais-indicados-para-este-mes-igdl/",
+          "source": "Money Times",
+          "date": "2026-12-08"
+        }
+      ],
+      "news_topics": [],
+      "score": 82,
+      "missing": [],
+      "notes": [
+        "P/VP 0.99",
+        "Rendimento mensal do informe: 1.22%",
+        "Informe antigo: 171 dias"
+      ],
+      "classification": "Monitorar",
+      "observations": [],
+      "cautions": [
+        "Rendimento recente por cota ainda não verificado",
+        "Conferir inadimplência, garantias e concentração dos CRIs",
+        "Informe de patrimônio/rendimentos com mais de 90 dias",
+        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
+      ],
+      "evidence_count": 5,
+      "data_quality": "Parcial"
+    },
+    {
       "ticker": "XPLG11",
       "name": "XP LOG FII RL",
       "sector": "Logística",
-      "price": 78.1,
-      "pvp": 0.745,
+      "price": 81.34,
+      "pvp": 0.775,
       "yield_month_pct": 0.7807,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 5390513988.23,
       "investors": 370912.0,
       "source_url": "https://capitalagora.com.br/fiis/XPLG11",
@@ -469,10 +466,10 @@
       "score": 73,
       "missing": [],
       "notes": [
-        "P/VP 0.74",
+        "P/VP 0.78",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -493,11 +490,11 @@
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 57.21,
-      "pvp": 0.547,
+      "price": 58.49,
+      "pvp": 0.56,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -542,10 +539,10 @@
       "score": 31,
       "missing": [],
       "notes": [
-        "P/VP 0.55",
+        "P/VP 0.56",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -566,11 +563,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 84.0,
+      "price": 84.9,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -626,7 +623,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -646,11 +643,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 97.26,
-      "pvp": 0.843,
+      "price": 98.65,
+      "pvp": 0.855,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -703,9 +700,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.84",
+        "P/VP 0.85",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -724,11 +721,11 @@
       "ticker": "HGRU11",
       "name": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Renda urbana",
-      "price": 111.15,
-      "pvp": 0.867,
+      "price": 111.08,
+      "pvp": 0.866,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -757,6 +754,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11",
+          "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
+          "source": "Suno Notícias",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Fundo imobiliário adquire campus da Cruzeiro do Sul por R$ 83,5 milhões; veja detalhes",
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-compra-campus-da-cruzeiro-do-sul-por-r-835-milhoes-igdl/",
           "source": "Money Times",
@@ -767,12 +770,6 @@
           "url": "https://www.suno.com.br/noticias/hgru11-adquire-campus-universitario-sao-paulo/",
           "source": "Suno Notícias",
           "date": "2026-12-11"
-        },
-        {
-          "title": "HGRU11 divulga novos dividendos; veja quanto",
-          "url": "https://www.suno.com.br/noticias/dividendos-do-hgru11-valor-e-quem-recebe/",
-          "source": "Suno Notícias",
-          "date": "2026-12-04"
         }
       ],
       "news_topics": [],
@@ -783,7 +780,7 @@
       "notes": [
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -802,11 +799,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 89.18,
-      "pvp": 0.816,
+      "price": 89.8,
+      "pvp": 0.821,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -861,7 +858,7 @@
       "notes": [
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -884,7 +881,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-17",
+      "quote_date": "2026-12-18",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -938,7 +935,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 170 dias"
+        "Informe antigo: 171 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -954,52 +951,52 @@
   ],
   "headlines": [
     {
-      "title": "Pacote fiscal melhora primário, mas não segura dívida ante PIB, diz IFI",
-      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/ifi-pacote-fiscal-melhora-primario-em-r-217-bi-em-2027-mas-divida-vai-a-1097pib-em-2037.htm",
-      "source": "UOL Economia • Brasil",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "Cuba estima queda de 12% do PIB em 2026 impactado por pressão dos EUA",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cuba-estima-queda-de-12-do-pib-em-2026-impactado-por-pressao-dos-eua.shtml",
+      "title": "BC limita transferências de dinheiro recebido à noite em fins de semana e feriados",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-limita-transferencias-de-dinheiro-recebido-a-noite-em-fins-de-semana-e-feriados.shtml",
       "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
-      "title": "Pacote fiscal melhora primário em R$ 22 bi em 2027, mas dívida vai a 110% do PIB em 2037, diz IFI",
-      "url": "https://www.estadao.com.br/economia/ifi-pacote-fiscal-melhora-primario-divida-pib/",
+      "title": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana contra fraudes",
+      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-contra-fraudes.htm",
+      "source": "UOL Economia • Brasil",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+      "url": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
       "source": "Estadão • Brasil",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Ouro cai 1,5% após dirigentes do Fed reforçar perspectiva de juros elevados nos EUA; saldo da semana também é negativo - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxSmRlclJ6SWRqSktnTUtjd2lUQllENnhHR25Jc1lUR1JiSWdjYTZpZkRMOTc5QVgyRW5VMjBELV9zeFlBbFY4VndvQk1odUItUFdTUXAwWUpERnE0Tnc?oc=5",
+      "source": "Money Times • Exterior",
       "date": "2026-12-18"
     },
     {
-      "title": "Trump acusa Federal Reserve de frear crescimento econômico dos EUA - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1A5dGdRUC1vdHhpY3pSZGpSUlNlQWl0ZlJzb21WQk5GdjBUZEdKaldxRHRZMzNQX2pLYW1VTGhBeHNtZW54bko3cGtZV1Rld09jNGpmZVlwdVJqOXNOUk1ORlI5SER5dVEtNVhaOTh3d3BxWjFqdnMzclg3ZGJfWk9ZMnRGSnhrbURJTWZ4TS03S0RkMFNtOGV0OG1lTjdfQ1FObmxQTGxWZnZ2R0xIOUFqcGpOUWJfZnJsbHAwREYzbWM?oc=5",
-      "source": "CNN Brasil • Exterior",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
-      "source": "G1 • Exterior",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Dinamarca - Ações fecharam o pregão em queda e o Índice OMX Copenhagen 20 recuou 0,36%",
-      "url": "https://br.investing.com/news/stock-market-news/dinamarca--acoes-fecharam-o-pregao-em-queda-e-o-indice-omx-copenhagen-20-recuou-036-2157765",
-      "source": "Investing.com Brasil",
+      "title": "Membro do Fed avalia que choque de demanda da IA implica juros mais altos nos EUA - Folha de Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlFxVm9BVGhTODN5Mm9RR29mRGMtRFdUUHk1U0F4VjQwaWFKYmRDNjB6ZWw2OUZPaHVUZVpZd0xhZk1feE5JLWFhTmFncDZKc3lVcmJZQk9fLV9Lb0JVLXptTWVjUENGMTZ2Um9lcFdQQm8teXhIbE1pd0wyREpGOTNnYThJZzdSTC1wVU1JNUpGbWFTZy1GVUdQNjg3T3Fua1otYlhDc216UGU3eG5HSdIBtAFBVV95cUxOeW5fU1JETlVwclRvSVVxU21hbjQtWkhfeHMwcjlRd01neHVNRWF6YXdrOHM3c2dDRnBVMGtvQlZMUUlZUXVTY280WTdmR09tSVh2UTZGcHRBQTd2RW1MWl9LalFxNURaSHdPVEFLNTFIT2FfSmt1bFZwaGhFalVSSm9hQlFhNUstZFFseXd2Yl9XNU4wYVRkUVhFcEhVd1pxM0VHRmpNVGJXRlR1WDR5emFXdTU?oc=5",
+      "source": "Folha de Pernambuco • Exterior",
       "date": "2026-12-18"
     },
     {
-      "title": "Quem ganha mais com o novo Minha Casa, Minha Vida? Bancos apontam as construtoras favorecidas e veem ações baratas",
-      "url": "https://www.seudinheiro.com/2026/empresas/minha-casa-minha-vida-mcmv-fica-mais-generoso-e-bancos-veem-as-construtoras-baratas-demais-depois-de-um-ano-de-queda-nas-acoes-mazv/",
-      "source": "Seu Dinheiro",
-      "date": "2026-12-18"
+      "title": "Edital oferece R$ 50 milhões para tecnologia de catadores",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/edital-oferece-r-50-milhoes-para-tecnologia-de-catadores.ghtm",
+      "source": "UOL Economia",
+      "date": "2026-12-19"
     },
     {
-      "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-      "source": "G1 Economia",
-      "date": "2026-12-18"
+      "title": "PT é a representação da esquerda popular, diz Boulos durante filiação",
+      "url": "https://www.cnnbrasil.com.br/politica/pt-e-a-representacao-da-esquerda-popular-diz-boulos-durante-filiacao/",
+      "source": "CNN Brasil",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "A surpresa de 2026 não foi a ausência de crises, mas a capacidade do mundo de conviver com elas",
+      "url": "https://www.estadao.com.br/economia/fabio-gallo/a-surpresa-de-2026-nao-foi-a-ausencia-de-crises-mas-a-capacidade-do-mundo-de-conviver-com-elas/",
+      "source": "Estadão",
+      "date": "2026-12-19"
     }
   ],
   "macro": {
