@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:15:34+00:00",
+  "generated_at": "2026-12-21T20:16:42+00:00",
   "quote_date": "2026-12-18",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.88",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.86",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.91",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -315,7 +315,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -392,7 +392,7 @@
       "notes": [
         "P/VP 0.99",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -469,7 +469,7 @@
         "P/VP 0.78",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -523,6 +523,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "PVBI11 projeta dividendo 27% maior em 2027",
+          "url": "https://www.suno.com.br/noticias/pvbi11-estimativa-dividendo-2027/",
+          "source": "Suno Notícias",
+          "date": "2026-12-21"
+        },
+        {
           "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
           "source": "Money Times",
@@ -542,7 +548,7 @@
         "P/VP 0.56",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -623,7 +629,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -702,7 +708,7 @@
       "notes": [
         "P/VP 0.85",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -780,7 +786,7 @@
       "notes": [
         "P/VP 0.87",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -858,7 +864,7 @@
       "notes": [
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -935,7 +941,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 171 dias"
+        "Informe antigo: 173 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -951,58 +957,58 @@
   ],
   "headlines": [
     {
-      "title": "BC limita transferências de dinheiro recebido à noite em fins de semana e feriados",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-limita-transferencias-de-dinheiro-recebido-a-noite-em-fins-de-semana-e-feriados.shtml",
-      "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-19"
+      "title": "CMN e Banco Central endurecem regras para bancos, exigem sede física e estabelecem prazo para início das operações",
+      "url": "https://www.seudinheiro.com/2026/economia/cmn-endurece-regras-para-bancos-exige-sede-fisica-e-estabelece-prazo-para-inicio-das-operacoes-lmrs/",
+      "source": "Seu Dinheiro • Brasil",
+      "date": "2026-12-21"
     },
     {
-      "title": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana contra fraudes",
-      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-contra-fraudes.htm",
-      "source": "UOL Economia • Brasil",
-      "date": "2026-12-19"
+      "title": "Adiamento da reforma tributária traz alívio a empresas, mas gera custos e insegurança jurídica",
+      "url": "https://www.gazetadopovo.com.br/economia/adiamento-reforma-tributaria-pros-e-contras/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-21"
     },
     {
-      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
-      "url": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
-      "source": "Estadão • Brasil",
-      "date": "2026-12-19"
+      "title": "Pix bate novo recorde com 331,3 milhões de transações em um único dia",
+      "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/21/pix-bate-novo-recorde-com-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "source": "Valor Investe • Brasil",
+      "date": "2026-12-21"
     },
     {
-      "title": "Ouro cai 1,5% após dirigentes do Fed reforçar perspectiva de juros elevados nos EUA; saldo da semana também é negativo - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxSmRlclJ6SWRqSktnTUtjd2lUQllENnhHR25Jc1lUR1JiSWdjYTZpZkRMOTc5QVgyRW5VMjBELV9zeFlBbFY4VndvQk1odUItUFdTUXAwWUpERnE0Tnc?oc=5",
-      "source": "Money Times • Exterior",
-      "date": "2026-12-18"
+      "title": "Juros alto nos EUA ameaça empresas de inteligência artificial - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkZQb21DT0ZfRGlZalBTSlY2X3pPT25OS05QVi1VbFNiTzZIRUhRcWh3SDFuQ3ZXTVZ6YlktS3A2YkJyLTBwNXFySm9kbDhtNzI3Ml9HR1MtbjRZZEVtSUZGVy1wdUFRYVp2c2szTkNHZl92UWRKOGJKMHNQdktHRVVSRF9ZR2RvYjY2RGhVd19acUtNbVJaQ2UxeDVrZ0Zhd1ZHNnlBTEpTZkNXM3puc0ZLRi1jWk9oM2x6ZA?oc=5",
+      "source": "CNN Brasil • Exterior",
+      "date": "2026-12-20"
     },
     {
-      "title": "Membro do Fed avalia que choque de demanda da IA implica juros mais altos nos EUA - Folha de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlFxVm9BVGhTODN5Mm9RR29mRGMtRFdUUHk1U0F4VjQwaWFKYmRDNjB6ZWw2OUZPaHVUZVpZd0xhZk1feE5JLWFhTmFncDZKc3lVcmJZQk9fLV9Lb0JVLXptTWVjUENGMTZ2Um9lcFdQQm8teXhIbE1pd0wyREpGOTNnYThJZzdSTC1wVU1JNUpGbWFTZy1GVUdQNjg3T3Fua1otYlhDc216UGU3eG5HSdIBtAFBVV95cUxOeW5fU1JETlVwclRvSVVxU21hbjQtWkhfeHMwcjlRd01neHVNRWF6YXdrOHM3c2dDRnBVMGtvQlZMUUlZUXVTY280WTdmR09tSVh2UTZGcHRBQTd2RW1MWl9LalFxNURaSHdPVEFLNTFIT2FfSmt1bFZwaGhFalVSSm9hQlFhNUstZFFseXd2Yl9XNU4wYVRkUVhFcEhVd1pxM0VHRmpNVGJXRlR1WDR5emFXdTU?oc=5",
-      "source": "Folha de Pernambuco • Exterior",
-      "date": "2026-12-18"
+      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
+      "source": "G1 • Exterior",
+      "date": "2026-12-09"
     },
     {
-      "title": "Edital oferece R$ 50 milhões para tecnologia de catadores",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/edital-oferece-r-50-milhoes-para-tecnologia-de-catadores.ghtm",
-      "source": "UOL Economia",
-      "date": "2026-12-19"
+      "title": "Greve contra governo Milei provoca cancelamentos e atrasos em voos na Argentina",
+      "url": "https://www.infomoney.com.br/mundo/greve-contra-governo-milei-provoca-cancelamentos-e-atrasos-em-voos-na-argentina/",
+      "source": "InfoMoney",
+      "date": "2026-12-21"
     },
     {
-      "title": "PT é a representação da esquerda popular, diz Boulos durante filiação",
-      "url": "https://www.cnnbrasil.com.br/politica/pt-e-a-representacao-da-esquerda-popular-diz-boulos-durante-filiacao/",
+      "title": "Evra detona lanterna Manchester United e chama jogadores de “Teletubbies”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/evra-detona-lanterna-manchester-united-e-chama-jogadores-de-teletubbies/",
       "source": "CNN Brasil",
-      "date": "2026-12-19"
+      "date": "2026-12-21"
     },
     {
-      "title": "A surpresa de 2026 não foi a ausência de crises, mas a capacidade do mundo de conviver com elas",
-      "url": "https://www.estadao.com.br/economia/fabio-gallo/a-surpresa-de-2026-nao-foi-a-ausencia-de-crises-mas-a-capacidade-do-mundo-de-conviver-com-elas/",
-      "source": "Estadão",
-      "date": "2026-12-19"
+      "title": "Uma para comprar, outra para vender: BTG escolhe suas apostas entre frigoríficos para 2027",
+      "url": "https://www.moneytimes.com.br/uma-para-comprar-outra-para-vender-btg-escolhe-suas-apostas-entre-frigorificos-para-2027/",
+      "source": "Money Times",
+      "date": "2026-12-21"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
