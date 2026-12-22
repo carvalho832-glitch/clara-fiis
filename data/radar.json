@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T20:16:42+00:00",
-  "quote_date": "2026-12-18",
+  "generated_at": "2026-12-22T03:56:43+00:00",
+  "quote_date": "2026-12-21",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 94.5,
-      "pvp": 0.884,
+      "price": 96.6,
+      "pvp": 0.904,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -64,10 +64,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.88",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -87,11 +87,11 @@
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 143.75,
-      "pvp": 0.864,
+      "price": 147.0,
+      "pvp": 0.883,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -149,10 +149,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.86",
+        "P/VP 0.88",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -172,11 +172,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.44,
-      "pvp": 0.911,
+      "price": 8.59,
+      "pvp": 0.927,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -234,9 +234,9 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.91",
+        "P/VP 0.93",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -255,11 +255,11 @@
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 146.1,
-      "pvp": 0.894,
+      "price": 154.4,
+      "pvp": 0.945,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -312,10 +312,10 @@
       "score": 90,
       "missing": [],
       "notes": [
-        "P/VP 0.89",
+        "P/VP 0.94",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -335,11 +335,11 @@
       "ticker": "KNCR11",
       "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
       "sector": "Recebíveis",
-      "price": 101.65,
-      "pvp": 0.992,
+      "price": 102.3,
+      "pvp": 0.998,
       "yield_month_pct": 1.2197,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 10978689824.66,
       "investors": 578802.0,
       "source_url": "https://capitalagora.com.br/fiis/KNCR11",
@@ -390,9 +390,9 @@
       "score": 82,
       "missing": [],
       "notes": [
-        "P/VP 0.99",
+        "P/VP 1.00",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -409,11 +409,11 @@
       "ticker": "XPLG11",
       "name": "XP LOG FII RL",
       "sector": "Logística",
-      "price": 81.34,
-      "pvp": 0.775,
+      "price": 82.8,
+      "pvp": 0.789,
       "yield_month_pct": 0.7807,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 5390513988.23,
       "investors": 370912.0,
       "source_url": "https://capitalagora.com.br/fiis/XPLG11",
@@ -466,10 +466,10 @@
       "score": 73,
       "missing": [],
       "notes": [
-        "P/VP 0.78",
+        "P/VP 0.79",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -490,11 +490,11 @@
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 58.49,
-      "pvp": 0.56,
+      "price": 60.5,
+      "pvp": 0.579,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -545,10 +545,10 @@
       "score": 31,
       "missing": [],
       "notes": [
-        "P/VP 0.56",
+        "P/VP 0.58",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -569,11 +569,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 84.9,
+      "price": 87.82,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -629,7 +629,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -649,11 +649,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 98.65,
-      "pvp": 0.855,
+      "price": 101.48,
+      "pvp": 0.879,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -706,9 +706,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.85",
+        "P/VP 0.88",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -727,11 +727,11 @@
       "ticker": "HGRU11",
       "name": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Renda urbana",
-      "price": 111.08,
-      "pvp": 0.866,
+      "price": 115.42,
+      "pvp": 0.9,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -784,9 +784,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.87",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -805,11 +805,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 89.8,
-      "pvp": 0.821,
+      "price": 90.89,
+      "pvp": 0.831,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -862,9 +862,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.82",
+        "P/VP 0.83",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -887,7 +887,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-18",
+      "quote_date": "2026-12-21",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -941,7 +941,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 173 dias"
+        "Informe antigo: 174 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -957,21 +957,21 @@
   ],
   "headlines": [
     {
-      "title": "CMN e Banco Central endurecem regras para bancos, exigem sede física e estabelecem prazo para início das operações",
-      "url": "https://www.seudinheiro.com/2026/economia/cmn-endurece-regras-para-bancos-exige-sede-fisica-e-estabelece-prazo-para-inicio-das-operacoes-lmrs/",
-      "source": "Seu Dinheiro • Brasil",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Adiamento da reforma tributária traz alívio a empresas, mas gera custos e insegurança jurídica",
-      "url": "https://www.gazetadopovo.com.br/economia/adiamento-reforma-tributaria-pros-e-contras/",
+      "title": "Câmara dos EUA aprova controles a chips de IA, e CEO da Nvidia pede desculpas a funcionários",
+      "url": "https://www.gazetadopovo.com.br/economia/camara-dos-eua-aprova-controles-a-chips-de-ia-e-ceo-da-nvidia-pede-desculpas-a-funcionarios/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
-      "title": "Pix bate novo recorde com 331,3 milhões de transações em um único dia",
-      "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/12/21/pix-bate-novo-recorde-com-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
-      "source": "Valor Investe • Brasil",
+      "title": "O que o Brasil precisa fazer para recuperar o “selo de bom pagador” perdido na gestão Dilma",
+      "url": "https://www.gazetadopovo.com.br/economia/grau-de-investimento-divida-publica/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Ministro Dias Toffoli adia início da cobrança da reforma tributária para março",
+      "url": "https://www.gazetadopovo.com.br/economia/ministro-dias-toffoli-adia-inicio-da-cobranca-da-reforma-tributaria-para-marco/",
+      "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-21"
     },
     {
@@ -987,28 +987,28 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Greve contra governo Milei provoca cancelamentos e atrasos em voos na Argentina",
-      "url": "https://www.infomoney.com.br/mundo/greve-contra-governo-milei-provoca-cancelamentos-e-atrasos-em-voos-na-argentina/",
-      "source": "InfoMoney",
-      "date": "2026-12-21"
+      "title": "Ações de semicondutores asiáticos caem com novas restrições dos EUA a chips",
+      "url": "https://br.investing.com/news/stock-market-news/acoes-de-semicondutores-asiaticos-caem-com-novas-restricoes-dos-eua-a-chips-2159314",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-22"
     },
     {
-      "title": "Evra detona lanterna Manchester United e chama jogadores de “Teletubbies”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/evra-detona-lanterna-manchester-united-e-chama-jogadores-de-teletubbies/",
-      "source": "CNN Brasil",
-      "date": "2026-12-21"
+      "title": "Rock In Rio troca Heineken por Ambev e terá patrocínio da Corona em 2028",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rock-in-rio-troca-heineken-por-ambev-e-tera-patrocinio-da-corona-em-2028.shtml",
+      "source": "Folha · Mercado",
+      "date": "2026-12-22"
     },
     {
-      "title": "Uma para comprar, outra para vender: BTG escolhe suas apostas entre frigoríficos para 2027",
-      "url": "https://www.moneytimes.com.br/uma-para-comprar-outra-para-vender-btg-escolhe-suas-apostas-entre-frigorificos-para-2027/",
-      "source": "Money Times",
-      "date": "2026-12-21"
+      "title": "Holding irlandesa da Binance registra lucro pré-imposto de € 2,8 bilhões",
+      "url": "https://br.investing.com/news/stock-market-news/holding-irlandesa-da-binance-registra-lucro-preimposto-de--28-bilhoes-2159301",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-22"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
