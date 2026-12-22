@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:56:43+00:00",
+  "generated_at": "2026-12-22T17:59:02+00:00",
   "quote_date": "2026-12-21",
   "weekly_status": "Atualizado",
   "funds": [
@@ -760,6 +760,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Fundo HGRU11 fecha negócio de R$744,4 milhões com Atacadão",
+          "url": "https://www.suno.com.br/noticias/hgru11-adquire-imoveis-atacadao-sale-leaseback/",
+          "source": "Suno Notícias",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11",
           "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
           "source": "Suno Notícias",
@@ -770,12 +776,6 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-compra-campus-da-cruzeiro-do-sul-por-r-835-milhoes-igdl/",
           "source": "Money Times",
           "date": "2026-12-14"
-        },
-        {
-          "title": "HGRU11 fecha compra de campus universitário por R$ 83,5 milhões",
-          "url": "https://www.suno.com.br/noticias/hgru11-adquire-campus-universitario-sao-paulo/",
-          "source": "Suno Notícias",
-          "date": "2026-12-11"
         }
       ],
       "news_topics": [],
@@ -957,22 +957,22 @@
   ],
   "headlines": [
     {
-      "title": "Câmara dos EUA aprova controles a chips de IA, e CEO da Nvidia pede desculpas a funcionários",
-      "url": "https://www.gazetadopovo.com.br/economia/camara-dos-eua-aprova-controles-a-chips-de-ia-e-ceo-da-nvidia-pede-desculpas-a-funcionarios/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Cubanos lutam para manter espírito natalino em meio a apagões e ameaças dos EUA",
+      "url": "https://www.cnnbrasil.com.br/internacional/cubanos-lutam-para-manter-espirito-natalino-em-meio-a-apagoes-e-ameacas-dos-eua/",
+      "source": "CNN Brasil • Brasil",
       "date": "2026-12-22"
     },
     {
-      "title": "O que o Brasil precisa fazer para recuperar o “selo de bom pagador” perdido na gestão Dilma",
-      "url": "https://www.gazetadopovo.com.br/economia/grau-de-investimento-divida-publica/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Morgan Stanley lista 10 surpresas que podem movimentar os mercados globais em 2027",
+      "url": "https://www.infomoney.com.br/mercados/morgan-stanley-lista-10-surpresas-que-podem-movimentar-os-mercados-globais-em-2027/",
+      "source": "InfoMoney • Brasil",
       "date": "2026-12-22"
     },
     {
-      "title": "Ministro Dias Toffoli adia início da cobrança da reforma tributária para março",
-      "url": "https://www.gazetadopovo.com.br/economia/ministro-dias-toffoli-adia-inicio-da-cobranca-da-reforma-tributaria-para-marco/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-21"
+      "title": "BCE recomenda manter dinheiro vivo em casa diante do aumento de ciberataques a bancos",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bce-recomenda-manter-dinheiro-vivo-em-casa-diante-do-aumento-de-ciberataques-a-bancos.shtml",
+      "source": "Folha · Mercado • Brasil",
+      "date": "2026-12-22"
     },
     {
       "title": "Juros alto nos EUA ameaça empresas de inteligência artificial - CNN Brasil",
@@ -987,21 +987,21 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Ações de semicondutores asiáticos caem com novas restrições dos EUA a chips",
-      "url": "https://br.investing.com/news/stock-market-news/acoes-de-semicondutores-asiaticos-caem-com-novas-restricoes-dos-eua-a-chips-2159314",
-      "source": "Investing.com Brasil",
+      "title": "Marcos Pereira recusa convite de Lula para ministério e cita eleitores de direita",
+      "url": "https://www.infomoney.com.br/politica/marcos-pereira-recusa-convite-de-lula-para-ministerio-e-cita-eleitores-de-direita/",
+      "source": "InfoMoney",
       "date": "2026-12-22"
     },
     {
-      "title": "Rock In Rio troca Heineken por Ambev e terá patrocínio da Corona em 2028",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rock-in-rio-troca-heineken-por-ambev-e-tera-patrocinio-da-corona-em-2028.shtml",
-      "source": "Folha · Mercado",
+      "title": "Deslizamento de terra no sul do Peru deixa pelo menos 23 mortos",
+      "url": "https://www.cnnbrasil.com.br/internacional/deslizamento-de-terra-no-sul-do-peru-deixa-mortos-e-desaparecidos/",
+      "source": "CNN Brasil",
       "date": "2026-12-22"
     },
     {
-      "title": "Holding irlandesa da Binance registra lucro pré-imposto de € 2,8 bilhões",
-      "url": "https://br.investing.com/news/stock-market-news/holding-irlandesa-da-binance-registra-lucro-preimposto-de--28-bilhoes-2159301",
-      "source": "Investing.com Brasil",
+      "title": "Partnership: regras de saída expõem fragilidade das assessorias de investimentos",
+      "url": "https://www.infomoney.com.br/advisor/partnership-regras-de-saida-expoem-fragilidade-das-assessorias-de-investimentos/",
+      "source": "InfoMoney",
       "date": "2026-12-22"
     }
   ],
