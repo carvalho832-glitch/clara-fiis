@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:21:23+00:00",
+  "generated_at": "2026-12-23T17:55:01+00:00",
   "quote_date": "2026-12-22",
   "weekly_status": "Atualizado",
   "funds": [
@@ -604,6 +604,12 @@
       "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
       "news": [
         {
+          "title": "Dividendos hoje: os fundos imobiliários que pagam nesta quarta",
+          "url": "https://www.suno.com.br/noticias/dividendos-hoje-fundos-imobiliarios-pagam-quarta/",
+          "source": "Suno Notícias",
+          "date": "2026-12-23"
+        },
+        {
           "title": "XPML11 confirma pagamento de dividendos em dezembro",
           "url": "https://www.suno.com.br/noticias/xpml11-fundo-confirma-dividendos-dezembro/",
           "source": "Suno Notícias",
@@ -614,12 +620,6 @@
           "url": "https://www.suno.com.br/noticias/xpml11-cotas-necessarias-renda-mensal/",
           "source": "Suno Notícias",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP",
-          "url": "https://www.moneytimes.com.br/veja-15-fundos-imobiliarios-fiis-para-ter-na-carteira-em-dezembro-segundo-a-xp-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-02"
         }
       ],
       "news_topics": [],
@@ -957,51 +957,51 @@
   ],
   "headlines": [
     {
-      "title": "BC e CVM atuarão juntos na supervisão de ativos tokenizados",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/bc-e-cvm-atuarao-juntos-na-regulacao-de-criptoativos-e-tokenizacao.ghtm",
+      "title": "Inflação persistente nos EUA mantém altas de juros no radar do Fed em 2027",
+      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/23/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027.htm",
       "source": "UOL Economia • Brasil",
       "date": "2026-12-23"
     },
     {
-      "title": "Celina Leão pede aval de deputados para criar estatal que assumirá dívidas do BRB",
-      "url": "https://www.gazetadopovo.com.br/economia/celina-leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-brb/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
+      "url": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
+      "source": "InfoMoney • Brasil",
       "date": "2026-12-23"
     },
     {
-      "title": "Tamanho da encrenca em 2027 depende de como governo vai reagir, diz Marcos Lisboa",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tamanho-da-encrenca-em-2027-depende-de-como-governo-vai-reagir-diz-marcos-lisboa.shtml",
-      "source": "Folha · Mercado • Brasil",
+      "title": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+      "source": "G1 Economia • Brasil",
       "date": "2026-12-23"
     },
     {
-      "title": "Perda de confiança pode elevar risco de recessão nos EUA em 2027 - Jornal GGN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYWpUSVdNVm02RFlUZUF2UTVscTZpVnh6aVZ1TEdmajNGRVBUR0trSlUyb1Vua01SV1FVcUZCQVVhTFNOeTRjVG1NRkVnck1nYk9Nd1ZWbVRRUFZKOS1OMHNEc0FUYV93Z0pFbGw0OVM4b0RDeGM5MXFreFI1NUZlYUtvUQ?oc=5",
-      "source": "Jornal GGN • Exterior",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Juros mais altos nos EUA podem mudar estratégia de investidores brasileiros em 2027 - Paraíba Business",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPclVYOFh3UXU1MHdhZ25HRkpybFZWWS1hYkprV0JfNjNBck45dzQxamtDYmpnZXRqSmlVbmV1OUJrWEp0Qzhnem9YWjZmNzIwSFc3eUM2amxWMWlhOUxVRkFxYWJhcDZEUm5MM2cxVmdTNXBZOGNJX0s0N3BLTDNILW1VOHZVM3hsZUZ5a2JfVU5YLXp5enN3QVdkNThuejJfQkVsMjdvVW5ESmdNWVBSTWlsTnVTdw?oc=5",
-      "source": "Paraíba Business • Exterior",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Itaú Private busca US$ 10 bi no Uruguai e mira mais quatro países",
-      "url": "https://www.estadao.com.br/economia/coluna-da-broad/itau-private-busca-us-10-bi-no-uruguai-e-mira-mais-quatro-paises/",
-      "source": "Estadão",
+      "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027 - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lfeE85bUtQRGozS0NHNE5WUW9UZ3BtRzNsaFVqSVU1THFzQkFKc3BqX3E2OXBpU1hIODA2SWpYc3BIYmNTNW1FRmd2aWhjSHQyYlZiU0g1UWJuLTJSekNSNEs2Wk1nTTFIczdvYm5WMVpSa3ZXcVpHZ1dvTTVwVUc5OEtzWVhPZTRCTmdXYU1DSTlJeDJzcEV3UkgtMnRaZHZ5TkFpZ09OZVYzUFlJeHozT2k0aDdLYXo2Ug?oc=5",
+      "source": "Money Times • Exterior",
       "date": "2026-12-23"
     },
     {
-      "title": "Morre Clint Eastwood: os filmes que marcaram a trajetória do astro em Hollywood",
-      "url": "https://www.cnnbrasil.com.br/pop/cinema/morre-clint-eastwood-os-filmes-que-marcaram-a-trajetoria-do-astro-em-hollywood/",
-      "source": "CNN Brasil",
+      "title": "Inflação dos EUA segue alta e sustenta aposta em dois novos aumentos de juros em 2027 - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGtSY1U0d1FwM2MtSXNPZjI1b0pjUU1jdE9FMVZDX3BBVFp5bkpFM0lQV05KTXBIRlpEb2ZhaFhJNTRIbENoZWdUZmJDdWpRaVpHTmVLR3o1Z2J5NWVGZ2NjcWJmdkdNYTlQYUFHLUU0ckh2YmUwVmIybGl6Z1Nwb3BVMUl1M3BJajVLQXVoMGtkQXl3ZHo1QlctSHY4QXhHNGVCRV8walQxZUZVdTFBYWI5WWZ3eHM?oc=5",
+      "source": "BPMoney • Exterior",
       "date": "2026-12-23"
     },
     {
-      "title": "Vazio há meses, prédio do Banco Master busca vencer má fama e achar inquilino",
-      "url": "https://www.estadao.com.br/economia/coluna-da-broad/vazio-ha-meses-predio-do-banco-master-busca-vencer-ma-fama-e-achar-inquilino/",
-      "source": "Estadão",
+      "title": "Herdeira do Walmart terá time da NBA em Las Vegas por US$ 13 bilhões",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/herdeira-do-walmart-tera-time-da-nba-em-las-vegas-por-us-13-bilhoes.ghtm",
+      "source": "UOL Economia",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta",
+      "url": "https://www.seudinheiro.com/2026/economia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-equipe-economica-e-ibovespa-vira-para-alta-julw/",
+      "source": "Seu Dinheiro",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Autor de livro sobre vampiro é preso no México por supostamente inspirar crime real",
+      "url": "https://www.infomoney.com.br/mundo/autor-de-livro-sobre-vampiro-e-preso-no-mexico-por-supostamente-inspirar-crime-real/",
+      "source": "InfoMoney",
       "date": "2026-12-23"
     }
   ],
