@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:19:22+00:00",
+  "generated_at": "2026-12-24T17:47:07+00:00",
   "quote_date": "2026-12-23",
   "weekly_status": "Atualizado",
   "funds": [
@@ -379,12 +379,6 @@
           "url": "https://www.suno.com.br/noticias/diferencas-dividendos-knri11-hgre11/",
           "source": "Suno Notícias",
           "date": "2026-11-12"
-        },
-        {
-          "title": "KNRI11: como funciona o fundo imobiliário da Kinea",
-          "url": "https://www.suno.com.br/noticias/knri11-imoveis-inquilinos-dividendos-fundo/",
-          "source": "Suno Notícias",
-          "date": "2026-11-09"
         }
       ],
       "news_topics": [
@@ -956,21 +950,21 @@
   ],
   "headlines": [
     {
-      "title": "Câmara do DF aprova criação de estatal temporária para absorver rombo no BRB",
-      "url": "https://www.gazetadopovo.com.br/economia/camara-do-df-aprova-criacao-de-estatal-temporaria-para-absorver-rombo-no-brb/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Analistas veem risco de retaliação chinesa com terras raras se lei de chips dos EUA entrar em vigor",
-      "url": "https://www.gazetadopovo.com.br/economia/analistas-veem-risco-de-retaliacao-chinesa-com-terras-raras-se-lei-de-chips-dos-eua-entrar-em-vigor/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
       "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Milei admite queda do PIB, mas descarta recessão da Argentina",
+      "url": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
+      "source": "Estadão • Brasil",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Ajuste fiscal que faz o PIB crescer não é mito",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+      "source": "Folha · Mercado • Brasil",
       "date": "2026-12-24"
     },
     {
@@ -980,27 +974,27 @@
       "date": "2026-12-23"
     },
     {
-      "title": "Inflação dos EUA segue alta e sustenta aposta em dois novos aumentos de juros em 2027 - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGtSY1U0d1FwM2MtSXNPZjI1b0pjUU1jdE9FMVZDX3BBVFp5bkpFM0lQV05KTXBIRlpEb2ZhaFhJNTRIbENoZWdUZmJDdWpRaVpHTmVLR3o1Z2J5NWVGZ2NjcWJmdkdNYTlQYUFHLUU0ckh2YmUwVmIybGl6Z1Nwb3BVMUl1M3BJajVLQXVoMGtkQXl3ZHo1QlctSHY4QXhHNGVCRV8walQxZUZVdTFBYWI5WWZ3eHM?oc=5",
-      "source": "BPMoney • Exterior",
-      "date": "2026-12-23"
+      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
+      "source": "G1 • Exterior",
+      "date": "2026-12-09"
     },
     {
-      "title": "Ministério da Saúde envia alerta sobre queimadas pelo WhatsApp no PA",
-      "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/ministerio-da-saude-envia-alerta-sobre-queimadas-pelo-whatsapp-no-pa/",
-      "source": "CNN Brasil",
+      "title": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
+      "source": "G1 Economia",
       "date": "2026-12-24"
     },
     {
-      "title": "Futuros americanos estáveis após ganhos com extensão da trégua comercial",
-      "url": "https://br.investing.com/news/stock-market-news/futuros-americanos-estaveis-apos-ganhos-com-extensao-da-tregua-comercial-2160959",
+      "title": "Por que as ações da MARA Holdings estão subindo hoje?",
+      "url": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-mara-holdings-estao-subindo-hoje-93CH-2161195",
       "source": "Investing.com Brasil",
       "date": "2026-12-24"
     },
     {
-      "title": "CSN vende siderúrgica na Alemanha para grupo espanhol por cerca de R$ 3,3 bilhões",
-      "url": "https://www.estadao.com.br/economia/negocios/csn-vende-siderurgica-alemanha-grupo-espanhol/",
-      "source": "Estadão",
+      "title": "Por que as ações da CoreWeave estão subindo hoje?",
+      "url": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-coreweave-estao-subindo-hoje-93CH-2161194",
+      "source": "Investing.com Brasil",
       "date": "2026-12-24"
     }
   ],
