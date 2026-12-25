@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:47:07+00:00",
+  "generated_at": "2026-12-25T03:10:36+00:00",
   "quote_date": "2026-12-23",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -315,7 +315,7 @@
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -390,7 +390,7 @@
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -466,7 +466,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -541,7 +541,7 @@
         "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -622,7 +622,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -701,7 +701,7 @@
       "notes": [
         "P/VP 0.91",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -779,7 +779,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -857,7 +857,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -934,7 +934,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 176 dias"
+        "Informe antigo: 177 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -950,21 +950,21 @@
   ],
   "headlines": [
     {
-      "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Milei admite queda do PIB, mas descarta recessão da Argentina",
-      "url": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
-      "source": "Estadão • Brasil",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Ajuste fiscal que faz o PIB crescer não é mito",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+      "title": "Concentrados em áreas urbanas, principais data centers do país enfrentam resistência local",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml",
       "source": "Folha · Mercado • Brasil",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Empreendedores brasileiros superam obstáculos estatais e expandem negócios",
+      "url": "https://www.gazetadopovo.com.br/economia/empreendedores-brasileiros-superam-obstaculos-estatais-e-expandem-negocios/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-previsoes-pouco-otimistas-do-jpmorgan-para-a-economia-brasileira-em-2027/",
+      "source": "CNN Brasil • Brasil",
       "date": "2026-12-24"
     },
     {
@@ -980,22 +980,22 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
+      "title": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
       "source": "G1 Economia",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
-      "title": "Por que as ações da MARA Holdings estão subindo hoje?",
-      "url": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-mara-holdings-estao-subindo-hoje-93CH-2161195",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-24"
+      "title": "Os cientistas estão decifrando o código da comunicação entre espécies. Isso é algo bom?",
+      "url": "https://www.cnnbrasil.com.br/ciencia/os-cientistas-estao-decifrando-o-codigo-da-comunicacao-entre-especies-isso-e-algo-bom/",
+      "source": "CNN Brasil",
+      "date": "2026-12-25"
     },
     {
-      "title": "Por que as ações da CoreWeave estão subindo hoje?",
-      "url": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-coreweave-estao-subindo-hoje-93CH-2161194",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-24"
+      "title": "‘Gracias’, Brasil: Viva a amizade entre os povos",
+      "url": "https://www.estadao.com.br/economia/fabio-giambiagi/gracias-brasil-viva-a-amizade-entre-los-pueblos/",
+      "source": "Estadão",
+      "date": "2026-12-25"
     }
   ],
   "macro": {
