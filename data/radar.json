@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:10:36+00:00",
+  "generated_at": "2026-12-25T17:48:30+00:00",
   "quote_date": "2026-12-23",
   "weekly_status": "Atualizado",
   "funds": [
@@ -526,12 +526,6 @@
           "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
           "source": "Money Times",
           "date": "2026-12-01"
-        },
-        {
-          "title": "FIIs de escritórios seguem descontados na bolsa, aponta BTG; veja os favoritos do banco",
-          "url": "https://www.moneytimes.com.br/dividendos-de-ate-12-btg-recomenda-6-fundos-imobiliarios-fiis-de-escritorios-igdl/",
-          "source": "Money Times",
-          "date": "2026-11-10"
         }
       ],
       "news_topics": [],
@@ -950,22 +944,22 @@
   ],
   "headlines": [
     {
-      "title": "Concentrados em áreas urbanas, principais data centers do país enfrentam resistência local",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml",
-      "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Empreendedores brasileiros superam obstáculos estatais e expandem negócios",
-      "url": "https://www.gazetadopovo.com.br/economia/empreendedores-brasileiros-superam-obstaculos-estatais-e-expandem-negocios/",
+      "title": "Brasil entra no grupo dos cinco países que mais atraem capital global",
+      "url": "https://www.gazetadopovo.com.br/economia/brasil-entra-no-grupo-dos-cinco-paises-que-mais-atraem-capital-global/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-25"
     },
     {
-      "title": "As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-previsoes-pouco-otimistas-do-jpmorgan-para-a-economia-brasileira-em-2027/",
-      "source": "CNN Brasil • Brasil",
-      "date": "2026-12-24"
+      "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Brasil atrai bilhões do exterior apesar de juros altos e falta de grau de investimento",
+      "url": "https://www.gazetadopovo.com.br/economia/investimento-capita-estrangeiro-brasil-quinto-maior-destino/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-25"
     },
     {
       "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027 - Money Times",
@@ -980,28 +974,28 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
-      "source": "G1 Economia",
+      "title": "Meu refugiado favorito",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/lorena-hakak/2026/12/meu-refugiado-favorito.shtml",
+      "source": "Folha · Mercado",
       "date": "2026-12-25"
     },
     {
-      "title": "Os cientistas estão decifrando o código da comunicação entre espécies. Isso é algo bom?",
-      "url": "https://www.cnnbrasil.com.br/ciencia/os-cientistas-estao-decifrando-o-codigo-da-comunicacao-entre-especies-isso-e-algo-bom/",
-      "source": "CNN Brasil",
+      "title": "Calor recorde em SP pressiona abastecimento, e Sabesp mobiliza caminhões-pipa",
+      "url": "https://www.infomoney.com.br/brasil/calor-recorde-sp-sabesp-economia-agua-caminhoes-pipa/",
+      "source": "InfoMoney",
       "date": "2026-12-25"
     },
     {
-      "title": "‘Gracias’, Brasil: Viva a amizade entre os povos",
-      "url": "https://www.estadao.com.br/economia/fabio-giambiagi/gracias-brasil-viva-a-amizade-entre-los-pueblos/",
-      "source": "Estadão",
+      "title": "DF sanciona lei para reestruturar BRB; entenda como funcionará a nova estatal",
+      "url": "https://www.infomoney.com.br/politica/brb-df-sanciona-lei-criacao-estatal-reestruturacao/",
+      "source": "InfoMoney",
       "date": "2026-12-25"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
