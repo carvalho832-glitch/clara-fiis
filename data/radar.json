@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:48:30+00:00",
+  "generated_at": "2026-12-26T03:04:37+00:00",
   "quote_date": "2026-12-23",
   "weekly_status": "Atualizado",
   "funds": [
@@ -67,7 +67,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -152,7 +152,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +236,7 @@
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -315,7 +315,7 @@
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -390,7 +390,7 @@
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -466,7 +466,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -535,7 +535,7 @@
         "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -616,7 +616,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.91",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -773,7 +773,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -851,7 +851,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -928,7 +928,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 177 dias"
+        "Informe antigo: 178 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -944,21 +944,21 @@
   ],
   "headlines": [
     {
-      "title": "Brasil entra no grupo dos cinco países que mais atraem capital global",
-      "url": "https://www.gazetadopovo.com.br/economia/brasil-entra-no-grupo-dos-cinco-paises-que-mais-atraem-capital-global/",
+      "title": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+      "source": "Folha · Mercado • Brasil",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
+      "url": "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-25"
     },
     {
-      "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "Brasil atrai bilhões do exterior apesar de juros altos e falta de grau de investimento",
-      "url": "https://www.gazetadopovo.com.br/economia/investimento-capita-estrangeiro-brasil-quinto-maior-destino/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
+      "source": "Folha · Mercado • Brasil",
       "date": "2026-12-25"
     },
     {
@@ -974,22 +974,22 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Meu refugiado favorito",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/lorena-hakak/2026/12/meu-refugiado-favorito.shtml",
+      "title": "Aluguel caro no Rio afasta morador de perto da praia",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aluguel-caro-no-rio-afasta-morador-de-perto-da-praia.shtml",
       "source": "Folha · Mercado",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     {
-      "title": "Calor recorde em SP pressiona abastecimento, e Sabesp mobiliza caminhões-pipa",
-      "url": "https://www.infomoney.com.br/brasil/calor-recorde-sp-sabesp-economia-agua-caminhoes-pipa/",
-      "source": "InfoMoney",
-      "date": "2026-12-25"
+      "title": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+      "url": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/",
+      "source": "CNN Brasil",
+      "date": "2026-12-26"
     },
     {
-      "title": "DF sanciona lei para reestruturar BRB; entenda como funcionará a nova estatal",
-      "url": "https://www.infomoney.com.br/politica/brb-df-sanciona-lei-criacao-estatal-reestruturacao/",
-      "source": "InfoMoney",
-      "date": "2026-12-25"
+      "title": "Investimentos sem dinheiro: construir patrimônio deve estar a serviço de uma vida, não o contrário",
+      "url": "https://www.estadao.com.br/economia/fabio-gallo/investimentos-sem-dinheiro/",
+      "source": "Estadão",
+      "date": "2026-12-26"
     }
   ],
   "macro": {
