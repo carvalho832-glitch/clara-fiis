@@ -1,88 +1,8 @@
 {
-  "generated_at": "2026-12-26T03:04:37+00:00",
+  "generated_at": "2026-12-28T21:31:44+00:00",
   "quote_date": "2026-12-23",
   "weekly_status": "Atualizado",
   "funds": [
-    {
-      "ticker": "BTLG11",
-      "name": "BTGP LOGISTICA FII",
-      "sector": "Logística",
-      "price": 98.0,
-      "pvp": 0.917,
-      "yield_month_pct": 0.9476,
-      "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
-      "equity": 7580921710.93,
-      "investors": 515243.0,
-      "source_url": "https://capitalagora.com.br/fiis/BTLG11",
-      "vacancy_pct": 1.2,
-      "vacancy_reference": "2026-08-31",
-      "vacancy_source": "https://www.clubefii.com.br/fundo_comunicados_embed?cod_neg=BTLG11%3Futm_source%3Dsitemap&id=1306411",
-      "vacancy_kind": "Física",
-      "report_risk_note": "17ª emissão de cotas e aquisições em discussão; acompanhar diluição, caixa e novos contratos.",
-      "report_url": "https://www.clubefii.com.br/fundo_comunicados_embed?cod_neg=BTLG11%3Futm_source%3Dsitemap&id=1306411",
-      "last_dividend": 0.81,
-      "dividend_reference": "2026-10-23",
-      "last_payment": "2026-10-23",
-      "last_com_date": "2026-10-15",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
-      "dividend_source_type": "Anúncio revisado manualmente",
-      "upcoming_com_date": null,
-      "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": "2026-10-15",
-      "com_date_history": [
-        "2026-10-15"
-      ],
-      "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
-      "news": [
-        {
-          "title": "BTLG11 anuncia dividendos para dezembro; confira quanto",
-          "url": "https://www.suno.com.br/noticias/btlg11-dividendos-pagamento-dezembro/",
-          "source": "Suno Notícias",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
-          "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
-          "source": "Suno Notícias",
-          "date": "2026-12-08"
-        }
-      ],
-      "news_topics": [],
-      "score": 90,
-      "missing": [],
-      "notes": [
-        "P/VP 0.92",
-        "Rendimento mensal do informe: 0.95%",
-        "Vacância 1.2%",
-        "Informe antigo: 178 dias"
-      ],
-      "classification": "Monitorar",
-      "observations": [
-        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
-        "Valor por cota divulgado: R$ 0,81",
-        "Vacância física informada: 1.2%"
-      ],
-      "cautions": [
-        "17ª emissão de cotas e aquisições em discussão; acompanhar diluição, caixa e novos contratos.",
-        "Informe de patrimônio/rendimentos com mais de 90 dias",
-        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
-      ],
-      "evidence_count": 6,
-      "data_quality": "Parcial"
-    },
     {
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
@@ -152,7 +72,7 @@
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -236,7 +156,7 @@
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -249,6 +169,84 @@
         "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
       ],
       "evidence_count": 6,
+      "data_quality": "Parcial"
+    },
+    {
+      "ticker": "BTLG11",
+      "name": "BTGP LOGISTICA FII",
+      "sector": "Logística",
+      "price": 98.0,
+      "pvp": 0.917,
+      "yield_month_pct": 0.9476,
+      "source_reference": "2026-07-01",
+      "quote_date": "2026-12-23",
+      "equity": 7580921710.93,
+      "investors": 515243.0,
+      "source_url": "https://capitalagora.com.br/fiis/BTLG11",
+      "vacancy_pct": 1.2,
+      "vacancy_reference": "2026-08-31",
+      "vacancy_source": "https://www.clubefii.com.br/fundo_comunicados_embed?cod_neg=BTLG11%3Futm_source%3Dsitemap&id=1306411",
+      "vacancy_kind": "Física",
+      "report_risk_note": "17ª emissão de cotas e aquisições em discussão; acompanhar diluição, caixa e novos contratos.",
+      "report_url": "https://www.clubefii.com.br/fundo_comunicados_embed?cod_neg=BTLG11%3Futm_source%3Dsitemap&id=1306411",
+      "last_dividend": null,
+      "dividend_reference": null,
+      "last_payment": null,
+      "last_com_date": null,
+      "next_payment": null,
+      "next_ex_date": null,
+      "next_dividend": null,
+      "dividend_source_type": null,
+      "upcoming_com_date": null,
+      "upcoming_ex_date": null,
+      "upcoming_payment_date": null,
+      "upcoming_per_share": null,
+      "upcoming_source": null,
+      "upcoming_source_type": null,
+      "latest_com_date": null,
+      "com_date_history": [],
+      "payment_source": null,
+      "news": [
+        {
+          "title": "BTLG11 anuncia dividendos para dezembro; confira quanto",
+          "url": "https://www.suno.com.br/noticias/btlg11-dividendos-pagamento-dezembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
+          "source": "Seu Dinheiro",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
+          "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
+          "source": "Suno Notícias",
+          "date": "2026-12-08"
+        }
+      ],
+      "news_topics": [],
+      "score": 90,
+      "missing": [],
+      "notes": [
+        "P/VP 0.92",
+        "Rendimento mensal do informe: 0.95%",
+        "Vacância 1.2%",
+        "Informe antigo: 180 dias"
+      ],
+      "classification": "Monitorar",
+      "observations": [
+        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
+        "Vacância física informada: 1.2%"
+      ],
+      "cautions": [
+        "17ª emissão de cotas e aquisições em discussão; acompanhar diluição, caixa e novos contratos.",
+        "Rendimento recente por cota ainda não verificado",
+        "Informe de patrimônio/rendimentos com mais de 90 dias",
+        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
+      ],
+      "evidence_count": 5,
       "data_quality": "Parcial"
     },
     {
@@ -315,7 +313,7 @@
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -373,24 +371,16 @@
           "url": "https://www.suno.com.br/noticias/knri11-lucro-novembro-novas-locacoes/",
           "source": "Suno Notícias",
           "date": "2026-12-06"
-        },
-        {
-          "title": "Dividendos e vacância: o que separa KNRI11 de HGRE11",
-          "url": "https://www.suno.com.br/noticias/diferencas-dividendos-knri11-hgre11/",
-          "source": "Suno Notícias",
-          "date": "2026-11-12"
         }
       ],
-      "news_topics": [
-        "vacância"
-      ],
+      "news_topics": [],
       "score": 90,
       "missing": [],
       "notes": [
         "P/VP 0.97",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -466,7 +456,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -516,6 +506,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Fundo imobiliário fecha acordo de R$ 172,8 milhões para venda de imóveis, mas há uma condição",
+          "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-acordo-de-r-1728-milhoes-para-venda-de-imoveis-mas-ha-uma-condicao-jcav/",
+          "source": "Money Times",
+          "date": "2026-12-28"
+        },
+        {
           "title": "PVBI11 projeta dividendo 27% maior em 2027",
           "url": "https://www.suno.com.br/noticias/pvbi11-estimativa-dividendo-2027/",
           "source": "Suno Notícias",
@@ -535,7 +531,7 @@
         "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -551,86 +547,6 @@
       ],
       "evidence_count": 5,
       "data_quality": "Parcial"
-    },
-    {
-      "ticker": "XPML11",
-      "name": "PENINSULA FII RL",
-      "sector": "Shoppings",
-      "price": 91.03,
-      "pvp": null,
-      "yield_month_pct": 0.6393,
-      "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
-      "equity": 5072222384.55,
-      "investors": 11.0,
-      "source_url": "https://capitalagora.com.br/fiis/XPML11",
-      "vacancy_pct": 5.1,
-      "vacancy_reference": "2026-08-31",
-      "vacancy_source": "https://brfiis.com.br/fundos/XPML11/documentos/2026-out-07/relatorio-gerencial-1342555",
-      "vacancy_kind": "Média da carteira",
-      "report_risk_note": "Vacância média de shopping não deve ser comparada diretamente à vacância física dos galpões.",
-      "report_url": "https://brfiis.com.br/fundos/XPML11/documentos/2026-out-07/relatorio-gerencial-1342555",
-      "last_dividend": 0.92,
-      "dividend_reference": "2026-10-23",
-      "last_payment": "2026-10-23",
-      "last_com_date": "2026-10-16",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
-      "dividend_source_type": "Anúncio revisado manualmente",
-      "upcoming_com_date": null,
-      "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": "2026-10-16",
-      "com_date_history": [
-        "2026-10-16"
-      ],
-      "payment_source": "https://www.infomoney.com.br/onde-investir/fiis-alzr11-xpml11-e-snel11-pagam-dividendos-nesta-sexta-feira-23-veja-valores/",
-      "news": [
-        {
-          "title": "Dividendos hoje: os fundos imobiliários que pagam nesta quarta",
-          "url": "https://www.suno.com.br/noticias/dividendos-hoje-fundos-imobiliarios-pagam-quarta/",
-          "source": "Suno Notícias",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "XPML11 confirma pagamento de dividendos em dezembro",
-          "url": "https://www.suno.com.br/noticias/xpml11-fundo-confirma-dividendos-dezembro/",
-          "source": "Suno Notícias",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Renda de R$ 1.000 com XPML11: como conseguir?",
-          "url": "https://www.suno.com.br/noticias/xpml11-cotas-necessarias-renda-mensal/",
-          "source": "Suno Notícias",
-          "date": "2026-12-07"
-        }
-      ],
-      "news_topics": [],
-      "score": 21,
-      "missing": [
-        "vacância física"
-      ],
-      "notes": [
-        "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 178 dias"
-      ],
-      "classification": "Revisar fontes",
-      "observations": [
-        "Valor por cota divulgado: R$ 0,92",
-        "Vacância média da carteira informada: 5.1%"
-      ],
-      "cautions": [
-        "Vacância média de shopping não deve ser comparada diretamente à vacância física dos galpões.",
-        "Indicador de vacância diferente do padrão físico; não comparar diretamente",
-        "Informe de patrimônio/rendimentos com mais de 90 dias",
-        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
-      ],
-      "evidence_count": 5,
-      "data_quality": "Em revisão"
     },
     {
       "ticker": "VISC11",
@@ -695,7 +611,7 @@
       "notes": [
         "P/VP 0.91",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -773,7 +689,7 @@
       "notes": [
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -851,7 +767,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -913,12 +829,6 @@
           "url": "https://www.suno.com.br/noticias/rbrr11-custo-medio-imposto-de-renda-liquidacao/",
           "source": "Suno Notícias",
           "date": "2026-11-26"
-        },
-        {
-          "title": "RBRR11 paga R$ 0,59 por cota em dividendos em novembro",
-          "url": "https://www.suno.com.br/noticias/rbrr11-paga-dividendos-novembro/",
-          "source": "Suno Notícias",
-          "date": "2026-11-11"
         }
       ],
       "news_topics": [],
@@ -928,7 +838,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 178 dias"
+        "Informe antigo: 180 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -940,62 +850,140 @@
       ],
       "evidence_count": 3,
       "data_quality": "Em revisão"
+    },
+    {
+      "ticker": "XPML11",
+      "name": "PENINSULA FII RL",
+      "sector": "Shoppings",
+      "price": 91.03,
+      "pvp": null,
+      "yield_month_pct": 0.6393,
+      "source_reference": "2026-07-01",
+      "quote_date": "2026-12-23",
+      "equity": 5072222384.55,
+      "investors": 11.0,
+      "source_url": "https://capitalagora.com.br/fiis/XPML11",
+      "vacancy_pct": 5.1,
+      "vacancy_reference": "2026-08-31",
+      "vacancy_source": "https://brfiis.com.br/fundos/XPML11/documentos/2026-out-07/relatorio-gerencial-1342555",
+      "vacancy_kind": "Média da carteira",
+      "report_risk_note": "Vacância média de shopping não deve ser comparada diretamente à vacância física dos galpões.",
+      "report_url": "https://brfiis.com.br/fundos/XPML11/documentos/2026-out-07/relatorio-gerencial-1342555",
+      "last_dividend": null,
+      "dividend_reference": null,
+      "last_payment": null,
+      "last_com_date": null,
+      "next_payment": null,
+      "next_ex_date": null,
+      "next_dividend": null,
+      "dividend_source_type": null,
+      "upcoming_com_date": null,
+      "upcoming_ex_date": null,
+      "upcoming_payment_date": null,
+      "upcoming_per_share": null,
+      "upcoming_source": null,
+      "upcoming_source_type": null,
+      "latest_com_date": null,
+      "com_date_history": [],
+      "payment_source": null,
+      "news": [
+        {
+          "title": "Dividendos hoje: os fundos imobiliários que pagam nesta quarta",
+          "url": "https://www.suno.com.br/noticias/dividendos-hoje-fundos-imobiliarios-pagam-quarta/",
+          "source": "Suno Notícias",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "XPML11 confirma pagamento de dividendos em dezembro",
+          "url": "https://www.suno.com.br/noticias/xpml11-fundo-confirma-dividendos-dezembro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Renda de R$ 1.000 com XPML11: como conseguir?",
+          "url": "https://www.suno.com.br/noticias/xpml11-cotas-necessarias-renda-mensal/",
+          "source": "Suno Notícias",
+          "date": "2026-12-07"
+        }
+      ],
+      "news_topics": [],
+      "score": 21,
+      "missing": [
+        "vacância física"
+      ],
+      "notes": [
+        "Rendimento mensal do informe: 0.64%",
+        "Informe antigo: 180 dias"
+      ],
+      "classification": "Revisar fontes",
+      "observations": [
+        "Vacância média da carteira informada: 5.1%"
+      ],
+      "cautions": [
+        "Vacância média de shopping não deve ser comparada diretamente à vacância física dos galpões.",
+        "Rendimento recente por cota ainda não verificado",
+        "Indicador de vacância diferente do padrão físico; não comparar diretamente",
+        "Informe de patrimônio/rendimentos com mais de 90 dias",
+        "Antes de comprar: ler relatório gerencial, contratos e alavancagem"
+      ],
+      "evidence_count": 4,
+      "data_quality": "Em revisão"
     }
   ],
   "headlines": [
     {
-      "title": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+      "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "BC determina que bancos divulguem custo total de empréstimo com Pix",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-determina-que-bancos-divulguem-custo-total-de-emprestimo-com-pix.shtml",
       "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-26"
+      "date": "2026-12-28"
     },
     {
-      "title": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
-      "url": "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-25"
+      "title": "BC determina que bancos informem custo total de empréstimo no Pix ao cliente",
+      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.htm",
+      "source": "UOL Economia • Brasil",
+      "date": "2026-12-28"
     },
     {
-      "title": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
-      "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-25"
+      "title": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEF5WGctSEpqWUJfWngzNHljSTV2Sk96bV9HMEtRbUtOOHUyRXREN3AxRllzOS1ZTTBGSWZHQkJsMFk2Snh2VDk1VjZ0Nl85LXMzV2tld0Q3OW5fYjBzSGpDN2YzWi1jbm5JS2ZWZTdSZnhtNGdkSHdCZ19TWlFkazZfbnlOczFvVmF3?oc=5",
+      "source": "ADVFN • Exterior",
+      "date": "2026-12-28"
     },
     {
-      "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027 - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lfeE85bUtQRGozS0NHNE5WUW9UZ3BtRzNsaFVqSVU1THFzQkFKc3BqX3E2OXBpU1hIODA2SWpYc3BIYmNTNW1FRmd2aWhjSHQyYlZiU0g1UWJuLTJSekNSNEs2Wk1nTTFIczdvYm5WMVpSa3ZXcVpHZ1dvTTVwVUc5OEtzWVhPZTRCTmdXYU1DSTlJeDJzcEV3UkgtMnRaZHZ5TkFpZ09OZVYzUFlJeHozT2k0aDdLYXo2Ug?oc=5",
-      "source": "Money Times • Exterior",
-      "date": "2026-12-23"
+      "title": "Nem China, nem Rússia: ‘O Fed é o nosso mais perigoso inimigo’, diz Trump - VEJA",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVBUV0VuVlViNGVWN1hNVFFPbG03dVJQWlJXUGpzYy1PV1VVRTkxVnI2bkJIODJ5Rm9rdHc1UTctUVZVWFUtTmtub2RUWDU3d21RbzJNbnh2T2NBckhzcW5obW1wdWsxTHpuMUU5ckVIcHBCUUtZdnJZQ0FIOGM4WWdEaTNyc3dyMTBtcmhMX1lpS3BZRzlLOEFlNmlRV3VGUGJMYmtHcw?oc=5",
+      "source": "VEJA • Exterior",
+      "date": "2026-12-28"
     },
     {
-      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
-      "source": "G1 • Exterior",
-      "date": "2026-12-09"
+      "title": "Kassab diz que convite a Trabuco e PSD mostra que novo governo Lula será mais amplo",
+      "url": "https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/",
+      "source": "InfoMoney",
+      "date": "2026-12-28"
     },
     {
-      "title": "Aluguel caro no Rio afasta morador de perto da praia",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aluguel-caro-no-rio-afasta-morador-de-perto-da-praia.shtml",
+      "title": "Sérgio Reis é cobrado em R$ 560 mil: entenda os riscos de perder uma ação judicial",
+      "url": "https://www.infomoney.com.br/minhas-financas/sergio-reis-e-cobrado-em-r-560-mil-entenda-os-riscos-de-perder-uma-acao-judicial/",
+      "source": "InfoMoney",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "O pensamento de Michael França em 2026",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/michael-franca/2026/12/o-pensamento-de-michael-franca-em-2026.shtml",
       "source": "Folha · Mercado",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
-      "url": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/",
-      "source": "CNN Brasil",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "Investimentos sem dinheiro: construir patrimônio deve estar a serviço de uma vida, não o contrário",
-      "url": "https://www.estadao.com.br/economia/fabio-gallo/investimentos-sem-dinheiro/",
-      "source": "Estadão",
-      "date": "2026-12-26"
+      "date": "2026-12-28"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
