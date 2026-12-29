@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T21:31:44+00:00",
-  "quote_date": "2026-12-23",
+  "generated_at": "2026-12-29T04:39:49+00:00",
+  "quote_date": "2026-12-28",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 148.72,
-      "pvp": 0.894,
+      "price": 147.8,
+      "pvp": 0.888,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -66,13 +66,13 @@
         }
       ],
       "news_topics": [],
-      "score": 90,
+      "score": 80,
       "missing": [],
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -92,11 +92,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.8,
-      "pvp": 0.95,
+      "price": 8.83,
+      "pvp": 0.953,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -151,16 +151,15 @@
         }
       ],
       "news_topics": [],
-      "score": 90,
+      "score": 80,
       "missing": [],
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
-        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
         "Valor por cota divulgado: R$ 0,10"
       ],
       "cautions": [
@@ -175,11 +174,11 @@
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 98.0,
-      "pvp": 0.917,
+      "price": 97.64,
+      "pvp": 0.914,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -227,13 +226,13 @@
         }
       ],
       "news_topics": [],
-      "score": 90,
+      "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.92",
+        "P/VP 0.91",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -253,11 +252,11 @@
       "ticker": "XPLG11",
       "name": "XP LOG FII RL",
       "sector": "Logística",
-      "price": 86.15,
-      "pvp": 0.821,
+      "price": 84.77,
+      "pvp": 0.808,
       "yield_month_pct": 0.7807,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 5390513988.23,
       "investors": 370912.0,
       "source_url": "https://capitalagora.com.br/fiis/XPLG11",
@@ -307,13 +306,13 @@
       "news_topics": [
         "inadimplência"
       ],
-      "score": 90,
+      "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.82",
+        "P/VP 0.81",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -334,11 +333,11 @@
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 157.96,
-      "pvp": 0.967,
+      "price": 154.86,
+      "pvp": 0.948,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -374,16 +373,17 @@
         }
       ],
       "news_topics": [],
-      "score": 90,
+      "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.97",
+        "P/VP 0.95",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
+        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
         "Vacância física informada: 1.8%"
       ],
       "cautions": [
@@ -399,11 +399,11 @@
       "ticker": "KNCR11",
       "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
       "sector": "Recebíveis",
-      "price": 104.1,
-      "pvp": 1.015,
+      "price": 103.77,
+      "pvp": 1.012,
       "yield_month_pct": 1.2197,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 10978689824.66,
       "investors": 578802.0,
       "source_url": "https://capitalagora.com.br/fiis/KNCR11",
@@ -451,12 +451,12 @@
         }
       ],
       "news_topics": [],
-      "score": 69,
+      "score": 59,
       "missing": [],
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -473,11 +473,11 @@
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 63.53,
-      "pvp": 0.608,
+      "price": 63.02,
+      "pvp": 0.603,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -525,13 +525,13 @@
         }
       ],
       "news_topics": [],
-      "score": 31,
+      "score": 21,
       "missing": [],
       "notes": [
-        "P/VP 0.61",
+        "P/VP 0.60",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -552,11 +552,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 104.59,
-      "pvp": 0.906,
+      "price": 104.05,
+      "pvp": 0.901,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -604,14 +604,14 @@
         }
       ],
       "news_topics": [],
-      "score": 70,
+      "score": 60,
       "missing": [
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.91",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -630,11 +630,11 @@
       "ticker": "HGRU11",
       "name": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Renda urbana",
-      "price": 118.19,
-      "pvp": 0.922,
+      "price": 119.3,
+      "pvp": 0.931,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -682,14 +682,14 @@
         }
       ],
       "news_topics": [],
-      "score": 70,
+      "score": 60,
       "missing": [
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.92",
+        "P/VP 0.93",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -708,11 +708,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 91.98,
-      "pvp": 0.841,
+      "price": 92.02,
+      "pvp": 0.842,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -760,14 +760,14 @@
         }
       ],
       "news_topics": [],
-      "score": 70,
+      "score": 60,
       "missing": [
         "vacância física"
       ],
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -790,7 +790,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -832,13 +832,13 @@
         }
       ],
       "news_topics": [],
-      "score": 24,
+      "score": 14,
       "missing": [
         "cotação"
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -855,11 +855,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 91.03,
+      "price": 90.2,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-23",
+      "quote_date": "2026-12-28",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -907,13 +907,13 @@
         }
       ],
       "news_topics": [],
-      "score": 21,
+      "score": 11,
       "missing": [
         "vacância física"
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 180 dias"
+        "Informe antigo: 181 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -932,21 +932,21 @@
   ],
   "headlines": [
     {
-      "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-28"
+      "title": "Ataque dos EUA a Cuba expõe dívida bilionária de Havana com o Brasil",
+      "url": "https://www.gazetadopovo.com.br/economia/ataque-dos-eua-a-cuba-expoe-divida-bilionaria-de-havana-com-o-brasil/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-29"
     },
     {
-      "title": "BC determina que bancos divulguem custo total de empréstimo com Pix",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-determina-que-bancos-divulguem-custo-total-de-emprestimo-com-pix.shtml",
-      "source": "Folha · Mercado • Brasil",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "BC determina que bancos informem custo total de empréstimo no Pix ao cliente",
-      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.htm",
+      "title": "Oferta de empréstimo no Pix terá espera de 24 horas após autorização",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/28/oferta-de-emprestimo-no-pix-tera-espera-de-24-horas-apos-autorizacao.ghtm",
       "source": "UOL Economia • Brasil",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Juro médio do rotativo do cartão de crédito sobe a 452,4% ao ano em novembro, mostra BC",
+      "url": "https://www.cnnbrasil.com.br/economia/juro-medio-do-rotativo-do-cartao-de-credito-sobe-a-4524-ao-ano-em-novembro-mostra-bc/",
+      "source": "CNN Brasil • Brasil",
       "date": "2026-12-28"
     },
     {
@@ -962,28 +962,28 @@
       "date": "2026-12-28"
     },
     {
-      "title": "Kassab diz que convite a Trabuco e PSD mostra que novo governo Lula será mais amplo",
-      "url": "https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/",
-      "source": "InfoMoney",
-      "date": "2026-12-28"
+      "title": "Wang Yi se opõe a ataques dos EUA a Cuba e cita direito internacional",
+      "url": "https://br.investing.com/news/stock-market-news/wang-yi-se-opoe-a-ataques-dos-eua-a-cuba-e-cita-direito-internacional-93CH-2162032",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-29"
     },
     {
-      "title": "Sérgio Reis é cobrado em R$ 560 mil: entenda os riscos de perder uma ação judicial",
-      "url": "https://www.infomoney.com.br/minhas-financas/sergio-reis-e-cobrado-em-r-560-mil-entenda-os-riscos-de-perder-uma-acao-judicial/",
-      "source": "InfoMoney",
-      "date": "2026-12-28"
+      "title": "Regulador britânico alerta contra compartilhar senhas bancárias com agentes de IA",
+      "url": "https://br.investing.com/news/stock-market-news/regulador-britanico-alerta-contra-compartilhar-senhas-bancarias-com-agentes-de-ia-93CH-2162031",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-29"
     },
     {
-      "title": "O pensamento de Michael França em 2026",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/michael-franca/2026/12/o-pensamento-de-michael-franca-em-2026.shtml",
-      "source": "Folha · Mercado",
-      "date": "2026-12-28"
+      "title": "Austrália se opõe a ataques dos EUA em Cuba e pede diálogo",
+      "url": "https://br.investing.com/news/stock-market-news/australia-se-opoe-a-ataques-dos-eua-em-cuba-e-pede-dialogo-93CH-2162030",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-29"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
