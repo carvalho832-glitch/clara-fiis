@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:39:49+00:00",
+  "generated_at": "2026-12-29T18:53:21+00:00",
   "quote_date": "2026-12-28",
   "weekly_status": "Atualizado",
   "funds": [
@@ -207,6 +207,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "BTLG11 estende votação de compra milionária; veja o que mudou",
+          "url": "https://www.suno.com.br/noticias/btlg11-retira-item-regulamento-estende-prazo/",
+          "source": "Suno Notícias",
+          "date": "2026-12-29"
+        },
+        {
           "title": "BTLG11 anuncia dividendos para dezembro; confira quanto",
           "url": "https://www.suno.com.br/noticias/btlg11-dividendos-pagamento-dezembro/",
           "source": "Suno Notícias",
@@ -217,12 +223,6 @@
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
           "source": "Seu Dinheiro",
           "date": "2026-12-10"
-        },
-        {
-          "title": "BTLG11: fundo lucra R$ 0,12 por cota com venda de imóvel",
-          "url": "https://www.suno.com.br/noticias/btlg11-venda-ativo-logistico-lucro-cota/",
-          "source": "Suno Notícias",
-          "date": "2026-12-08"
         }
       ],
       "news_topics": [],
@@ -663,6 +663,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Fundo imobiliário fecha compra de imóvel locado para Rede D’or (RDOR3); veja impacto na cota",
+          "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-compra-de-imovel-locado-para-rede-dor-rdor3-veja-impacto-na-cota/",
+          "source": "Money Times",
+          "date": "2026-12-29"
+        },
+        {
           "title": "HGRU11 adquire prédio no Rio e amplia diversificação setorial",
           "url": "https://www.suno.com.br/noticias/hgru11-compra-predio-no-rio-de-janeiro/",
           "source": "Suno Notícias",
@@ -673,12 +679,6 @@
           "url": "https://www.suno.com.br/noticias/hgru11-adquire-imoveis-atacadao-sale-leaseback/",
           "source": "Suno Notícias",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11",
-          "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
-          "source": "Suno Notícias",
-          "date": "2026-12-18"
         }
       ],
       "news_topics": [],
@@ -932,22 +932,22 @@
   ],
   "headlines": [
     {
-      "title": "Ataque dos EUA a Cuba expõe dívida bilionária de Havana com o Brasil",
-      "url": "https://www.gazetadopovo.com.br/economia/ataque-dos-eua-a-cuba-expoe-divida-bilionaria-de-havana-com-o-brasil/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Mudança de regra pode reduzir prêmio em R$ 40 milhões; entenda a disputa",
+      "url": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
+      "source": "InfoMoney • Brasil",
       "date": "2026-12-29"
     },
     {
-      "title": "Oferta de empréstimo no Pix terá espera de 24 horas após autorização",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/28/oferta-de-emprestimo-no-pix-tera-espera-de-24-horas-apos-autorizacao.ghtm",
-      "source": "UOL Economia • Brasil",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "Juro médio do rotativo do cartão de crédito sobe a 452,4% ao ano em novembro, mostra BC",
-      "url": "https://www.cnnbrasil.com.br/economia/juro-medio-do-rotativo-do-cartao-de-credito-sobe-a-4524-ao-ano-em-novembro-mostra-bc/",
+      "title": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, aponta Tesouro",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro-aponta-tesouro/",
       "source": "CNN Brasil • Brasil",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
+      "url": "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/",
+      "source": "InfoMoney • Brasil",
+      "date": "2026-12-29"
     },
     {
       "title": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
@@ -956,27 +956,27 @@
       "date": "2026-12-28"
     },
     {
-      "title": "Nem China, nem Rússia: ‘O Fed é o nosso mais perigoso inimigo’, diz Trump - VEJA",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVBUV0VuVlViNGVWN1hNVFFPbG03dVJQWlJXUGpzYy1PV1VVRTkxVnI2bkJIODJ5Rm9rdHc1UTctUVZVWFUtTmtub2RUWDU3d21RbzJNbnh2T2NBckhzcW5obW1wdWsxTHpuMUU5ckVIcHBCUUtZdnJZQ0FIOGM4WWdEaTNyc3dyMTBtcmhMX1lpS3BZRzlLOEFlNmlRV3VGUGJMYmtHcw?oc=5",
-      "source": "VEJA • Exterior",
-      "date": "2026-12-28"
+      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
+      "source": "G1 • Exterior",
+      "date": "2026-12-09"
     },
     {
-      "title": "Wang Yi se opõe a ataques dos EUA a Cuba e cita direito internacional",
-      "url": "https://br.investing.com/news/stock-market-news/wang-yi-se-opoe-a-ataques-dos-eua-a-cuba-e-cita-direito-internacional-93CH-2162032",
-      "source": "Investing.com Brasil",
+      "title": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
+      "url": "https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/",
+      "source": "InfoMoney",
       "date": "2026-12-29"
     },
     {
-      "title": "Regulador britânico alerta contra compartilhar senhas bancárias com agentes de IA",
-      "url": "https://br.investing.com/news/stock-market-news/regulador-britanico-alerta-contra-compartilhar-senhas-bancarias-com-agentes-de-ia-93CH-2162031",
-      "source": "Investing.com Brasil",
+      "title": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+      "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/",
+      "source": "InfoMoney",
       "date": "2026-12-29"
     },
     {
-      "title": "Austrália se opõe a ataques dos EUA em Cuba e pede diálogo",
-      "url": "https://br.investing.com/news/stock-market-news/australia-se-opoe-a-ataques-dos-eua-em-cuba-e-pede-dialogo-93CH-2162030",
-      "source": "Investing.com Brasil",
+      "title": "Ex-presidente José Sarney se mantém estável e pode deixar a UTI, diz assessoria",
+      "url": "https://www.infomoney.com.br/politica/ex-presidente-jose-sarney-se-mantem-estavel-e-pode-deixar-a-uti-diz-assessoria/",
+      "source": "InfoMoney",
       "date": "2026-12-29"
     }
   ],
