@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:32:25+00:00",
+  "generated_at": "2026-12-30T22:53:45+00:00",
   "quote_date": "2026-12-29",
   "weekly_status": "Atualizado",
   "funds": [
@@ -25,27 +25,33 @@
       "dividend_reference": "2026-12-14",
       "last_payment": "2026-12-14",
       "last_com_date": "2026-11-30",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
+      "next_payment": "2027-01-15",
+      "next_ex_date": "2026-12-30",
+      "next_dividend": 1.17,
       "dividend_source_type": "Base de proventos brapi",
-      "upcoming_com_date": null,
+      "upcoming_com_date": "2026-12-30",
       "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": "2026-11-30",
+      "upcoming_payment_date": "2027-01-15",
+      "upcoming_per_share": 1.17,
+      "upcoming_source": "https://brapi.dev/docs/fiis/dividendos",
+      "upcoming_source_type": "Base de proventos brapi",
+      "latest_com_date": "2026-12-30",
       "com_date_history": [
+        "2026-12-30",
         "2026-11-30",
         "2026-10-30",
         "2026-09-30",
         "2026-08-31",
-        "2026-07-31",
-        "2026-06-30"
+        "2026-07-31"
       ],
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
+        {
+          "title": "164 FIIs devem anunciar rendimentos hoje (30); veja quais",
+          "url": "https://www.suno.com.br/noticias/dividendos-de-fiis-no-ultimo-pregao-2026/",
+          "source": "Suno Notícias",
+          "date": "2026-12-30"
+        },
         {
           "title": "Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11",
           "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
@@ -55,12 +61,6 @@
         {
           "title": "LVBI11: extinção do fundo se confirma com fusão ao HGLG11",
           "url": "https://www.suno.com.br/noticias/lvbi11-fundo-extinto-fusao-hglg11/",
-          "source": "Suno Notícias",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "HGLG11 marca data de fusão bilionária com o LVBI11",
-          "url": "https://www.suno.com.br/noticias/hglg11-incorporacao-lvbi11-entenda-mudancas/",
           "source": "Suno Notícias",
           "date": "2026-12-14"
         }
@@ -110,44 +110,44 @@
       "dividend_reference": "2026-12-14",
       "last_payment": "2026-12-14",
       "last_com_date": "2026-11-30",
-      "next_payment": null,
-      "next_ex_date": null,
-      "next_dividend": null,
+      "next_payment": "2027-01-15",
+      "next_ex_date": "2026-12-30",
+      "next_dividend": 0.095,
       "dividend_source_type": "Base de proventos brapi",
-      "upcoming_com_date": null,
+      "upcoming_com_date": "2026-12-30",
       "upcoming_ex_date": null,
-      "upcoming_payment_date": null,
-      "upcoming_per_share": null,
-      "upcoming_source": null,
-      "upcoming_source_type": null,
-      "latest_com_date": "2026-11-30",
+      "upcoming_payment_date": "2027-01-15",
+      "upcoming_per_share": 0.095,
+      "upcoming_source": "https://brapi.dev/docs/fiis/dividendos",
+      "upcoming_source_type": "Base de proventos brapi",
+      "latest_com_date": "2026-12-30",
       "com_date_history": [
+        "2026-12-30",
         "2026-11-30",
         "2026-10-30",
         "2026-09-30",
         "2026-08-31",
-        "2026-07-31",
-        "2026-06-30"
+        "2026-07-31"
       ],
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
-          "title": "VISC11 e mais 128 FIIs pagam dividendos hoje (14); veja os valores",
-          "url": "https://www.suno.com.br/noticias/dividendos-dos-fiis-mxrf11-hglg11-hoje/",
+          "title": "Saiu o dividendo do MXRF11 para janeiro; confira quanto",
+          "url": "https://www.suno.com.br/noticias/mxrf11-dividendo-janeiro-anuncio/",
           "source": "Suno Notícias",
-          "date": "2026-12-14"
+          "date": "2026-12-30"
         },
         {
-          "title": "IFIX cai 0,83% na quinta; MXRF11 puxa negociações",
-          "url": "https://www.suno.com.br/noticias/ifix-fecha-baixa-mxrf11-lidera-volume/",
-          "source": "Suno Notícias",
-          "date": "2026-12-10"
+          "title": "FII MXRF11 anuncia primeiro dividendo de 2027; veja quanto e quem recebe",
+          "url": "https://www.infomoney.com.br/onde-investir/mxrf11-anuncia-primeiro-dividendo-2027-valor/",
+          "source": "InfoMoney",
+          "date": "2026-12-30"
         },
         {
-          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
-          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
+          "title": "164 FIIs devem anunciar rendimentos hoje (30); veja quais",
+          "url": "https://www.suno.com.br/noticias/dividendos-de-fiis-no-ultimo-pregao-2026/",
           "source": "Suno Notícias",
-          "date": "2026-12-08"
+          "date": "2026-12-30"
         }
       ],
       "news_topics": [],
@@ -207,6 +207,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "CPLG11 lucra R$ 95 milhões com venda de galpões; o que vem agora?",
+          "url": "https://www.suno.com.br/noticias/cplg11-venda-galpoes-proximos-passos/",
+          "source": "Suno Notícias",
+          "date": "2026-12-30"
+        },
+        {
           "title": "BTLG11 estende votação de compra milionária; veja o que mudou",
           "url": "https://www.suno.com.br/noticias/btlg11-retira-item-regulamento-estende-prazo/",
           "source": "Suno Notícias",
@@ -217,12 +223,6 @@
           "url": "https://www.suno.com.br/noticias/btlg11-dividendos-pagamento-dezembro/",
           "source": "Suno Notícias",
           "date": "2026-12-17"
-        },
-        {
-          "title": "Entre taxação e desconto na bolsa, BTG recalibra carteira de fundos para geração de renda; veja os escolhidos",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/entre-ameaca-de-taxacao-e-descontos-na-bolsa-btg-recalibra-carteira-de-fundos-para-geracao-de-renda-veja-os-escolhidos-igdl/",
-          "source": "Seu Dinheiro",
-          "date": "2026-12-10"
         }
       ],
       "news_topics": [],
@@ -584,6 +584,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "VISC11 vende parte de três shoppings; veja quanto entra no caixa",
+          "url": "https://www.suno.com.br/noticias/visc11-vende-parte-shoppings-caixa/",
+          "source": "Suno Notícias",
+          "date": "2026-12-30"
+        },
+        {
           "title": "VISC11 gira R$ 1,2 bi em shoppings e eleva ganho de capital",
           "url": "https://www.suno.com.br/noticias/visc11-movimenta-shoppings-ganho-capital/",
           "source": "Suno Notícias",
@@ -594,12 +600,6 @@
           "url": "https://www.suno.com.br/noticias/dividendos-dos-fiis-mxrf11-hglg11-hoje/",
           "source": "Suno Notícias",
           "date": "2026-12-14"
-        },
-        {
-          "title": "VISC11 revela rendimento do mês: confira o valor por cota",
-          "url": "https://www.suno.com.br/noticias/visc11-paga-dividendos-novembro/",
-          "source": "Suno Notícias",
-          "date": "2026-12-02"
         }
       ],
       "news_topics": [],
@@ -931,58 +931,58 @@
   ],
   "headlines": [
     {
-      "title": "Governo Lula aciona Lei da Reciprocidade contra restrições da União Europeia à carne brasileira",
-      "url": "https://www.gazetadopovo.com.br/economia/governo-lula-aciona-lei-da-reciprocidade-contra-restricoes-da-uniao-europeia-a-carne-brasileira/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
+      "url": "https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/",
+      "source": "Money Times • Brasil",
       "date": "2026-12-30"
     },
     {
-      "title": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
-      "url": "https://www.gazetadopovo.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/",
-      "source": "Gazeta do Povo · Economia • Brasil",
+      "title": "Aumenta o colesterol da economia",
+      "url": "https://www.estadao.com.br/economia/celso-ming/aumenta-o-colesterol-da-economia/",
+      "source": "Estadão • Brasil",
       "date": "2026-12-30"
     },
     {
-      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
       "source": "Agência Brasil · Economia • Brasil",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "Trump chama Federal Reserve de “inimigo mais perigoso” dos EUA e volta a exigir cortes de juros - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEF5WGctSEpqWUJfWngzNHljSTV2Sk96bV9HMEtRbUtOOHUyRXREN3AxRllzOS1ZTTBGSWZHQkJsMFk2Snh2VDk1VjZ0Nl85LXMzV2tld0Q3OW5fYjBzSGpDN2YzWi1jbm5JS2ZWZTdSZnhtNGdkSHdCZ19TWlFkazZfbnlOczFvVmF3?oc=5",
-      "source": "ADVFN • Exterior",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027 - G1",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0E4T0ZPNDBkTmFzZV82WmxvT0F4NUp2SE9NLTdBeUg5S2VEdHd4cHd6Nlp1QXMybUwyOEluM28wQUxEMXIzTHlJT0pxYkxEdEVkSWlnTDhtTS1GTG12V2VNQ0Y1SElYbUkySDZuOHB6bnZSNXh2dGxjMHctLTFreNIBjwFBVV95cUxQRFVERUhSaFZ1bWx3clh6UlJpNExDXzhXSzh2cDFmMHlsVVVmclhsNHQ0ZDVsSlFNU0s0R3FoNjdQY29ueG9CbmwxZWdMYVZOdWs1M1NCMzBlaUdoT0pFd3pUYVNyWWM4clJ2V1M5OGVyNWxpcEdNUC1tRW9zTVhRTW9XYmxZaENPNm1GNGRpUQ?oc=5",
-      "source": "G1 • Exterior",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Oracle busca empréstimo de até US$ 16 bi para comprar chips da OpenAI",
-      "url": "https://br.investing.com/news/stock-market-news/oracle-busca-emprestimo-de-ate-us-16-bi-para-comprar-chips-da-openai-2162576",
-      "source": "Investing.com Brasil",
       "date": "2026-12-30"
     },
     {
-      "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
-      "source": "G1 Economia",
+      "title": "Federal Reserve estima novas altas de juros nos EUA em 2027 - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFVKQUtWVkdfN053YmtCNmx2YWVWWmpiWmE1WU9LalNKajNYaWhfNWFaOFlLbUY2SzVvalFCcUxVTEMtVWM0UHlLM3Q4ZTVqNUZsd2tadkg3T3VhMTRIa3ppdGtJN3c5MEZINlU0YkUwdF9rYWVzR1VUbE56Z1lXOXlTeHVLc1gwUWJhdXRIQjByYjhkZS1SWWtjMWJ1TDFIRy1FMFRUcC04TzBa?oc=5",
+      "source": "Poder360 • Exterior",
       "date": "2026-12-30"
     },
     {
-      "title": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
-      "source": "G1 Economia",
+      "title": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
+      "source": "Money Times • Exterior",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Lula diz que ficou “muito nervoso” com ataque dos EUA a Cuba e critica atuação do Conselho de Segurança da ONU: “Cadê a paz?”",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-ficou-muito-nervoso-com-ataque-dos-eua-a-cuba-e-critica-atuacao-do-conselho-de-seguranca-da-onu-cade-a-paz/",
+      "source": "CNN Brasil",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "CMN define regras de linha de crédito de R$ 3 bi para companhias aéreas",
+      "url": "https://www.infomoney.com.br/economia/cmn-define-regras-de-linha-de-credito-de-r-3-bi-para-companhias-aereas/",
+      "source": "InfoMoney",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa",
+      "url": "https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa/",
+      "source": "InfoMoney",
       "date": "2026-12-30"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
