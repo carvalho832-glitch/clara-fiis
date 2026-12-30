@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T18:53:21+00:00",
-  "quote_date": "2026-12-28",
+  "generated_at": "2026-12-30T03:32:25+00:00",
+  "quote_date": "2026-12-29",
   "weekly_status": "Atualizado",
   "funds": [
     {
       "ticker": "HGLG11",
       "name": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "sector": "Logística",
-      "price": 147.8,
-      "pvp": 0.888,
+      "price": 149.72,
+      "pvp": 0.9,
       "yield_month_pct": 0.7023,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 7589554105.43,
       "investors": 608345.0,
       "source_url": "https://capitalagora.com.br/fiis/HGLG11",
@@ -69,10 +69,10 @@
       "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.89",
+        "P/VP 0.90",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -92,11 +92,11 @@
       "ticker": "MXRF11",
       "name": "FII MAXI RENDA RL",
       "sector": "Recebíveis",
-      "price": 8.83,
-      "pvp": 0.953,
+      "price": 8.92,
+      "pvp": 0.963,
       "yield_month_pct": 0.808,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 5253747540.01,
       "investors": 1509087.0,
       "source_url": "https://capitalagora.com.br/fiis/MXRF11",
@@ -154,9 +154,9 @@
       "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.95",
+        "P/VP 0.96",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -174,11 +174,11 @@
       "ticker": "BTLG11",
       "name": "BTGP LOGISTICA FII",
       "sector": "Logística",
-      "price": 97.64,
-      "pvp": 0.914,
+      "price": 98.6,
+      "pvp": 0.923,
       "yield_month_pct": 0.9476,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 7580921710.93,
       "investors": 515243.0,
       "source_url": "https://capitalagora.com.br/fiis/BTLG11",
@@ -229,10 +229,10 @@
       "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.91",
+        "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -252,11 +252,11 @@
       "ticker": "XPLG11",
       "name": "XP LOG FII RL",
       "sector": "Logística",
-      "price": 84.77,
-      "pvp": 0.808,
+      "price": 85.95,
+      "pvp": 0.819,
       "yield_month_pct": 0.7807,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 5390513988.23,
       "investors": 370912.0,
       "source_url": "https://capitalagora.com.br/fiis/XPLG11",
@@ -309,10 +309,10 @@
       "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.81",
+        "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -333,11 +333,11 @@
       "ticker": "KNRI11",
       "name": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
       "sector": "Híbrido",
-      "price": 154.86,
-      "pvp": 0.948,
+      "price": 158.5,
+      "pvp": 0.97,
       "yield_month_pct": 0.6727,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 4608084808.54,
       "investors": 313347.0,
       "source_url": "https://capitalagora.com.br/fiis/KNRI11",
@@ -376,14 +376,13 @@
       "score": 80,
       "missing": [],
       "notes": [
-        "P/VP 0.95",
+        "P/VP 0.97",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
-        "Cota abaixo do valor patrimonial, mas desconto não garante oportunidade",
         "Vacância física informada: 1.8%"
       ],
       "cautions": [
@@ -399,11 +398,11 @@
       "ticker": "KNCR11",
       "name": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
       "sector": "Recebíveis",
-      "price": 103.77,
-      "pvp": 1.012,
+      "price": 104.31,
+      "pvp": 1.017,
       "yield_month_pct": 1.2197,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 10978689824.66,
       "investors": 578802.0,
       "source_url": "https://capitalagora.com.br/fiis/KNCR11",
@@ -454,9 +453,9 @@
       "score": 59,
       "missing": [],
       "notes": [
-        "P/VP 1.01",
+        "P/VP 1.02",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -473,11 +472,11 @@
       "ticker": "PVBI11",
       "name": "VBI PRIME FII RL",
       "sector": "Lajes corporativas",
-      "price": 63.02,
-      "pvp": 0.603,
+      "price": 63.68,
+      "pvp": 0.609,
       "yield_month_pct": 0.4291,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 2835393868.28,
       "investors": 181927.0,
       "source_url": "https://capitalagora.com.br/fiis/PVBI11",
@@ -506,6 +505,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "PVBI11 negocia imóveis em SP por R$ 172,8 milhões; entenda",
+          "url": "https://www.suno.com.br/noticias/pvbi11-venda-vera-cruz-aprovacao-cotistas/",
+          "source": "Suno Notícias",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Fundo imobiliário fecha acordo de R$ 172,8 milhões para venda de imóveis, mas há uma condição",
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-acordo-de-r-1728-milhoes-para-venda-de-imoveis-mas-ha-uma-condicao-jcav/",
           "source": "Money Times",
@@ -516,22 +521,16 @@
           "url": "https://www.suno.com.br/noticias/pvbi11-estimativa-dividendo-2027/",
           "source": "Suno Notícias",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Dividendos de até 19,6%: veja os FIIs recomendados pelo BTG para dezembro",
-          "url": "https://www.moneytimes.com.br/dividendos-de-ate-196-estes-sao-os-fiis-recomendados-pelo-btg-para-dezembro-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-01"
         }
       ],
       "news_topics": [],
       "score": 21,
       "missing": [],
       "notes": [
-        "P/VP 0.60",
+        "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -552,11 +551,11 @@
       "ticker": "VISC11",
       "name": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
       "sector": "Shoppings",
-      "price": 104.05,
-      "pvp": 0.901,
+      "price": 104.48,
+      "pvp": 0.905,
       "yield_month_pct": 0.7298,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 3327943047.27,
       "investors": 346986.0,
       "source_url": "https://capitalagora.com.br/fiis/VISC11",
@@ -609,9 +608,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.90",
+        "P/VP 0.91",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -634,7 +633,7 @@
       "pvp": 0.931,
       "yield_month_pct": 0.7392,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 3183738355.82,
       "investors": 231215.0,
       "source_url": "https://capitalagora.com.br/fiis/HGRU11",
@@ -689,7 +688,7 @@
       "notes": [
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -708,11 +707,11 @@
       "ticker": "VILG11",
       "name": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
       "sector": "Logística",
-      "price": 92.02,
-      "pvp": 0.842,
+      "price": 92.99,
+      "pvp": 0.851,
       "yield_month_pct": 0.7501,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 1639545786.55,
       "investors": 149265.0,
       "source_url": "https://capitalagora.com.br/fiis/VILG11",
@@ -765,9 +764,9 @@
         "vacância física"
       ],
       "notes": [
-        "P/VP 0.84",
+        "P/VP 0.85",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -790,7 +789,7 @@
       "pvp": null,
       "yield_month_pct": 0.0,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 1498092893.79,
       "investors": 143338.0,
       "source_url": "https://capitalagora.com.br/fiis/RBRR11",
@@ -838,7 +837,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -855,11 +854,11 @@
       "ticker": "XPML11",
       "name": "PENINSULA FII RL",
       "sector": "Shoppings",
-      "price": 90.2,
+      "price": 92.35,
       "pvp": null,
       "yield_month_pct": 0.6393,
       "source_reference": "2026-07-01",
-      "quote_date": "2026-12-28",
+      "quote_date": "2026-12-29",
       "equity": 5072222384.55,
       "investors": 11.0,
       "source_url": "https://capitalagora.com.br/fiis/XPML11",
@@ -913,7 +912,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 181 dias"
+        "Informe antigo: 182 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -932,21 +931,21 @@
   ],
   "headlines": [
     {
-      "title": "Mudança de regra pode reduzir prêmio em R$ 40 milhões; entenda a disputa",
-      "url": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
-      "source": "InfoMoney • Brasil",
-      "date": "2026-12-29"
+      "title": "Governo Lula aciona Lei da Reciprocidade contra restrições da União Europeia à carne brasileira",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-lula-aciona-lei-da-reciprocidade-contra-restricoes-da-uniao-europeia-a-carne-brasileira/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-30"
     },
     {
-      "title": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, aponta Tesouro",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro-aponta-tesouro/",
-      "source": "CNN Brasil • Brasil",
-      "date": "2026-12-29"
+      "title": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
+      "url": "https://www.gazetadopovo.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/",
+      "source": "Gazeta do Povo · Economia • Brasil",
+      "date": "2026-12-30"
     },
     {
-      "title": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
-      "url": "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/",
-      "source": "InfoMoney • Brasil",
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "source": "Agência Brasil · Economia • Brasil",
       "date": "2026-12-29"
     },
     {
@@ -962,22 +961,22 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
-      "url": "https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/",
-      "source": "InfoMoney",
-      "date": "2026-12-29"
+      "title": "Oracle busca empréstimo de até US$ 16 bi para comprar chips da OpenAI",
+      "url": "https://br.investing.com/news/stock-market-news/oracle-busca-emprestimo-de-ate-us-16-bi-para-comprar-chips-da-openai-2162576",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-30"
     },
     {
-      "title": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
-      "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/",
-      "source": "InfoMoney",
-      "date": "2026-12-29"
+      "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+      "url": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
+      "source": "G1 Economia",
+      "date": "2026-12-30"
     },
     {
-      "title": "Ex-presidente José Sarney se mantém estável e pode deixar a UTI, diz assessoria",
-      "url": "https://www.infomoney.com.br/politica/ex-presidente-jose-sarney-se-mantem-estavel-e-pode-deixar-a-uti-diz-assessoria/",
-      "source": "InfoMoney",
-      "date": "2026-12-29"
+      "title": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
+      "source": "G1 Economia",
+      "date": "2026-12-30"
     }
   ],
   "macro": {
