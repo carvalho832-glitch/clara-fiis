@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:43:21+00:00",
+  "generated_at": "2026-12-31T18:49:54+00:00",
   "quote_date": "2026-12-30",
   "weekly_status": "Atualizado",
   "funds": [
@@ -47,6 +47,12 @@
       "payment_source": "https://brapi.dev/docs/fiis/dividendos",
       "news": [
         {
+          "title": "Dividendos do HGLG11 para janeiro foram anunciados; veja",
+          "url": "https://www.suno.com.br/noticias/hglg11-anuncia-dividendos-janeiro-2027/",
+          "source": "Suno Notícias",
+          "date": "2026-12-31"
+        },
+        {
           "title": "164 FIIs devem anunciar rendimentos hoje (30); veja quais",
           "url": "https://www.suno.com.br/noticias/dividendos-de-fiis-no-ultimo-pregao-2026/",
           "source": "Suno Notícias",
@@ -57,12 +63,6 @@
           "url": "https://www.suno.com.br/noticias/rebalanceamento-indice-internacional-fiis-hglg11-hgru11/",
           "source": "Suno Notícias",
           "date": "2026-12-18"
-        },
-        {
-          "title": "LVBI11: extinção do fundo se confirma com fusão ao HGLG11",
-          "url": "https://www.suno.com.br/noticias/lvbi11-fundo-extinto-fusao-hglg11/",
-          "source": "Suno Notícias",
-          "date": "2026-12-14"
         }
       ],
       "news_topics": [],
@@ -285,6 +285,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Dividendos do XPLG11 caem após 23 meses; saiba quanto",
+          "url": "https://www.suno.com.br/noticias/dividendos-do-xplg11-caem-apos-23-meses/",
+          "source": "Suno Notícias",
+          "date": "2026-12-31"
+        },
+        {
           "title": "Fundos imobiliários: inadimplência pesa sobre XPLG11, que vê cotas caírem mais de 5%; como ficam os dividendos?",
           "url": "https://www.seudinheiro.com/2026/bolsa-dolar/inadimplencia-pesa-sobre-o-xplg11-que-ve-cotas-cairem-mais-de-5-como-ficam-os-dividendos-igdl/",
           "source": "Seu Dinheiro",
@@ -295,12 +301,6 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-xplg11-tem-seis-inquilinos-inadimplentes-e-alerta-para-risco-nos-dividendos-ifix-recua-igdl/",
           "source": "Money Times",
           "date": "2026-12-16"
-        },
-        {
-          "title": "XPLG11 amplia alerta sobre inadimplência e dividendos",
-          "url": "https://www.suno.com.br/noticias/xplg11-dividendos-sob-risco-inadimplencia/",
-          "source": "Suno Notícias",
-          "date": "2026-12-15"
         }
       ],
       "news_topics": [
@@ -432,22 +432,22 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Dividendos do KNCR11 sobem 15% em um mês; confira quanto",
+          "url": "https://www.suno.com.br/noticias/kncr11-eleva-dividendos-pagamento-janeiro/",
+          "source": "Suno Notícias",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
+          "url": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+          "source": "InfoMoney",
+          "date": "2026-12-31"
+        },
+        {
           "title": "KNCR11 tem terceiro corte seguido de dividendos em novembro",
           "url": "https://www.suno.com.br/noticias/kncr11-corta-dividendo-terceiro-mes-seguido/",
           "source": "Suno Notícias",
           "date": "2026-12-16"
-        },
-        {
-          "title": "MXRF11 ou KNCR11: veja qual fundo paga mais dividendos hoje",
-          "url": "https://www.suno.com.br/noticias/mxrf11-kncr11-dividend-yield-comparacao/",
-          "source": "Suno Notícias",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Juros nas alturas fazem fundo imobiliário disparar como favorito dos analistas; veja os FIIs mais indicados para este mês",
-          "url": "https://www.moneytimes.com.br/juros-nas-alturas-fazem-kncr11-disparar-entre-os-favoritos-dos-analistas-veja-os-fiis-mais-indicados-para-este-mes-igdl/",
-          "source": "Money Times",
-          "date": "2026-12-08"
         }
       ],
       "news_topics": [],
@@ -932,21 +932,21 @@
   ],
   "headlines": [
     {
-      "title": "Brasileiros ganham liberdade para contratar fornecedores de energia em 2027",
-      "url": "https://www.gazetadopovo.com.br/economia/brasileiros-ganham-liberdade-para-contratar-fornecedores-de-energia-em-2027/",
+      "title": "Receita Federal amplia fiscalização de aluguéis e imóveis em todo o Brasil",
+      "url": "https://www.gazetadopovo.com.br/economia/receita-federal-amplia-fiscalizacao-de-alugueis-e-imoveis-em-todo-o-brasil/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
-      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "title": "ONS prepara novas medidas para controlar excedente de energia",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
       "source": "Agência Brasil · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
-      "title": "O que pode dar certo em 2027",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-pode-dar-certo-em-2027.shtml",
-      "source": "Folha · Mercado • Brasil",
+      "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "source": "Agência Brasil · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
@@ -956,27 +956,27 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
-      "source": "Money Times • Exterior",
+      "title": "Federal Reserve indica novos aumentos de juros nos EUA - Tribuna do Paraná",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVU9GeFF0U0tvY1JsdjNFUEUtZnlwUHR0QlRpc0FfaE04MnFEanVjakNveU04NVJYclBLLU1pdTJpOXFpdVd0U0t4bTFFOFhfY3ZMZWZ6aGtGSGRFeDVHdFlTZDBvd0xZaFdkM2lXanozVjBkd0F1bnc5TFVTX0U0Q2N3ZVZWZG96ME1rSzNhUE1DVEl2NjRLd1NteGtORGc2VUxnQmJKVkdEZWoyajJTcF9NUdIBuAFBVV95cUxPeVM0eFM1SnhLYnVBWk1PVWp3cl91dEI3dElFa2RUUTdsOUJjMEZobndlXzFhVVNVYjNBdjRPSEwyV21kOUd3cElvaFNUZTlYbklqM1ViTWQ4d3RPNGdHT2VUQkpyVmN6Wk9oeFp3VVM2ZmJqM0F5Z3FhTkRZRldoZUNubnVud0ctTWNHUkRZZ1JnZ1ZQbmhnRGREZlE5UTNNR1V6M0ZSQjk1cEotMDYzU2QydllKQmVE?oc=5",
+      "source": "Tribuna do Paraná • Exterior",
       "date": "2026-12-30"
     },
     {
-      "title": "É ano novo para o escândalo do Master",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/e-ano-novo-para-o-escandalo-do-master.shtml",
+      "title": "Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO",
+      "url": "https://br.investing.com/news/stock-market-news/clientes-fieis-se-afastam-da-gucci-mas-controladora-mantem-apoio-ao-ceo-2163434",
+      "source": "Investing.com Brasil",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Mais ricos do mundo ficaram ainda mais ricos pelo quarto ano consecutivo em 2026",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mais-ricos-do-mundo-ficaram-ainda-mais-ricos-pelo-quarto-ano-consecutivo-em-2026.shtml",
       "source": "Folha · Mercado",
       "date": "2026-12-31"
     },
     {
-      "title": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-termina-hoje-veja-o-horario.ghtml",
-      "source": "G1 Economia",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Quando será o sorteio da Mega da Virada 2026?",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/31/quando-sera-o-sorteio-da-mega-da-virada-2026.ghtml",
-      "source": "G1 Economia",
+      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+      "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+      "source": "InfoMoney",
       "date": "2026-12-31"
     }
   ],
