@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:49:51+00:00",
+  "generated_at": "2027-01-01T18:53:05+00:00",
   "quote_date": "2026-12-30",
   "weekly_status": "Atualizado",
   "funds": [
@@ -512,6 +512,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Dividendos do PVBI11 são os maiores em nove meses; veja",
+          "url": "https://www.suno.com.br/noticias/pvbi11-eleva-dividendo-maior-valor-nove-meses/",
+          "source": "Suno Notícias",
+          "date": "2027-01-01"
+        },
+        {
           "title": "PVBI11 negocia imóveis em SP por R$ 172,8 milhões; entenda",
           "url": "https://www.suno.com.br/noticias/pvbi11-venda-vera-cruz-aprovacao-cotistas/",
           "source": "Suno Notícias",
@@ -522,12 +528,6 @@
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-acordo-de-r-1728-milhoes-para-venda-de-imoveis-mas-ha-uma-condicao-jcav/",
           "source": "Money Times",
           "date": "2026-12-28"
-        },
-        {
-          "title": "PVBI11 projeta dividendo 27% maior em 2027",
-          "url": "https://www.suno.com.br/noticias/pvbi11-estimativa-dividendo-2027/",
-          "source": "Suno Notícias",
-          "date": "2026-12-21"
         }
       ],
       "news_topics": [],
@@ -938,22 +938,22 @@
   ],
   "headlines": [
     {
-      "title": "Anvisa libera mais lotes de detergentes e desinfetantes da Ypê",
-      "url": "https://www.gazetadopovo.com.br/economia/anvisa-libera-mais-lotes-de-detergentes-e-desinfetantes-da-ype/",
+      "title": "Brasil corre risco de perder chances globais em tecnologia e mineração",
+      "url": "https://www.gazetadopovo.com.br/economia/brasil-corre-risco-de-perder-chances-globais-em-tecnologia-e-mineracao/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
-      "title": "Peso mexicano termina 2026 com a pior queda em dois anos; em Nova York, índices fecham o ano no azul",
-      "url": "https://www.gazetadopovo.com.br/economia/peso-mexicano-termina-2026-com-a-pior-queda-em-dois-anos-em-nova-york-indices-fecham-o-ano-no-azul/",
-      "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-31"
+      "title": "Cartões de crédito terão novas regras a partir de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+      "source": "Agência Brasil · Economia • Brasil",
+      "date": "2027-01-01"
     },
     {
-      "title": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33",
-      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+      "title": "Sem pregão: Nova York, São Paulo, México, Buenos Aires, China e Hong Kong param no primeiro dia do ano",
+      "url": "https://www.gazetadopovo.com.br/economia/sem-pregao-nova-york-sao-paulo-mexico-buenos-aires-china-e-hong-kong-param-no-primeiro-dia-do-ano/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "title": "Federal Reserve estima novas altas de juros nos EUA em 2027 - Poder360",
@@ -968,28 +968,28 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
-      "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
-      "source": "G1 Economia",
+      "title": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
+      "url": "https://www.estadao.com.br/economia/governanca/por-que-marcas-decidiram-diversificar-portfolio-apostando-no-segmento-de-trancas-em-2026/",
+      "source": "Estadão",
       "date": "2027-01-01"
     },
     {
-      "title": "Calendário BPC/Loas janeiro 2027: veja datas de pagamento",
-      "url": "https://g1.globo.com/economia/noticia/2027/01/01/calendario-bpcloas-janeiro-2027-veja-datas-de-pagamento.ghtml",
-      "source": "G1 Economia",
+      "title": "Quanto as empresas deixam de ganhar por falta de itens específicos para consumidor negro",
+      "url": "https://www.estadao.com.br/economia/governanca/quanto-as-empresas-deixam-de-ganhar-por-falta-de-itens-especificos-para-consumidor-negro/",
+      "source": "Estadão",
       "date": "2027-01-01"
     },
     {
-      "title": "Mega da Virada 2026: onde assistir ao sorteio ao vivo?",
-      "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-onde-assistir-ao-sorteio-ao-vivo.ghtml",
-      "source": "G1 Economia",
+      "title": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
+      "url": "https://www.infomoney.com.br/brasil/quem-era-a-medica-que-morreu-em-desabamento-durante-reveillon-em-salvador/",
+      "source": "InfoMoney",
       "date": "2027-01-01"
     }
   ],
   "macro": {
     "selic": {
       "value": 13.75,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "https://capitalagora.com.br/api/indicador/selic-meta"
     },
     "inflation": {
