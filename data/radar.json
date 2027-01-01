@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:49:54+00:00",
+  "generated_at": "2027-01-01T03:49:51+00:00",
   "quote_date": "2026-12-30",
   "weekly_status": "Atualizado",
   "funds": [
@@ -72,7 +72,7 @@
         "P/VP 0.90",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -156,7 +156,7 @@
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -232,7 +232,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -312,7 +312,7 @@
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -366,6 +366,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "Dividendos do KNRI11 são os maiores em seis meses; confira",
+          "url": "https://www.suno.com.br/noticias/knri11-dividendo-dezembro-maior-semestre/",
+          "source": "Suno Notícias",
+          "date": "2026-12-31"
+        },
+        {
           "title": "KNRI11 fecha novas locações e mantém dividendo; veja valores",
           "url": "https://www.suno.com.br/noticias/knri11-lucro-novembro-novas-locacoes/",
           "source": "Suno Notícias",
@@ -379,7 +385,7 @@
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -456,7 +462,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -531,7 +537,7 @@
         "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -611,7 +617,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -663,6 +669,12 @@
       "payment_source": null,
       "news": [
         {
+          "title": "HGRU11 define os novos dividendos; confira quem recebe",
+          "url": "https://www.suno.com.br/noticias/hgru11-paga-dividendos-em-janeiro-2027/",
+          "source": "Suno Notícias",
+          "date": "2026-12-31"
+        },
+        {
           "title": "Fundo imobiliário fecha compra de imóvel locado para Rede D’or (RDOR3); veja impacto na cota",
           "url": "https://www.moneytimes.com.br/fundo-imobiliario-fecha-compra-de-imovel-locado-para-rede-dor-rdor3-veja-impacto-na-cota/",
           "source": "Money Times",
@@ -673,12 +685,6 @@
           "url": "https://www.suno.com.br/noticias/hgru11-compra-predio-no-rio-de-janeiro/",
           "source": "Suno Notícias",
           "date": "2026-12-23"
-        },
-        {
-          "title": "Fundo HGRU11 fecha negócio de R$744,4 milhões com Atacadão",
-          "url": "https://www.suno.com.br/noticias/hgru11-adquire-imoveis-atacadao-sale-leaseback/",
-          "source": "Suno Notícias",
-          "date": "2026-12-22"
         }
       ],
       "news_topics": [],
@@ -689,7 +695,7 @@
       "notes": [
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -767,7 +773,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -838,7 +844,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -913,7 +919,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 183 dias"
+        "Informe antigo: 184 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -932,21 +938,21 @@
   ],
   "headlines": [
     {
-      "title": "Receita Federal amplia fiscalização de aluguéis e imóveis em todo o Brasil",
-      "url": "https://www.gazetadopovo.com.br/economia/receita-federal-amplia-fiscalizacao-de-alugueis-e-imoveis-em-todo-o-brasil/",
+      "title": "Anvisa libera mais lotes de detergentes e desinfetantes da Ypê",
+      "url": "https://www.gazetadopovo.com.br/economia/anvisa-libera-mais-lotes-de-detergentes-e-desinfetantes-da-ype/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
-      "title": "ONS prepara novas medidas para controlar excedente de energia",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
-      "source": "Agência Brasil · Economia • Brasil",
+      "title": "Peso mexicano termina 2026 com a pior queda em dois anos; em Nova York, índices fecham o ano no azul",
+      "url": "https://www.gazetadopovo.com.br/economia/peso-mexicano-termina-2026-com-a-pior-queda-em-dois-anos-em-nova-york-indices-fecham-o-ano-no-azul/",
+      "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
-      "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-      "source": "Agência Brasil · Economia • Brasil",
+      "title": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+      "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2026-12-31"
     },
     {
@@ -956,28 +962,28 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Federal Reserve indica novos aumentos de juros nos EUA - Tribuna do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVU9GeFF0U0tvY1JsdjNFUEUtZnlwUHR0QlRpc0FfaE04MnFEanVjakNveU04NVJYclBLLU1pdTJpOXFpdVd0U0t4bTFFOFhfY3ZMZWZ6aGtGSGRFeDVHdFlTZDBvd0xZaFdkM2lXanozVjBkd0F1bnc5TFVTX0U0Q2N3ZVZWZG96ME1rSzNhUE1DVEl2NjRLd1NteGtORGc2VUxnQmJKVkdEZWoyajJTcF9NUdIBuAFBVV95cUxPeVM0eFM1SnhLYnVBWk1PVWp3cl91dEI3dElFa2RUUTdsOUJjMEZobndlXzFhVVNVYjNBdjRPSEwyV21kOUd3cElvaFNUZTlYbklqM1ViTWQ4d3RPNGdHT2VUQkpyVmN6Wk9oeFp3VVM2ZmJqM0F5Z3FhTkRZRldoZUNubnVud0ctTWNHUkRZZ1JnZ1ZQbmhnRGREZlE5UTNNR1V6M0ZSQjk1cEotMDYzU2QydllKQmVE?oc=5",
-      "source": "Tribuna do Paraná • Exterior",
+      "title": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
+      "source": "Money Times • Exterior",
       "date": "2026-12-30"
     },
     {
-      "title": "Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO",
-      "url": "https://br.investing.com/news/stock-market-news/clientes-fieis-se-afastam-da-gucci-mas-controladora-mantem-apoio-ao-ceo-2163434",
-      "source": "Investing.com Brasil",
-      "date": "2026-12-31"
+      "title": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+      "source": "G1 Economia",
+      "date": "2027-01-01"
     },
     {
-      "title": "Mais ricos do mundo ficaram ainda mais ricos pelo quarto ano consecutivo em 2026",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mais-ricos-do-mundo-ficaram-ainda-mais-ricos-pelo-quarto-ano-consecutivo-em-2026.shtml",
-      "source": "Folha · Mercado",
-      "date": "2026-12-31"
+      "title": "Calendário BPC/Loas janeiro 2027: veja datas de pagamento",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/01/calendario-bpcloas-janeiro-2027-veja-datas-de-pagamento.ghtml",
+      "source": "G1 Economia",
+      "date": "2027-01-01"
     },
     {
-      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-      "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
-      "source": "InfoMoney",
-      "date": "2026-12-31"
+      "title": "Mega da Virada 2026: onde assistir ao sorteio ao vivo?",
+      "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-onde-assistir-ao-sorteio-ao-vivo.ghtml",
+      "source": "G1 Economia",
+      "date": "2027-01-01"
     }
   ],
   "macro": {
