@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:53:05+00:00",
+  "generated_at": "2027-01-02T03:30:54+00:00",
   "quote_date": "2026-12-30",
   "weekly_status": "Atualizado",
   "funds": [
@@ -72,7 +72,7 @@
         "P/VP 0.90",
         "Rendimento mensal do informe: 0.70%",
         "Vacância 2.5%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -156,7 +156,7 @@
       "notes": [
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.81%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -232,7 +232,7 @@
         "P/VP 0.92",
         "Rendimento mensal do informe: 0.95%",
         "Vacância 1.2%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -312,7 +312,7 @@
         "P/VP 0.82",
         "Rendimento mensal do informe: 0.78%",
         "Vacância 3.8%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -385,7 +385,7 @@
         "P/VP 0.95",
         "Rendimento mensal do informe: 0.67%",
         "Vacância 1.8%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -462,7 +462,7 @@
       "notes": [
         "P/VP 1.01",
         "Rendimento mensal do informe: 1.22%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [],
@@ -537,7 +537,7 @@
         "P/VP 0.61",
         "Rendimento mensal do informe: 0.43%",
         "Vacância 20.0%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Monitorar",
       "observations": [
@@ -617,7 +617,7 @@
       "notes": [
         "P/VP 0.89",
         "Rendimento mensal do informe: 0.73%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -695,7 +695,7 @@
       "notes": [
         "P/VP 0.93",
         "Rendimento mensal do informe: 0.74%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -773,7 +773,7 @@
       "notes": [
         "P/VP 0.84",
         "Rendimento mensal do informe: 0.75%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -844,7 +844,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.00%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [],
@@ -919,7 +919,7 @@
       ],
       "notes": [
         "Rendimento mensal do informe: 0.64%",
-        "Informe antigo: 184 dias"
+        "Informe antigo: 185 dias"
       ],
       "classification": "Revisar fontes",
       "observations": [
@@ -938,20 +938,20 @@
   ],
   "headlines": [
     {
-      "title": "Brasil corre risco de perder chances globais em tecnologia e mineração",
-      "url": "https://www.gazetadopovo.com.br/economia/brasil-corre-risco-de-perder-chances-globais-em-tecnologia-e-mineracao/",
+      "title": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
+      "url": "https://www.estadao.com.br/economia/jose-marcio-camargo/sem-reformas-estruturais-estamos-caminhando-para-a-recessao-a-inflacao-ou-ambas/",
+      "source": "Estadão • Brasil",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Cinco tendências que moldam a economia brasileira em 2027",
+      "url": "https://www.gazetadopovo.com.br/economia/economia-brasileira-2027-cinco-tendencias/",
       "source": "Gazeta do Povo · Economia • Brasil",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
-      "title": "Cartões de crédito terão novas regras a partir de janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
-      "source": "Agência Brasil · Economia • Brasil",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Sem pregão: Nova York, São Paulo, México, Buenos Aires, China e Hong Kong param no primeiro dia do ano",
-      "url": "https://www.gazetadopovo.com.br/economia/sem-pregao-nova-york-sao-paulo-mexico-buenos-aires-china-e-hong-kong-param-no-primeiro-dia-do-ano/",
+      "title": "PCdoB é mais fiel ao governo Lula na Câmara do que o PT",
+      "url": "https://www.gazetadopovo.com.br/economia/pcdob-e-mais-fiel-ao-governo-lula-na-camara-do-que-o-pt/",
       "source": "Gazeta do Povo · Economia • Brasil",
       "date": "2027-01-01"
     },
@@ -962,28 +962,28 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGw5cU13V0oxRjBjcXdRU1JvZUloMGZpOUFHNDVza29UV01IbXN6TGQ2VHZ4VlRfSkkwQ2hHZHdwRGNVMGNVdldpZ0VJU2d5QUxBa1luVkZLLXcwdDVVWk1fekR1T1VVU3ByeEpQd0JDSTBlemYwd09aUEVZRkVhR0wtOG5pckxzVHdRc1pQS2o3YnBob2FQcFl1aTc5a0NIdXdVcmZ3ZjZuM3p0VGRrT1pmd3JhOGVCNDFUcDg1SGNMM3V0akIwVF9uOFJLS2c?oc=5",
-      "source": "Money Times • Exterior",
+      "title": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027 - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd09lVmgtWEZHZWd0VVJacHNTRUZCb0k2QkdnM3M5UFJ5X3JQTkhCTV9XMHlYQm5EUVFtTktibEZ4TTlzMEViZWRyZkl5cHpBbVFQQWRpam9SMlpCQjJONXcxUVkyMHBfcXBuQ2tmWkdMYWpsLXJTYm5MQVFDVzEwbG95NmdDOXRtdUNOM0lIeXYweW0takhTUjRzZkVJUEswX0twczQ1QWdIcjJvTEEzNHRWclpOQ2htRmltbWF5S1V6OW9uQWtDZGcyRUVPUjZCbkhwZW5yWGVtaDA4Z2Fmcw?oc=5",
+      "source": "Folha de S.Paulo • Exterior",
       "date": "2026-12-30"
     },
     {
-      "title": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
-      "url": "https://www.estadao.com.br/economia/governanca/por-que-marcas-decidiram-diversificar-portfolio-apostando-no-segmento-de-trancas-em-2026/",
-      "source": "Estadão",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Quanto as empresas deixam de ganhar por falta de itens específicos para consumidor negro",
-      "url": "https://www.estadao.com.br/economia/governanca/quanto-as-empresas-deixam-de-ganhar-por-falta-de-itens-especificos-para-consumidor-negro/",
-      "source": "Estadão",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
-      "url": "https://www.infomoney.com.br/brasil/quem-era-a-medica-que-morreu-em-desabamento-durante-reveillon-em-salvador/",
+      "title": "Ataques matam nome do alto escalão do Irã; destino do líder supremo é incerto",
+      "url": "https://www.infomoney.com.br/mundo/ataques-matam-nome-do-alto-escalao-do-ira-destino-do-lider-supremo-e-incerto/",
       "source": "InfoMoney",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Trump descarta acordo com o Irã e diz que ofensiva não tem prazo para acabar",
+      "url": "https://www.infomoney.com.br/mundo/trump-descarta-acordo-com-o-ira-e-diz-que-ofensiva-nao-tem-prazo-para-acabar/",
+      "source": "InfoMoney",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "source": "G1 Economia",
+      "date": "2027-01-02"
     }
   ],
   "macro": {
